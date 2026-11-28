@@ -1,0 +1,4 @@
+{
+  "rewrites": [{ "source": "/((?!api/|images/|uploads/|assets/|content.json).*)", "destination": "/index.html" }],
+  "headers": [{ "source": "/content.json", "headers": [{ "key": "Cache-Control", "value": "no-cache" }] }]
+}

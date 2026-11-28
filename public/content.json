@@ -1,0 +1,2137 @@
+{
+  "site": {
+    "name": "Financial Youth Club",
+    "short": "FYC",
+    "motto": "Democratising Finance, Empowering Communities — Building a Future at the Service of Society.",
+    "email": "financialyouthclub@gmail.com",
+    "instagram": "https://www.instagram.com/financialyouthclub/",
+    "linkedin": "https://www.linkedin.com/company/financial-youth-club-adanshahzad/",
+    "whatsapp": "https://chat.whatsapp.com/HzUA3qjzlweGWUhhOJtraC",
+    "discord": "",
+    "youtube": "",
+    "articlesHighlight": "https://www.instagram.com/s/aGlnaGxpZ2h0OjE4MDQ2NDg4NDA5NzkzMzcw",
+    "heroImage": "/images/gallery/outreach-01.jpg",
+    "linktree": "https://linktr.ee/financialyouthclub",
+    "location": "Outreach HQ across UK, USA, UAE & Pakistan"
+  },
+  "home": {
+    "welcomeTitle": "Welcome to the Financial Youth Club (FYC)",
+    "whoWeAreLead": "The Financial Youth Club (FYC) is a global hybrid non-profit working on closing the wealth gap for the next generation.",
+    "whoWeAre": "Founded in 2023 by Adan Shahzad, FYC was built on a simple but powerful idea: high-level financial knowledge shouldn't be locked behind a gate. We run on a dual mission. We help ambitious young leaders break into elite corporate finance careers, and we challenge those same leaders to turn around and teach essential financial survival skills to underprivileged youth worldwide.",
+    "whoWeAreTag": "We aren't just an educational platform — we are a social mobility engine.",
+    "ecosystemTitle": "What FYC Offers: Our Ecosystem",
+    "ecosystem": "The Financial Youth Club (FYC) provides a full ecosystem of global finance education, mentorship, and practical training for learners at every stage from primary and middle school students to high schoolers, university students, and recent graduates. Through intensive seasonal cohorts with onsite outreach projects, specialized career acceleration tracks, international writing competitions, an open-source career resource vault, and grassroots community workshops along with a vast network of partners, we equip young people worldwide with both institutional finance skills and everyday financial literacy — all backed by need-blind scholarships and free public access.",
+    "mission": "To break down financial barriers through youth-led action. We train young people in practical and corporate finance, then empower them to pass that knowledge directly to underserved communities around the world.",
+    "aims": [
+      {
+        "title": "Make Finance Accessible to All",
+        "text": "Keep financial education free and open to everyone, regardless of their background or income."
+      },
+      {
+        "title": "Bridge the Career Gap",
+        "text": "Give ambitious young people the mentorship, training, and confidence they need to enter top finance careers."
+      },
+      {
+        "title": "Empower Youth-Led Outreach",
+        "text": "Turn students into teachers who bring practical money skills directly to underprivileged youth."
+      },
+      {
+        "title": "Build Peer-to-Peer Leadership",
+        "text": "Create a supportive global network where young people mentor, inspire, and uplift one another."
+      },
+      {
+        "title": "Create Lasting Economic Change",
+        "text": "Help close the wealth gap by turning everyday financial literacy into long-term social mobility."
+      }
+    ],
+    "impactTitle": "Social Impact & Global Goals",
+    "impact": "Everything we do is driven by young changemakers stepping up for their communities. Through peer-led workshops and grassroots education, FYC actively works toward the United Nations Sustainable Development Goals — specifically Quality Education (SDG 4) and Reduced Inequalities (SDG 10) — turning financial knowledge into real-world social impact.",
+    "stats": [
+      {
+        "value": "35+",
+        "label": "Global mentors"
+      },
+      {
+        "value": "27",
+        "label": "Countries reached"
+      },
+      {
+        "value": "6",
+        "label": "Continents reached"
+      },
+      {
+        "value": "90+",
+        "label": "Workshops delivered"
+      },
+      {
+        "value": "20+",
+        "label": "Global alliances"
+      },
+      {
+        "value": "1M+",
+        "label": "Impressions / views"
+      }
+    ],
+    "features": [
+      {
+        "title": "Free Financial Education",
+        "text": "Delivering 90+ workshops & seasonal cohorts across 27 countries.",
+        "style": "light"
+      },
+      {
+        "title": "Financial Inclusion",
+        "text": "Budgeting & financial independence drives for stay-at-home mothers & youth.",
+        "style": "sky"
+      },
+      {
+        "title": "Global Mentors",
+        "text": "35+ mentors from J.P. Morgan, Goldman Sachs & Ivy League.",
+        "style": "navy"
+      },
+      {
+        "title": "5,000+ Students",
+        "text": "Impacted across 27 countries & 6 continents till date.",
+        "style": "white"
+      }
+    ],
+    "aboutLead": "A global hybrid non-profit working on closing the wealth gap for the next generation. Connecting students, young leaders, and communities with world-class finance education.",
+    "regions": [
+      {
+        "chip": "11 Countries • 90+ Workshops",
+        "title": "Financial Literacy in Asia",
+        "text": "Pakistan (Lahore, Islamabad, Karachi), India, Bangladesh, China, Hong Kong, Taiwan, South Korea, Japan, UAE, Qatar, Saudi Arabia.",
+        "image": "/images/gallery/outreach-13.jpg"
+      },
+      {
+        "chip": "6 Countries • Ivy & LSE",
+        "title": "Learning in Europe",
+        "text": "United Kingdom, Italy, Sweden, Denmark, Germany & Türkiye with elite mentor circles.",
+        "image": "/images/gallery/outreach-18.jpg"
+      },
+      {
+        "chip": "USA & Canada",
+        "title": "Impact in North America",
+        "text": "USAEO national competition partner, Wall Street investment simulations and academic chapters.",
+        "image": "/images/gallery/outreach-19.jpg"
+      },
+      {
+        "chip": "Global Expansion",
+        "title": "Africa, Oceania & South America",
+        "text": "Nigeria, Egypt, South Africa, Algeria, Cameroon, Australia, New Zealand, and Peru.",
+        "image": "/images/gallery/outreach-02.jpg"
+      }
+    ],
+    "ecosystemPoints": [
+      "Intensive seasonal cohorts with onsite community projects",
+      "Specialized career acceleration tracks & 1-on-1 mentorship",
+      "International writing competitions & open-source resource vault",
+      "Need-blind admissions and 100% guaranteed scholarships"
+    ],
+    "mediaLead": "Our Founder Adan Shahzad has been featured across international media platforms and global podcasts sharing FYC's vision for financial literacy.",
+    "institutions": [
+      "J.P. Morgan",
+      "Goldman Sachs",
+      "Bain & Company",
+      "Deloitte",
+      "PwC",
+      "KPMG",
+      "Barclays",
+      "Bank of America",
+      "Coca-Cola",
+      "L'Oréal",
+      "Harvard University",
+      "LSE",
+      "UC Berkeley",
+      "UPenn",
+      "Warwick",
+      "LUMS",
+      "NUST",
+      "HKU"
+    ],
+    "alliances": [
+      {
+        "name": "USAEO & EconFlow",
+        "role": "Academic Alliance",
+        "text": "Co-hosting youth economics olympiads & academic challenges globally."
+      }
+    ],
+    "journeyLead": "Driven by youth passion to create sustainable economic literacy around the world.",
+    "milestones": [
+      {
+        "year": "2023",
+        "title": "FYC Foundation & Dual Mission",
+        "text": "Founded by Adan Shahzad on a simple idea: high-level finance shouldn't be locked behind a gate. Helping youth break into elite finance and teaching financial survival to underserved communities."
+      },
+      {
+        "year": "2024",
+        "title": "First Summer Program & Essay Challenge",
+        "text": "The first Summer Program (June–July) with 300 participants, the inaugural Global Finance Essay Competition (July–October), the Department of Publications (September) and webinars with Victoria Gong (LSE) and Shayan Kodvavi (L'Oréal) in October."
+      },
+      {
+        "year": "2025",
+        "title": "Outreach Drives, Wintern & Global Alliances",
+        "text": "Orphanage financial-literacy visit (January), Fellowship / Entrepreneurial Summit (February), Ramadan Drive in Lahore and Islamabad (March), Summer Program 2025 (June–July) and the Wintern Program (December) with 700 participants."
+      },
+      {
+        "year": "2026",
+        "title": "Summer Program 2026 & Onsite Outreach",
+        "text": "Summer Program 2026 (June–July), collaborations with Audit Lens, USAEO, EconFlow and Libros Con Sentido, and alumni outreach projects in India, USA, Pakistan, Ghana and more (August–November) — +180 students impacted onsite."
+      }
+    ]
+  },
+  "founder": {
+    "ideologyLead": "Talent is universal, but opportunity is not.",
+    "ideology": "Finance connects with every single aspect of human life — it should never be a limitation. I built FYC to level the playing field, ensuring that every young person, regardless of their background, has an equal opportunity to understand and master the financial forces that shape their world.",
+    "quote": "An investment in knowledge pays the best interest.",
+    "featuresIntro": "Founder Adan Shahzad has been featured across global platforms speaking on youth leadership and financial democratization.",
+    "features": [
+      {
+        "name": "The World in Us",
+        "description": "501(c)(3) global podcast on money management & studying abroad",
+        "url": ""
+      },
+      {
+        "name": "The Capstone Program",
+        "description": "Featured keynote on youth financial empowerment",
+        "url": ""
+      },
+      {
+        "name": "The Professor Kev Show",
+        "description": "Live discussion on financial innovation & youth clubs",
+        "url": ""
+      },
+      {
+        "name": "Nhan Thao Van Hanh",
+        "description": "Vietnamese organisation podcast on financial knowledge for safer migration",
+        "url": ""
+      }
+    ]
+  },
+  "team": [
+    {
+      "id": "adan-shahzad",
+      "name": "Adan Shahzad",
+      "role": "President · Founder · Chief Executive Officer",
+      "short": "CEO",
+      "photo": "/images/team/adan-shahzad.jpg",
+      "credentials": [
+        "Director of Brand and Talent Development | GlobalSVF",
+        "Director Finance | The World in Us 501(c)(3)",
+        "Investment Analyst | BYCIG",
+        "Advisor | Youth Economy Lab 501(c)(3)",
+        "Work experience | MCB",
+        "Work experience | Crimson Education",
+        "Judge – Category Head | Pakistan Young Entrepreneurship Tournament (PYIMS)",
+        "Guest Speaker / Social Work ×12"
+      ],
+      "linkedin": ""
+    },
+    {
+      "id": "aisha-ashraf",
+      "name": "Aisha Ashraf",
+      "role": "Chief Operations Officer",
+      "short": "COO",
+      "photo": "/images/team/aisha-ashraf.jpg",
+      "credentials": [
+        "Team Captain | Pakistan Young Biologist Tournament",
+        "Head of Content Writing | CERN Beamline for Schools (BL4S) Competition",
+        "Blog Writer | Harvard Undergraduate Microbiology Society",
+        "Scientific Writer | Medteentalks",
+        "Blog Writer | Neuronotion",
+        "Director of Publications | Hope Uplift Youth Wing",
+        "Event Head | TEDxISLPineYouth",
+        "Co-author | Anthology 'Harmony of the Silenced Echoes'",
+        "Director Research and Development | Girls on Bikes",
+        "Co-Director Publications | News Narratives"
+      ],
+      "linkedin": ""
+    },
+    {
+      "id": "ahmad-mujtaba",
+      "name": "Ahmad Mujtaba",
+      "role": "Former Chief Operations Officer",
+      "short": "Former COO",
+      "photo": "/images/team/ahmad-mujtaba.jpg",
+      "credentials": [
+        "BBA, Sakarya University, Türkiye",
+        "Team Leader, AIESEC Turkey",
+        "Director Publications, News Narrative",
+        "Founder, Scholvo"
+      ],
+      "linkedin": ""
+    },
+    {
+      "id": "m-usman",
+      "name": "M. Usman AFA MIPA",
+      "role": "Chief Financial Officer · Director FMR",
+      "short": "CFO",
+      "photo": "/images/team/m-usman.jpg",
+      "credentials": [
+        "Assistant Manager – Audit, Assurance & Related Services at BDO Pakistan",
+        "Previously Assistant Manager – Audit, Assurance & Related Services at KPMG"
+      ],
+      "linkedin": "https://www.linkedin.com/in/usmanmuhammad7"
+    },
+    {
+      "id": "zhenyu-li",
+      "name": "Zhenyu Li",
+      "role": "Former Chief Financial Officer",
+      "short": "Former CFO",
+      "photo": "/images/team/zhenyu-li.jpg",
+      "credentials": [
+        "BSc Financial Mathematics and Statistics, London School of Economics",
+        "Investment Intern at Atlanta Wealth",
+        "Business Academy at Goldman Sachs",
+        "Summer Analyst at Galaxy"
+      ],
+      "linkedin": ""
+    },
+    {
+      "id": "m-attabique",
+      "name": "M. Attabique",
+      "role": "Chief Technology Officer",
+      "short": "CTO",
+      "photo": "/images/team/m-attabique.jpg",
+      "credentials": [],
+      "linkedin": ""
+    },
+    {
+      "id": "anjani",
+      "name": "Anjani",
+      "role": "Chief Strategy Officer",
+      "short": "CSO",
+      "photo": "/images/team/anjani.jpg",
+      "credentials": [
+        "Business Development Intern at GB Career Clarity Advisory",
+        "Founder's Office Intern at MindClub Foundation",
+        "Research Intern at ECB Sustainable Youth Foundation",
+        "Policy Research Intern at Institute for Research and Governance"
+      ],
+      "linkedin": ""
+    },
+    {
+      "id": "sadia-sohail",
+      "name": "Sadia Sohail",
+      "role": "Director, Financial Market Research",
+      "short": "Director FMR",
+      "photo": "/images/team/sadia-sohail.jpg",
+      "credentials": [
+        "BSc Business and Economics, Stockholm School of Economics",
+        "Equity Research Analyst at Stockholm Student Investment Fund"
+      ],
+      "linkedin": ""
+    },
+    {
+      "id": "alex-chu",
+      "name": "Alex Chu",
+      "role": "Director of Ambassador Relations",
+      "short": "Ambassadors",
+      "photo": "/images/team/alex-chu.jpg",
+      "credentials": [
+        "Project Developer – CarScout AI",
+        "Executive Board Member, FinFuture Academy"
+      ],
+      "linkedin": ""
+    },
+    {
+      "id": "umar-zafar",
+      "name": "Umar Zafar",
+      "role": "Lead Developer",
+      "short": "Lead Developer",
+      "photo": "/images/team/umar-zafar.jpg",
+      "credentials": [
+        "Intern, Punjab Information Technology Board (PITB)",
+        "Core Team Lead, Girls For Change",
+        "Artificial Intelligence Engineer – Web Developer, Kohler Group",
+        "Lead Developer, VorexCore Solutions"
+      ],
+      "linkedin": ""
+    },
+    {
+      "id": "jaydon-koung",
+      "name": "Jaydon Koung",
+      "role": "Community Manager",
+      "short": "Community",
+      "photo": "/images/team/jaydon-koung.jpg",
+      "credentials": [
+        "Chairman of Green Cobras",
+        "ESF Sustainability Alliance Chair",
+        "Earth Environmental Foundation ESG Ambassador",
+        "Founder of Card4Kids"
+      ],
+      "linkedin": ""
+    }
+  ],
+  "advisors": [
+    {
+      "id": "wardah-muzammil-adv",
+      "name": "Wardah Muzammil",
+      "role": "Advisor",
+      "photo": "/images/team/wardah-muzammil.jpg",
+      "credentials": [
+        "BSc Economics, NUST Business School",
+        "MBA, Bahria University",
+        "Co-Founder and Head of Operations at One Stop Assist"
+      ],
+      "linkedin": "https://www.linkedin.com/in/wardahhere"
+    },
+    {
+      "id": "claudia-scognamiglio",
+      "name": "Claudia Scognamiglio",
+      "role": "Advisor",
+      "photo": "/images/team/claudia-scognamiglio.jpg",
+      "credentials": [
+        "BSc Statistics and Economics, Università degli Studi di Napoli Federico II",
+        "MSc Economics and Finance, Università degli Studi di Napoli Federico II",
+        "Urban Regeneration – Real Assets & Investments at CDP Cassa Depositi e Prestiti"
+      ],
+      "linkedin": ""
+    }
+  ],
+  "speakers": [
+    {
+      "id": "lixu-chen",
+      "name": "Lixu Chen",
+      "topic": "Topic: Building Opportunities Through Networking & Personal Branding",
+      "credentials": [
+        "2× Founder with a fintech exit and Founder of a global NGO",
+        "Built an audience of 16,000+ professionals on LinkedIn",
+        "Advisor to a Series A fintech and international guest speaker"
+      ],
+      "photo": "/images/speakers/lixu-chen.jpg",
+      "instagram": "https://www.instagram.com/p/Da0TgxZAuy9/",
+      "linkedin": "https://www.linkedin.com/in/lixu-chen",
+      "youtube": ""
+    },
+    {
+      "id": "jeevan-deep",
+      "name": "Jeevan Deep",
+      "topic": "Topic: Building a Global Career in Finance",
+      "credentials": [
+        "Finance Professional at JPMorgan Chase",
+        "Master's in Management student at the University of Mannheim",
+        "CFA Level II Candidate",
+        "Experience across investment management, ESG research, and financial consulting"
+      ],
+      "photo": "/images/speakers/jeevan-deep.jpg",
+      "instagram": "https://www.instagram.com/p/Da0S-cEARt1/",
+      "linkedin": "https://www.linkedin.com/in/jeevandeep",
+      "youtube": ""
+    },
+    {
+      "id": "ali-ammar",
+      "name": "Ali Ammar, CFA",
+      "topic": "How I Achieved ACCA and CFA by the Age of 20",
+      "credentials": [
+        "ACCA and CFA charterholder by the age of 20"
+      ],
+      "photo": "/images/speakers/ali-ammar.jpg",
+      "instagram": "https://www.instagram.com/p/Daz6fIxgtAn/",
+      "linkedin": "https://www.linkedin.com/in/ali-ammar-cfa-717825264",
+      "youtube": ""
+    },
+    {
+      "id": "megan-kong",
+      "name": "Megan Kong",
+      "topic": "Topic: The Internship Journey: Applications, Challenges & Lessons Learned",
+      "credentials": [
+        "MSc Criminal Justice Policy at LSE",
+        "UCL Honours graduate in Politics and International Relations",
+        "K.K. Chu Memorial Prize winner at UCL",
+        "Incoming Forensic Consulting Associate at KPMG Hong Kong"
+      ],
+      "photo": "/images/speakers/megan-kong.jpg",
+      "instagram": "https://www.instagram.com/p/DaU_GAlgZpJ/",
+      "linkedin": "https://www.linkedin.com/in/megan-kong-2569691b2",
+      "youtube": ""
+    },
+    {
+      "id": "sabrina-manero",
+      "name": "Sabrina Manero",
+      "topic": "Breaking into Goldman Sachs: Internship Experience & Recruitment Process",
+      "credentials": [
+        "Neuroscience and Economics student at Duke University",
+        "Incoming Analyst at Goldman Sachs",
+        "Private Equity Intern at OMERS",
+        "Investment Research Intern at Stewarding Water"
+      ],
+      "photo": "/images/speakers/sabrina-manero.jpg",
+      "instagram": "https://www.instagram.com/p/DaQW7_eoBzH/",
+      "linkedin": "https://www.linkedin.com/in/sabrina-manero",
+      "youtube": ""
+    },
+    {
+      "id": "jason-lum",
+      "name": "Jason Lum",
+      "topic": "Breaking into Investment Banking & Global Finance Careers",
+      "credentials": [
+        "Founder & Managing Director of JHL Consulting Group Inc",
+        "Helped 300+ students secure roles at firms including Morgan Stanley, Deloitte, and other leading global companies",
+        "Former Investment Banking (M&A) Summer Analyst at CIBC Capital Markets",
+        "Former Private Equity Analyst, Angel Investor, and Board Director at the Ottawa Real Estate Investors Organization"
+      ],
+      "photo": "/images/speakers/jason-lum.jpg",
+      "instagram": "https://www.instagram.com/p/DaQW62nKe7P/",
+      "linkedin": "https://www.linkedin.com/in/jasonlum7",
+      "youtube": ""
+    },
+    {
+      "id": "caroline-gao",
+      "name": "Caroline Gao",
+      "topic": "Corporate Journey: From Harvard to Consulting",
+      "credentials": [
+        "Government and Economics student at Harvard University",
+        "U.S. Presidential Scholar, Coca-Cola Scholar, and U.S. Senate Youth Program Scholar",
+        "Associate Consultant Intern at Bain & Company",
+        "M&A Deal Advisory Intern at KPMG Singapore",
+        "Global Strategy & Corporate Development Intern at The Coca-Cola Company",
+        "Jane Street Insight Fellow",
+        "Girls Who Invest Scholar",
+        "Associate Director at the Harvard Undergraduate Consulting Group"
+      ],
+      "photo": "/images/speakers/caroline-gao.jpg",
+      "instagram": "https://www.instagram.com/p/DaQW5VpIqYz/",
+      "linkedin": "https://www.linkedin.com/in/caroline-g",
+      "youtube": ""
+    },
+    {
+      "id": "ledi-maisuradze",
+      "name": "Ledi Maisuradze",
+      "topic": "Day in the Life of an Asset Management Tax Associate",
+      "credentials": [
+        "Asset Management Tax Associate at PwC and CPA Candidate",
+        "Former Tax Intern at KPMG and BDO, specializing in corporate and international tax",
+        "Magna Cum Laude graduate in BBA Accounting from the Zicklin School of Business, with minors in Mathematics and FinTech",
+        "Caucasus University: Economics courses towards Bachelor's degree at Tbilisi, Georgia (summa cum laude)"
+      ],
+      "photo": "/images/speakers/ledi-maisuradze.jpg",
+      "instagram": "https://www.instagram.com/p/DaQW3xLop9J/",
+      "linkedin": "",
+      "youtube": ""
+    },
+    {
+      "id": "hooria-riasat",
+      "name": "Hooria Riasat",
+      "topic": "Can Auditors Catch Every Fraud? Audit Reports, Fraud Detection and Auditor Responsibilities",
+      "credentials": [
+        "Audit Associate at KPMG",
+        "Chartered Accountant finalist"
+      ],
+      "photo": "/images/speakers/hooria-riasat.jpg",
+      "instagram": "https://www.instagram.com/p/DaQW0sjortK/",
+      "linkedin": "https://www.linkedin.com/in/hooria-riasat-70134b29b",
+      "youtube": ""
+    },
+    {
+      "id": "wardah-muzammil",
+      "name": "Wardah Muzammil",
+      "topic": "LinkedIn for Business: Personal Branding, Freelance Clients & Growing Income",
+      "credentials": [
+        "BSc Economics, NUST Business School",
+        "MBA Marketing, Bahria University",
+        "Co-Founder and Head of Operations at One Stop Assist"
+      ],
+      "photo": "/images/speakers/wardah-muzammil.jpg",
+      "instagram": "https://www.instagram.com/p/DaQWureILZx/",
+      "linkedin": "https://www.linkedin.com/in/wardahhere",
+      "youtube": ""
+    },
+    {
+      "id": "muhammad-usman",
+      "name": "Muhammad Usman",
+      "topic": "ESG & Sustainability Reporting: Insights into IFRS S1, IFRS S2 and Assurance",
+      "credentials": [
+        "Assistant Manager – Audit, Assurance & Related Services at BDO Pakistan",
+        "Previously Assistant Manager at KPMG",
+        "5+ years of experience in external audit and assurance (Pakistan & KSA)"
+      ],
+      "photo": "/images/speakers/muhammad-usman.jpg",
+      "instagram": "https://www.instagram.com/p/DaQWtEpocmM/",
+      "linkedin": "https://www.linkedin.com/in/usmanmuhammad7",
+      "youtube": ""
+    },
+    {
+      "id": "jimmy-zhang",
+      "name": "Jimmy Zhang",
+      "topic": "How AI Startups Get Funded in the Age of Venture Capital (8 week program)",
+      "credentials": [
+        "BSc Philosophy, Politics and Economics @LSE",
+        "Prev: Investment Analyst at Hearst Ventures and Zhen Fund",
+        "Board Director at LSE Entrepreneurs"
+      ],
+      "photo": "/images/speakers/jimmy-zhang.jpg",
+      "instagram": "https://www.instagram.com/p/DUiQG2TDM1p/",
+      "linkedin": "https://www.linkedin.com/in/jimmy-zhang-600835247",
+      "youtube": ""
+    },
+    {
+      "id": "mahad-mirza",
+      "name": "Mahad Mirza",
+      "topic": "Stocks & Investments Comprehensive Analysis (8 week program)",
+      "credentials": [
+        "BSc Accounting and Finance @Bristol",
+        "Business Analyst at Sherman Securities"
+      ],
+      "photo": "/images/speakers/mahad-mirza.jpg",
+      "instagram": "https://www.instagram.com/p/DUiQEUhjEqv/",
+      "linkedin": "https://www.linkedin.com/in/muhammad-mahad-mirza-a29a64124",
+      "youtube": ""
+    },
+    {
+      "id": "sana-imran",
+      "name": "Sana Imran",
+      "topic": "A Day in the Life of a PwC Consultant",
+      "credentials": [
+        "Management Consulting Associate at PwC",
+        "BSc Economics and Data Science from UC Berkeley",
+        "Helped Fortune 500 clients solve complex problems using AI and data-driven strategy"
+      ],
+      "photo": "/images/speakers/sana-imran.jpg",
+      "instagram": "https://www.instagram.com/p/DNwnEv9ZH0P/",
+      "linkedin": "https://www.linkedin.com/in/sanaimran1",
+      "youtube": ""
+    },
+    {
+      "id": "abdur-razzak",
+      "name": "Abdur Razzak",
+      "topic": "Digital Assets and Technologies",
+      "credentials": [
+        "Incoming Machine Learning Engineer at Eli Lilly",
+        "President at Brunel Society of Blockchain",
+        "7× Hackathon Awards",
+        "Blockchain Developer"
+      ],
+      "photo": "/images/speakers/abdur-razzak.jpg",
+      "instagram": "https://www.instagram.com/p/DNwnDBy5H4r/",
+      "linkedin": "https://www.linkedin.com/in/-abdur-razzak",
+      "youtube": ""
+    },
+    {
+      "id": "iskandar-vanblarcum",
+      "name": "Iskandar Vanblarcum",
+      "topic": "Traditional Finance vs. Decentralised Finance",
+      "credentials": [
+        "Vice President of Business Development",
+        "Global Head of Institutional Sales and Business Development at OKX",
+        "Former MD at Barclays"
+      ],
+      "photo": "/images/speakers/iskandar-vanblarcum.jpg",
+      "instagram": "https://www.instagram.com/p/DMVB2rBt2FB/",
+      "linkedin": "https://www.linkedin.com/in/iskandar-vanblarcum",
+      "youtube": ""
+    },
+    {
+      "id": "gun-clawvuthinan",
+      "name": "Gun Clawvuthinan",
+      "topic": "DeFi & DEX",
+      "credentials": [
+        "Community Lead at Uniswap",
+        "Founder & CEO at Ape X Crypto",
+        "BSc Philosophy and Economics, London School of Economics"
+      ],
+      "photo": "/images/speakers/gun-clawvuthinan.jpg",
+      "instagram": "https://www.instagram.com/p/DMVB1wxNjv0/",
+      "linkedin": "https://www.linkedin.com/in/gun-clawvuthinan",
+      "youtube": ""
+    },
+    {
+      "id": "ryan-chi",
+      "name": "Ryan Chi",
+      "topic": "Product & Entrepreneurship",
+      "credentials": [
+        "BBA Global Business Studies with CS at CUHK",
+        "Co-president of 0xU",
+        "Founder of Sigmaboy.ai, AIME.DOG",
+        "Member of Solana China"
+      ],
+      "photo": "/images/speakers/ryan-chi.jpg",
+      "instagram": "https://www.instagram.com/p/DMVB0zrNQyQ/",
+      "linkedin": "https://www.linkedin.com/in/mrryanchi",
+      "youtube": ""
+    },
+    {
+      "id": "armaan-nagra",
+      "name": "Armaan Nagra",
+      "topic": "Breaking Into Finance as a Tech Student: Maximizing University and Excelling in Finance Internships",
+      "credentials": [
+        "Computer Science at The University of Warwick",
+        "5 A* in A-level",
+        "Spring Intern at Bank of America and Nomura",
+        "Experience at investment and quant firms",
+        "Y Combinator Summer School",
+        "Founder in Residence at Entrepreneurs First"
+      ],
+      "photo": "/images/speakers/armaan-nagra.jpg",
+      "instagram": "https://www.instagram.com/p/DKz92Gpt25c/",
+      "linkedin": "https://www.linkedin.com/in/armaan-nagra",
+      "youtube": ""
+    },
+    {
+      "id": "victoria-gong",
+      "name": "Victoria Gong",
+      "topic": "Careers in Investment Banking, insight programs and internship opportunities",
+      "credentials": [
+        "Investment Banking Analyst, J.P. Morgan",
+        "Spring Intern, Blackstone",
+        "BSc Accounting and Finance, LSE"
+      ],
+      "photo": "/images/speakers/victoria-gong.jpg",
+      "instagram": "https://www.instagram.com/p/DKhPiRTtH9R/",
+      "linkedin": "https://www.linkedin.com/in/y0726gong",
+      "youtube": ""
+    },
+    {
+      "id": "alexandra-roostalu",
+      "name": "Alexandra Roostalu",
+      "topic": "M&A Due Diligence, Choosing a Career and Studying & Working in the UK",
+      "credentials": [
+        "Senior Associate, M&A Transaction Services at Deloitte",
+        "BSc Economic History, LSE"
+      ],
+      "photo": "/images/speakers/alexandra-roostalu.jpg",
+      "instagram": "https://www.instagram.com/p/DKhPhiqNarD/",
+      "linkedin": "https://www.linkedin.com/in/alexandra-roostalu-6a467b1a4",
+      "youtube": ""
+    },
+    {
+      "id": "shayan-kodvavi",
+      "name": "Shayan Kodvavi, CFA",
+      "topic": "Careers in Finance: Banking, Accounting, Investment Management & Corporate Finance",
+      "credentials": [
+        "Divisional Controller, L'Oréal Pakistan",
+        "CFA charterholder"
+      ],
+      "photo": "/images/speakers/shayan-kodvavi.jpg",
+      "instagram": "https://www.instagram.com/p/DA_oZLcO9ID/",
+      "linkedin": "https://www.linkedin.com/in/shayankodvavi",
+      "youtube": ""
+    },
+    {
+      "id": "rohaba-gulzar",
+      "name": "Rohaba Gulzar",
+      "topic": "Judge — FYC Global Finance Essay Competition",
+      "credentials": [
+        "LUMS Suleman Dawood School of Business (SDSB)"
+      ],
+      "photo": "/images/speakers/rohaba-gulzar.jpg",
+      "instagram": "https://www.instagram.com/p/DATLu1cov_a/",
+      "linkedin": "",
+      "youtube": ""
+    },
+    {
+      "id": "fatima-maqsood",
+      "name": "Fatima Maqsood",
+      "topic": "Judge — FYC Global Finance Essay Competition",
+      "credentials": [
+        "NUST Business School (NBS)"
+      ],
+      "photo": "/images/speakers/fatima-maqsood.jpg",
+      "instagram": "https://www.instagram.com/p/DATMAKbIy1x/",
+      "linkedin": "",
+      "youtube": ""
+    },
+    {
+      "id": "sahibzada-ahmad-bugvi",
+      "name": "Sahibzada Ahmad Bugvi",
+      "topic": "Why Should You Start a Business Instead of a 9–5 Job?",
+      "credentials": [
+        "Director of Finance and Administration, Board of Revenue, Government of Punjab",
+        "MS Business Management and Finance",
+        "13+ years of teaching experience, including Aitchison College (Accounting, A Levels)"
+      ],
+      "photo": "/images/speakers/sahibzada-ahmad-bugvi.jpg",
+      "instagram": "https://www.instagram.com/p/C9IDtwdI6n0/",
+      "linkedin": "",
+      "youtube": ""
+    }
+  ],
+  "partners": [
+    {
+      "name": "USAEO – USA Economics Olympiad",
+      "description": "The premier national competition for high school economists. Free, open and mission-driven, USAEO is a registered 501(c)(3) nonprofit that hosts free national competitions (Quiz Bowl, Essay, National Finals), offers free live workshops taught by university economists, provides a complete open curriculum, supports student-led chapters in high schools across the country and runs a student research program.",
+      "url": "https://usaeo.org/",
+      "category": "Research & Academic",
+      "tag": "Premier National Competition"
+    },
+    {
+      "name": "EconFlow",
+      "description": "A comprehensive, fully gamified and personalized financial literacy platform that turns complex economics into engaging game-like experiences. EconFlow tailors lessons and features to each partner's curriculum and offers separately versioned deployments built specifically for their students.",
+      "url": "https://econflow.org/",
+      "category": "Finance & Wealth Building",
+      "tag": "Gamified Financial EdTech"
+    },
+    {
+      "name": "Audit Lens",
+      "description": "A platform that makes complex financial concepts, corporate governance, AI-driven fraud detection and international auditing standards accessible and practical through real-world analysis.",
+      "url": "",
+      "category": "Research & Academic",
+      "tag": "Corporate Governance & Fraud Detection"
+    },
+    {
+      "name": "The Capstone Program",
+      "description": "A selective exposure and mentorship accelerator connecting high-potential university students across Pakistan with one-on-one mentors and real workplaces. Free for every selected fellow.",
+      "url": "https://www.thecapstoneprogram.org/",
+      "category": "Research & Academic",
+      "tag": "Exposure & Mentorship Accelerator"
+    },
+    {
+      "name": "The Professor Kev Show",
+      "description": "An interview podcast hosted by business professor Kevin that spotlights student entrepreneurs and young startup founders, bridging the gap between education and real-world business with actionable advice for the next generation of youth leaders.",
+      "url": "",
+      "category": "Media & Community",
+      "tag": "Media Partner & Podcast"
+    },
+    {
+      "name": "Girls For Change",
+      "description": "A student-led, youth-run social impact organization in Pakistan dedicated to dismantling local social stigmas, addressing limited access to healthcare and education, and cultivating local leadership.",
+      "url": "",
+      "category": "Media & Community",
+      "tag": "Youth Social Impact in Pakistan"
+    },
+    {
+      "name": "The World In Us (TWIU)",
+      "description": "A student-led 501(c)(3) nonprofit fostering early cross-cultural awareness and active global citizenship among K–8 youth through peer-to-peer programs like its signature Cultural Discovery Camps.",
+      "url": "https://www.theworldinus.org/",
+      "category": "Media & Community",
+      "tag": "501(c)(3) Cross-Cultural Non-Profit"
+    },
+    {
+      "name": "Nhan Thao Van Hanh (NTVH)",
+      "description": "A youth-led community organization promoting safe migration and combating human trafficking through digital campaigns, resource handbooks, a dedicated mobile app and in-person classes in crucial border regions.",
+      "url": "",
+      "category": "Media & Community",
+      "tag": "Safe Migration & Anti-Trafficking"
+    },
+    {
+      "name": "Mompreneur",
+      "description": "A youth-led social enterprise empowering mother-led micro-businesses and female economic independence through entrepreneurial training, financial literacy workshops and digital marketplace access.",
+      "url": "",
+      "category": "Finance & Wealth Building",
+      "tag": "Female Economic Independence"
+    },
+    {
+      "name": "Libros Con Sentido",
+      "description": "A youth-led nonprofit promoting literacy, quality education and access to opportunities for young people. Accredited by national youth frameworks including SENAJU and the Municipalidad de Lima.",
+      "url": "",
+      "category": "Media & Community",
+      "tag": "Youth Literacy & Opportunities"
+    },
+    {
+      "name": "C.A.S.H. Club",
+      "description": "A student-led global nonprofit and investment network educating high school students about financial markets and investing, giving them the tools, mentorship and confidence to own their financial futures.",
+      "url": "https://realcashclub.lovable.app/",
+      "category": "Finance & Wealth Building",
+      "tag": "High School Investment Network"
+    },
+    {
+      "name": "The Business Meridian",
+      "description": "An international media platform and digital newsroom delivering global business intelligence, financial analysis and technological innovation, tracking market trends, policy shifts and grassroots startup growth.",
+      "url": "",
+      "category": "Media & Community",
+      "tag": "Official Media Partner"
+    },
+    {
+      "name": "Financecon",
+      "description": "A youth-driven open-access platform democratizing finance, economics and quantitative literacy through study modules, digital resources and an online community covering corporate finance, microeconomics, accounting and business mathematics.",
+      "url": "https://financeconn.com/",
+      "category": "Research & Academic",
+      "tag": "Open-Access Financial Education"
+    },
+    {
+      "name": "Empty Streets Organization",
+      "description": "A global, youth-led 501(c)(3) nonprofit founded in Houston, Texas, combating human trafficking, supporting survivors and expanding prevention education through 60+ student-run chapters and hands-on survivor aid.",
+      "url": "https://theemptystreets.org/",
+      "category": "Media & Community",
+      "tag": "501(c)(3) Anti-Trafficking Network"
+    },
+    {
+      "name": "Moneyplotter",
+      "description": "A student-founded financial literacy platform making personal finance engaging and risk-free through an interactive simulation ecosystem built on real market data — investing, budgeting, borrowing and saving.",
+      "url": "https://moneyplotter.com/",
+      "category": "Finance & Wealth Building",
+      "tag": "Market Simulation Platform"
+    },
+    {
+      "name": "Empiric Investing",
+      "description": "A youth-driven financial research platform and data tool that turns raw SEC filings into free investment resources for students. Recently acquired by the student-led 501(c)(3) nonprofit The Youth Economy Lab (YEL).",
+      "url": "https://empiricinvesting.me/",
+      "category": "Finance & Wealth Building",
+      "tag": "SEC Financial Data Tool"
+    },
+    {
+      "name": "Youth Economy Lab (YEL)",
+      "description": "A student-led 501(c)(3) global network providing free, open-access education across economics, finance and policy. Founded in Dubai, YEL serves 8,000+ members in 100+ countries through chapters, global essay challenges and seasonal cohorts, backed by recognition such as the IB Global Youth Action Fund.",
+      "url": "https://www.youtheconomylab.com/",
+      "category": "Research & Academic",
+      "tag": "Global Economics & Policy Network"
+    },
+    {
+      "name": "The Churchill Fund",
+      "description": "A student-run global investment organization connecting analysts across 12 leading secondary schools in North America and the UK. It runs a multi-strategy portfolio, a 10-week technical training program and the annual Churchill Investment Competition hosted at Columbia Business School.",
+      "url": "https://thechurchillfund.org/fund",
+      "category": "Finance & Wealth Building",
+      "tag": "Global Investment Network"
+    },
+    {
+      "name": "Finance4All Meta",
+      "description": "A global, youth-driven initiative making quantitative finance, machine learning and economics accessible through research fellowships, investing competitions, student-led publishing, quant labs and structured bootcamps.",
+      "url": "https://www.finance4all.net/",
+      "category": "Research & Academic",
+      "tag": "Quantitative Finance & ML"
+    },
+    {
+      "name": "Rise & Rights Initiative (RRI)",
+      "description": "A student-based, youth-led nonprofit in Pakistan promoting legal rights, youth development and women's empowerment, giving young people a structured platform to drive change in their communities.",
+      "url": "",
+      "category": "Media & Community",
+      "tag": "Legal Rights & Youth Empowerment"
+    }
+  ],
+  "techPartner": {
+    "name": "VorexCore Solutions",
+    "label": "Official Technology Partner",
+    "description": "VorexCore Solutions is the software studio behind the Financial Youth Club's digital platform. Led by FYC Lead Developer Umar Zafar, the team designs, builds and maintains this website, the FYC manager portal and the club's wider digital infrastructure — helping a youth-led nonprofit run a professional, scalable online presence.",
+    "url": "https://www.instagram.com/vorexcoresolutions/"
+  },
+  "programs": [
+    {
+      "slug": "summer-program",
+      "name": "FYC Global Summer Program",
+      "tagline": "Our flagship intensive — elite sector deep-dives, mentorship and grassroots social action.",
+      "meta": [
+        "4 Weeks",
+        "Virtual + Onsite",
+        "Global"
+      ],
+      "cover": "/images/gallery/outreach-02.jpg",
+      "body": "The Financial Youth Club presents the **FYC Global Summer Program**: an intensive, high-impact summer program designed to give you hands-on exposure, guided by industry experts and global university mentors. Our flagship program selects competitive cohorts of young leaders for an intensive, three-layered experience.\n\n## 1. Elite Sector Deep-Dives\nWe move past textbook formulas to explore the real-world mechanics of global finance. Cohorts undergo live masterclasses covering:\n\n- **Core Corporate Functions:** Investment Banking, Private Equity and Venture Capital.\n- **Markets & Strategy:** Hedge Funds, Asset Management and Strategic Consulting.\n- **The Frontiers of FinTech:** Decentralized Finance (DeFi), Digital Assets and Web3 architectures.\n\n## 2. Mentorship That Matters\nWe bridge the networking gap by connecting students directly with young professionals and mentors from top-tier institutions like **Goldman Sachs, J.P. Morgan, PwC, Bank of America, Deloitte, LSE, Harvard and more**. Through career AMAs, small-group coffee chats and curated resource banks, students get the exact blueprints needed to crack competitive recruitment cycles.\n\n## 3. Grassroots Social Action\n*The graduation requirement — added in 2026 and forward.*\n\nKnowledge is meant to be shared. To graduate, every cohort member must launch a local community project.\n\n- **Field Research:** Students interview people in their neighborhoods to map real-world financial anxieties, inflation pain points and banking deficits.\n- **Literacy Workshops:** Students translate their corporate finance training into everyday survival tools, delivering free workshops to underserved public schools, orphanages, local marketplace vendors and domestic workers.\n\n## Additional Benefits\n- **Live Stock Market Simulation & Gamified Financial Literacy Modules:** Test your investment strategies and become financially aware in real time alongside your peers.\n- **Global Coffee Chats & Networking:** Connect with ambitious, like-minded students from around the world in small-group virtual coffee chats.\n- **Expert Mentorship:** Direct career insights through interactive sessions, real-world case studies and Q&As with mentors affiliated with Goldman Sachs, J.P. Morgan, Bank of America, Barclays, Bain & Company, Deloitte, KPMG, PwC, Coca-Cola, L'Oréal, BDO Pakistan, Harvard University, University of Pennsylvania, UC Berkeley, University College London, University of Warwick, University of Bristol, Brunel University, Hong Kong University, LUMS, London School of Economics, the Pakistan Stock Exchange (PSX) and more.\n\n## Our Subsidized, Equity-Driven Model\nWe practice the sustainable finance we teach. The Financial Youth Club operates on an equity-first, subsidized funding model. While our intensive flagship Summer Program uses a cohort fee to cover vital operational infrastructure, we ensure that financial limitations never gate-keep potential.\n\nWe maintain a strict **need-blind admissions policy**: full fee waivers and 100% scholarships are readily guaranteed for any student facing financial hardship. By using premium tracks to stabilize our ecosystem, absolutely everything else we do — including our global essay challenges, open-source resource vaults and localized workshops — is delivered completely free of cost.\n\nWe also believe in radical accessibility. That is why we post all of our premium summer program resources, institutional career roadmaps and presentation decks completely free online. Anyone, anywhere in the world, can access our tools to start closing the financial divide in their own community.",
+      "stats": [
+        {
+          "value": "300",
+          "label": "2024 participants"
+        },
+        {
+          "value": "150",
+          "label": "2025 participants"
+        },
+        {
+          "value": "200",
+          "label": "2026 participants"
+        },
+        {
+          "value": "+180",
+          "label": "Students reached through onsite community outreach projects"
+        }
+      ],
+      "hallOfFame": [
+        {
+          "year": "2024",
+          "name": "Dua Shafi",
+          "country": "Pakistan",
+          "school": "LUMS, BSc Economics",
+          "linkedin": "https://www.linkedin.com/in/duaa-s-596927243"
+        },
+        {
+          "year": "2025",
+          "name": "Shyngyskhan Adykhan",
+          "country": "Hong Kong",
+          "school": "HKU",
+          "linkedin": "https://www.linkedin.com/in/shyngyskhan-adykhan-0479a8251"
+        },
+        {
+          "year": "2025",
+          "name": "Winnie Wu",
+          "country": "United States",
+          "school": "Stanford University",
+          "linkedin": "https://www.linkedin.com/in/winnie-wu-636705311"
+        },
+        {
+          "year": "2025",
+          "name": "Adil Imran",
+          "country": "United Kingdom",
+          "school": "Durham University",
+          "linkedin": "https://www.linkedin.com/in/adil-i-779306292"
+        },
+        {
+          "year": "2026",
+          "name": "Aaminah Khondker",
+          "country": "United States",
+          "school": "",
+          "linkedin": "https://www.linkedin.com/in/aaminah-khondker-8a4045368"
+        },
+        {
+          "year": "2026",
+          "name": "Maarib Ur Rehman",
+          "country": "Pakistan",
+          "school": "IBA",
+          "linkedin": "https://www.linkedin.com/in/maarib-ur-rehman-b65456246"
+        },
+        {
+          "year": "2026",
+          "name": "Iman Maltiti Hamza",
+          "country": "Ghana",
+          "school": "",
+          "linkedin": ""
+        }
+      ],
+      "cta": {
+        "label": "Join the FYC community for the next intake",
+        "url": "https://chat.whatsapp.com/HzUA3qjzlweGWUhhOJtraC"
+      }
+    },
+    {
+      "slug": "wintern",
+      "name": "FYC Wintern Program 2025–2026",
+      "tagline": "A two-week winter crash course in finance, startups, AI and the stock market.",
+      "meta": [
+        "2 Weeks",
+        "Virtual",
+        "Global"
+      ],
+      "cover": "/images/gallery/outreach-14.jpg",
+      "body": "Students explore Finance, Startups, AI Innovations and the Stock Market.\n\nThe Financial Youth Club presents **FYC Wintern**: a short, high-impact winter crash course designed to give you hands-on exposure to modern finance and entrepreneurship, guided by industry experts and global university mentors.\n\n## What You Will Learn: 3 Core Short Courses\nOver two intensive weeks, you will dive into three specialized, practical modules led by professionals and top university students:\n\n- **AI, Venture Capital & Startups** — led by Jimmy Zhang (PPE, London School of Economics). Explore the cutting edge of technology and entrepreneurship, learning how artificial intelligence is reshaping industries and how venture capitalists evaluate early-stage startups.\n- **The Stock Market & Global Investing** — led by Mahad Mirza (Accounting & Finance, University of Bristol). Demystify equity markets, learn how stocks are valued and traded, and apply your knowledge in a live, interactive Stock Market Simulation.\n- **Corporate Accounting & Financial Statements** — led by Muhammad Usman (formerly KPMG, currently BDO Pakistan). Move beyond textbook theory to learn how real-world businesses operate by reading, analyzing and interpreting core corporate financial statements.\n\n## The Experience & Program Highlights\n- **Final Capstone Project:** Apply everything you have learned across all three modules in a practical final project.\n- **Live Stock Market Simulation:** Test your investment strategies in real time alongside your peers.\n- **Global Coffee Chats & Networking:** Connect with like-minded students from around the world in small-group virtual coffee chats.\n- **Expert Mentorship:** Interactive sessions, real-world case studies and Q&As with mentors affiliated with KPMG, BDO Pakistan, LSE, the University of Bristol, the Pakistan Stock Exchange (PSX) and more.\n\n## Graduation Outcomes & Rewards\nStudents who actively participate in the sessions and complete the final project graduate with:\n\n- Fast-track eligibility for FYC's Semester-Long Advanced Program (100% free of cost)\n- An official Certificate of Completion for your resume, LinkedIn and university applications\n- Consideration for a personalized Letter of Recommendation based on project and cohort performance",
+      "stats": [
+        {
+          "value": "700",
+          "label": "Participants in the 2025 Winter Program"
+        },
+        {
+          "value": "100%",
+          "label": "Acceptance to general resource courses"
+        }
+      ],
+      "hallOfFame": [
+        {
+          "year": "2025",
+          "name": "Zain Saleem",
+          "country": "Pakistan",
+          "school": "IBA",
+          "linkedin": "https://www.linkedin.com/in/zain-saleem-569248287"
+        },
+        {
+          "year": "2025",
+          "name": "Jafor Taier",
+          "country": "Bangladesh",
+          "school": "University of Dhaka",
+          "linkedin": "https://www.linkedin.com/in/jafor-taier-2a7855153"
+        }
+      ],
+      "cta": {
+        "label": "Join the FYC community",
+        "url": "https://chat.whatsapp.com/HzUA3qjzlweGWUhhOJtraC"
+      }
+    },
+    {
+      "slug": "essay-competition",
+      "name": "FYC Global Finance Essay Competition 2026",
+      "tagline": "Share your story. Inspire change. Free to enter, open to students worldwide.",
+      "meta": [
+        "Free entry",
+        "Online",
+        "3 Divisions"
+      ],
+      "cover": "/images/gallery/outreach-07.jpg",
+      "body": "## Key Details\n\n| Key Details | Information |\n|---|---|\n| **Primary Theme** | *A Personal Struggle with Finance: Turning Challenges into Growth* |\n| **Applications Open** | 25 August 2026 |\n| **Submission Deadline** | 20 December 2026 at 11:59 p.m. EST *(21 December at 10:29 a.m. IST)* |\n| **Results Announced** | March 2027 |\n| **Submission Format** | PDF submission via the official form |\n| **Recognition & Awards** | Gold, Silver and Bronze Medals (top 3 in each category) + Certificates of Participation |\n\n## 1. About the Competition\nThe **FYC Global Finance Essay Competition** invites students from around the world to explore finance through personal experience, economic questions, financial challenges, technology and critical analysis. The competition rewards thoughtful writing, authentic reflection, financial awareness, originality and strong critical thinking.\n\nParticipants are welcome to approach finance from different perspectives. A powerful submission may come from an everyday financial experience, an observation about society, a difficult economic question, an investigation into financial markets, or an exploration of emerging technologies such as artificial intelligence and fintech. **Entry is completely free, with zero hidden fees at any stage.**\n\n## 2. Official Theme\n**Primary Theme:** *\"A Personal Struggle with Finance: Turning Challenges into Growth\"*\n\nYour essay should explore a financial challenge, experience, observation or turning point and explain what you learned from it. The strongest essays go beyond simply telling a story: they examine the meaning of the experience and connect it to broader ideas such as financial literacy, opportunity, inequality, access to financial services, economic decision-making, resilience or social impact.\n\n**What the theme does NOT require:**\n\n- You do not need to write about extreme hardship.\n- You do not need to discuss private or sensitive family financial information.\n- You do not need to use complicated financial terminology.\n- You do not need to present yourself as an expert in finance.\n\n## 3. Alternative Essay Topics\nParticipants may choose the Primary Theme or one of the alternative topics below, designed for students who wish to explore finance, economics, technology or financial markets through a more analytical lens.\n\n### Track A — Finance, Society & Development\n1. **Financial Inclusion: Can Technology Close the Wealth Gap?** Explore how mobile banking, fintech, digital payments or other innovations can expand access to financial services.\n2. **Why Do Some Countries Stay Poor? The Role of Finance in Economic Development.** Examine how financial institutions, investment, access to capital, education or economic policy influence development.\n3. **Inflation: More Than Rising Prices — Who Really Pays the Price?** Analyze how inflation affects households, businesses, savers, borrowers and different socioeconomic groups.\n\n### Track B — Finance & Economics\n1. **Behavioral Finance: Why Do Investors Make Irrational Decisions?** Explore psychological biases such as loss aversion, overconfidence, herd behavior and fear of missing out.\n2. **Can Financial Markets Ever Be Truly Efficient?** Evaluate the Efficient Market Hypothesis and consider whether investor behavior, market anomalies and information can challenge it.\n3. **Why Do Interest Rates Matter So Much?** Analyze how interest rates influence inflation, borrowing, saving, investment, businesses and economic growth.\n\n### Track C — Advanced Finance & Technology\n1. **Can AI Predict Financial Markets?** Examine whether artificial intelligence and machine learning can meaningfully forecast market movements and where their limitations lie.\n2. **Algorithmic Trading: Innovation or Unfair Advantage?** Explore how automated and high-frequency trading has transformed financial markets and whether it creates advantages that should concern regulators.\n3. **Can Game Theory Explain Financial Markets?** Apply strategic decision-making and game theory to investors, companies, markets or other financial situations.\n\n> **Important note:** Alternative topics do not require high-level knowledge. Judges evaluate the quality of reasoning, evidence, originality and analysis appropriate to the participant's division — not the complexity of financial terminology. Participants may approach an alternative topic from an economic, mathematical, technological, historical, social or personal perspective where appropriate.\n\n## 4. Divisions & Eligibility\nParticipants must submit under the division corresponding to their **educational status at the time of submission**. Gap-year applicants are eligible for Division 2 provided they are 19 years old or younger.\n\n| Division | Eligible Participants | Recommended Focus |\n|---|---|---|\n| **Division 1** | High School Grades 9–10 | Personal experience, financial awareness, lessons learned and clear reflection. |\n| **Division 2** | High School Grades 11–12 + gap-year students (up to age 19) | Deeper analysis of personal experience and its connection to financial/economic ideas. |\n| **Division 3** | University Years 1–2 | Mature analysis, stronger conceptual connections, critical thinking and broader implications. |\n\n## 5. Word Count Requirements\nThe word count applies to the main essay body. **The title, bibliography/references and optional footnotes are excluded.** Essays substantially exceeding the maximum may be penalized.\n\n| Division | Target Word Count | Maximum Limit |\n|---|---|---|\n| **Division 1** | 800–1,000 words | 1,100 words |\n| **Division 2** | 1,200–1,500 words | 1,600 words |\n| **Division 3** | 1,500–1,800 words | 1,900 words |\n\n## 6. How to Write a Strong Submission\n- **Start with a meaningful experience or question:** Choose something that genuinely changed the way you think about money, markets, opportunity or financial decision-making.\n- **Build an argument with purpose:** Avoid simply describing facts. Establish a clear central idea and make each major paragraph contribute to it.\n- **Connect the topic to bigger ideas:** Ask what your experience or question reveals about financial literacy, inequality, incentives, opportunity, markets, technology, institutions or society.\n- **Show growth or intellectual development:** For personal essays, explain what changed in your thinking. For analytical essays, show how your understanding developed as you considered evidence, competing explanations or limitations.\n- **End with insight:** Leave the reader with a clear, memorable lesson, argument or implication rather than repeating the introduction.\n\n## 7. Suggested Essay Structure\n- **For the Primary Theme:** Introduction → Experience → Reflection & Financial Analysis → Growth & Perspective → Broader Implications → Conclusion\n- **For Alternative Topics:** Introduction & Thesis → Background → Analysis & Evidence → Counterargument or Limitations → Implications → Conclusion\n\n## 8. Judging Criteria\n\n| Criterion | Weight | What Judges Look For |\n|---|---|---|\n| **Depth of Insight** | 20% | Meaningful understanding of the financial issue and thoughtful conclusions. |\n| **Personal Reflection** | 15% | Genuine reflection, self-awareness and learning from the experience where applicable. |\n| **Originality & Perspective** | 15% | A distinctive voice, idea, interpretation or perspective. |\n| **Connection to Finance** | 15% | Effective connection to financial literacy, economic ideas, markets, opportunity, access or decision-making. |\n| **Critical Thinking** | 15% | Moves beyond description to analyze causes, consequences, assumptions, evidence and broader implications. |\n| **Storytelling & Communication** | 10% | A coherent, purposeful and compelling narrative or argument. |\n| **Structure & Writing Quality** | 10% | Clear organization, appropriate language, grammar, transitions and presentation. |\n\n## 9. Official Formatting Requirements\n- **File format:** PDF only\n- **Page size:** A4\n- **Margins:** 1 inch on all sides\n- **Font:** Times New Roman\n- **Title:** 16 pt, bold, centered\n- **Section headings:** 12 pt, bold\n- **Body font size:** 12 pt\n- **Line spacing:** 1.5\n- **Text alignment:** Justified or left-aligned\n- **Page numbers:** Required\n- **Paragraphs:** Clear paragraph breaks; do not use excessive spacing\n- **Recommended file name:** FirstName_LastName_Division_EssayTitle.pdf\n\n## 10. Research, Sources & Citations\nParticipants may use credible sources to support factual claims, statistics or financial concepts. Sources must be cited consistently, and participants must never copy material from websites, articles, books or other entrants. A short reference list may be included at the end of the essay. No specific citation style is required, but consistency and accuracy are expected.\n\n## 11. Originality & Academic Integrity\n- Every submission must be the participant's own original work.\n- Plagiarism, fabricated sources, purchased essays and substantial copying from another person's work are strictly prohibited.\n- Participants may be asked to clarify or substantiate their submission if originality concerns arise.\n- **Mandatory AI disclosure:** If AI tools are used for brainstorming, proofreading or other assistance, participants must disclose this honestly in the submission form.\n- AI-generated content must never replace the participant's own experiences, ideas, analysis and writing.\n\n## 12. Recognition & Awards\nThe **top three winners in each category** receive official medals, and every valid entrant is recognized:\n\n- **1st Place — Gold Medal:** The top-scoring submission in each category for exceptional insight, originality, analytical depth, storytelling and overall impact.\n- **2nd Place — Silver Medal:** The second-place submission in each category demonstrating a high level of reflection, financial awareness and writing quality.\n- **3rd Place — Bronze Medal:** The third-place submission in each category demonstrating a strong perspective, meaningful effort and effective communication.\n- **Certificate of Participation:** All eligible participants who submit a valid entry receive an official Certificate of Participation.\n\n## 13. Submission Process\n1. Review the official theme, alternative topics, eligibility requirements and formatting rules.\n2. Write and thoroughly proofread your essay.\n3. Convert the final document to **PDF** using the required naming convention.\n4. Complete the official FYC submission form, upload your PDF, and provide your participant details and honest AI-assistance disclosure.\n5. Submit before the official deadline: **20 December 2026 at 11:59 p.m. EST**.\n6. Keep a copy of your submitted essay and confirmation for your records.\n\n**[Submit your essay via the official form →](https://forms.gle/FRp4FrpZvH6J3qEh9)**\n\n## 14. Final Submission Checklist\n- I am entering the correct division based on my current educational status.\n- My essay addresses the Primary Theme or one of the approved Alternative Topics.\n- My essay is within the word-count limit for my division.\n- My essay is my own original work, with any AI assistance honestly disclosed.\n- My document uses the required formatting (A4, Times New Roman 12 pt, 1.5 spacing, 1-inch margins).\n- My essay has a clear title (16 pt, bold, centered) and page numbers.\n- My factual claims and external sources are properly and consistently cited.\n- I have proofread the final version and converted it to a readable, complete PDF.\n\n## 15. Final Note to Participants\nThere is no single \"perfect\" financial story or financial question. The competition is not about who has experienced the greatest difficulty or who uses the most advanced terminology. It is about the quality of thought you bring to your experience, question or argument.\n\nWrite with honesty. Think critically. Make the reader understand not only what happened or what you believe, but why it matters — and what it teaches us about finance, opportunity, markets, technology and the world around us.",
+      "stats": [
+        {
+          "value": "25 Aug 2026",
+          "label": "Applications open"
+        },
+        {
+          "value": "20 Dec 2026",
+          "label": "Submission deadline, 11:59 p.m. EST"
+        },
+        {
+          "value": "Mar 2027",
+          "label": "Results announced"
+        }
+      ],
+      "hallOfFame": [
+        {
+          "year": "2024",
+          "name": "Alice Yan",
+          "country": "Australia",
+          "school": "Pymble Ladies' College — Winner, Secondary School",
+          "linkedin": "",
+          "post": "https://www.instagram.com/p/DAq4R-Ixu7I/"
+        },
+        {
+          "year": "2024",
+          "name": "Farhana Khan Sara",
+          "country": "Bangladesh",
+          "school": "Oxford International School Dhaka — Winner, Higher Secondary",
+          "linkedin": "",
+          "post": "https://www.instagram.com/p/DAq4JgJxwSG/"
+        },
+        {
+          "year": "2024",
+          "name": "Uswa Fatima",
+          "country": "Pakistan",
+          "school": "Winner, College",
+          "linkedin": "",
+          "post": "https://www.instagram.com/p/DAq3z--Rc9m/"
+        }
+      ],
+      "note": "2026 winners will be announced in January.",
+      "cta": {
+        "label": "Submit your essay via the official form",
+        "url": "https://forms.gle/FRp4FrpZvH6J3qEh9"
+      }
+    }
+  ],
+  "offerings": [
+    {
+      "name": "Courses",
+      "description": "Free recorded course series: Startup & AI Innovations – Venture Capital (full series on YouTube), Investments & Stock Market Fundamentals, and Financial Statements: Audit, Advisory & Risk.",
+      "link": "/lectures"
+    },
+    {
+      "name": "Financial Market Research",
+      "description": "Research and articles from the FYC Department of Publications and Financial Market Research team.",
+      "link": "/articles"
+    },
+    {
+      "name": "Consulting for Home-Based Businesses & Early-Stage Startups",
+      "description": "Coming soon.",
+      "link": ""
+    }
+  ],
+  "lectures": [
+    {
+      "id": "ai-vc",
+      "course": "Startup & AI Innovations – Venture Capital",
+      "title": "How AI Startups Get Funded in the Age of Venture Capital",
+      "speaker": "Jimmy Zhang",
+      "youtube": "",
+      "description": "Full series on YouTube. Add each episode link from the manager portal."
+    },
+    {
+      "id": "stocks",
+      "course": "Investments & Stock Market Fundamentals",
+      "title": "Stocks & Investments: A Comprehensive Analysis",
+      "speaker": "Mahad Mirza",
+      "youtube": "",
+      "description": ""
+    },
+    {
+      "id": "fin-statements",
+      "course": "Financial Statements: Audit, Advisory & Risk",
+      "title": "Corporate Accounting & Financial Statements",
+      "speaker": "Muhammad Usman",
+      "youtube": "",
+      "description": ""
+    },
+    {
+      "id": "webinar-victoria-gong",
+      "course": "Webinars",
+      "title": "Webinar with Victoria Gong (LSE)",
+      "speaker": "Victoria Gong, London School of Economics",
+      "youtube": "",
+      "description": "FYC webinar series, October 2024."
+    },
+    {
+      "id": "webinar-shayan-kodvavi",
+      "course": "Webinars",
+      "title": "Webinar with Shayan Kodvavi (L'Oréal)",
+      "speaker": "Shayan Kodvavi, L'Oréal",
+      "youtube": "",
+      "description": "FYC webinar series, October 2024."
+    }
+  ],
+  "events": [
+    {
+      "name": "Churchill Investment Competition",
+      "host": "The Churchill Fund",
+      "role": "Community Partner",
+      "body": "The Churchill Fund is a high school investment network that educates its members through active portfolio management. The Churchill Investment Competition lets students put their investment research skills to the test for an **$8,500 prize pool**, sponsored by Columbia Business School and Young Investors Society, with the Financial Youth Club joining as a Community Partner.\n\nParticipants submit a 2-page equity report in the first round; the top 10 teams move on to the final round in New York.\n\n**Important dates:** Nov 4 — first-round submissions due · Nov 18 — top 10 teams announced · Dec 17 — final-round submissions due · Dec 19 — top 10 present in New York.\n\n**Prize pool:** 1st $5,000 · 2nd $2,500 · 3rd $1,000 · 4th & 5th Honorable Mention. Everyone who submits receives a certificate of participation; finalists are invited to a post-competition dinner with the judges.\n\n**Entry fee:** $30 per person.",
+      "url": "https://lnkd.in/dA6w6fMn"
+    },
+    {
+      "name": "Wolves of Wall Street",
+      "host": "Moneyplotter & Empiric Investing",
+      "role": "Supporting Partner",
+      "body": "A free one-month individual stock investing competition. You get $100,000 in virtual money to build a portfolio of real US-listed companies, and every pick comes with a short explanation backed by the company's actual financial data. **$1,000 cash prize pool**; the top 5 finishers also receive internship opportunities, certificates and letters of recommendation.\n\nNo age or regional restrictions. Open **September 28 – October 27, 2026**; registration closes September 26. Made possible with Youth Economy Lab, Finance4All Meta, Ryan Gomez, Financial Youth Club, The Bridge Network and InternBridge.",
+      "url": "https://lnkd.in/d9JqmWU8"
+    },
+    {
+      "name": "USA Economics Olympiad",
+      "host": "USAEO",
+      "role": "Partner",
+      "body": "The premier national competition for high school economists — free national competitions, live workshops by university economists and an open curriculum.",
+      "url": "https://usaeo.org/"
+    }
+  ],
+  "timeline": [
+    {
+      "year": "2023",
+      "items": [
+        "The beginning — Adan Shahzad founds the Financial Youth Club"
+      ]
+    },
+    {
+      "year": "2024",
+      "items": [
+        "The first Summer Program (June–July)",
+        "The Global Finance Essay Competition (July–October)",
+        "Department of Publications begins publishing articles and blogs (September)",
+        "Webinars with Victoria Gong (LSE) and Shayan Kodvavi (L'Oréal) (October)"
+      ]
+    },
+    {
+      "year": "2025",
+      "items": [
+        "Orphanage visit teaching the basics of financial literacy (January)",
+        "Fellowship / Entrepreneurial Summit (February)",
+        "Ramadan Drive in Lahore and Islamabad (March)",
+        "Summer Program 2025 (June–July)",
+        "Wintern Program (December)"
+      ]
+    },
+    {
+      "year": "2026",
+      "items": [
+        "Summer Program 2026 (June–July)",
+        "Collaborations with Audit Lens, USAEO, EconFlow and Libros Con Sentido",
+        "Featured conversations",
+        "Summer Program alumni projects in India, USA, Pakistan, Ghana and more (August–November)"
+      ]
+    }
+  ],
+  "expansion": {
+    "continents": [
+      {
+        "name": "Asia",
+        "count": 11
+      },
+      {
+        "name": "Europe",
+        "count": 6
+      },
+      {
+        "name": "Africa",
+        "count": 5
+      },
+      {
+        "name": "North America",
+        "count": 2
+      },
+      {
+        "name": "Oceania",
+        "count": 2
+      },
+      {
+        "name": "South America",
+        "count": 1
+      }
+    ],
+    "countries": [
+      "Pakistan (Lahore, Islamabad, Karachi)",
+      "India",
+      "Bangladesh",
+      "China (Shanghai, Beijing)",
+      "Hong Kong",
+      "Taiwan",
+      "United Arab Emirates",
+      "Qatar",
+      "Australia",
+      "United Kingdom",
+      "Italy",
+      "Sweden",
+      "United States",
+      "Peru",
+      "Canada",
+      "Nigeria",
+      "Türkiye",
+      "South Korea",
+      "Denmark",
+      "Egypt",
+      "New Zealand",
+      "Saudi Arabia",
+      "Algeria",
+      "South Africa",
+      "Cameroon",
+      "Germany",
+      "Japan"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/images/gallery/outreach-01.jpg",
+      "caption": "Summer Program community workshop"
+    },
+    {
+      "src": "/images/gallery/outreach-02.jpg",
+      "caption": "Students during an outreach session"
+    },
+    {
+      "src": "/images/gallery/outreach-03.jpg",
+      "caption": "Peer-led financial literacy class"
+    },
+    {
+      "src": "/images/gallery/outreach-04.jpg",
+      "caption": "Workshop in session"
+    },
+    {
+      "src": "/images/gallery/outreach-05.jpg",
+      "caption": "Hands-on group activity"
+    },
+    {
+      "src": "/images/gallery/outreach-06.jpg",
+      "caption": "Mapping budgets on chart paper"
+    },
+    {
+      "src": "/images/gallery/outreach-07.jpg",
+      "caption": "\"Financial Literacy for Everyone\" handouts"
+    },
+    {
+      "src": "/images/gallery/outreach-08.jpg",
+      "caption": "Classroom workshop for primary students"
+    },
+    {
+      "src": "/images/gallery/outreach-09.jpg",
+      "caption": "Students following the presentation"
+    },
+    {
+      "src": "/images/gallery/outreach-10.jpg",
+      "caption": "Interactive Q&A"
+    },
+    {
+      "src": "/images/gallery/outreach-11.jpg",
+      "caption": "One-on-one guidance"
+    },
+    {
+      "src": "/images/gallery/outreach-12.jpg",
+      "caption": "Students at work"
+    },
+    {
+      "src": "/images/gallery/outreach-13.jpg",
+      "caption": "Lesson on saving and spending"
+    },
+    {
+      "src": "/images/gallery/outreach-14.jpg",
+      "caption": "Teaching money basics"
+    },
+    {
+      "src": "/images/gallery/outreach-15.jpg",
+      "caption": "Workshop presentation"
+    },
+    {
+      "src": "/images/gallery/outreach-16.jpg",
+      "caption": "Class discussion"
+    },
+    {
+      "src": "/images/gallery/outreach-17.jpg",
+      "caption": "Financial literacy lesson"
+    },
+    {
+      "src": "/images/gallery/outreach-18.jpg",
+      "caption": "Lecture hall session"
+    },
+    {
+      "src": "/images/gallery/outreach-19.jpg",
+      "caption": "University outreach session"
+    },
+    {
+      "src": "/images/gallery/outreach-20.jpg",
+      "caption": "Mentor-led session"
+    },
+    {
+      "src": "/images/gallery/outreach-21.jpg",
+      "caption": "Certificates and wrap-up"
+    }
+  ],
+  "articles": [
+    {
+      "slug": "issues-led-by-lack-of-financial-literacy",
+      "title": "Issues Led by Lack of Financial Literacy",
+      "series": "Guidance to Financial Literacy: Wisdom",
+      "category": "Financial Literacy",
+      "authors": [
+        "Aisha Ashraf"
+      ],
+      "credits": "Writer: Aisha Ashraf, Director of Publications",
+      "date": "2024",
+      "cover": "/images/gallery/outreach-08.jpg",
+      "excerpt": "How financial pressure shapes which children get educated in Pakistan — and why financial literacy is key to gender equality and economic resilience.",
+      "body": "In Pakistan, poor financial conditions often lead parents to prioritize sons' education over daughters', driven by multiple cultural and economic factors. Sons are traditionally seen as future breadwinners of the family, while daughters, despite their potential, are perceived as eventually joining another household. This bias results in unequal educational opportunities, disadvantaging girls despite their potential.\n\nFinancial literacy is crucial in Pakistan to bridge this disparity and empower all individuals, regardless of gender. A financially literate population can make informed decisions about savings, investments, and expenditures, leading to improved economic stability and growth. Understanding financial principles can help families allocate resources more equitably, ensuring both sons and daughters receive equal educational opportunities.\n\nAdditionally, financial literacy can reduce dependency on informal and often exploitative credit systems, fostering a more robust and inclusive financial ecosystem. It also equips individuals to navigate economic challenges, reducing vulnerability to poverty and enabling them to contribute more effectively to the country's economy. Overall, financial literacy is key to fostering gender equality, economic resilience, and sustainable development in Pakistan."
+    },
+    {
+      "slug": "from-pennies-to-millions",
+      "title": "From Pennies to Millions: Unleashing the Power of Compounding",
+      "series": "Guidance to Financial Literacy: December Article",
+      "category": "Investing",
+      "authors": [
+        "Ahmad Mujtaba Saeed",
+        "Aisha Ashraf",
+        "Minahil Fatima",
+        "Abdullah Bin Nazish",
+        "Fiza Batool"
+      ],
+      "credits": "Authors: Ahmad Mujtaba Saeed, Aisha Ashraf, Minahil Fatima, Abdullah Bin Nazish, Fiza Batool",
+      "date": "December 2024",
+      "cover": "/images/gallery/outreach-16.jpg",
+      "excerpt": "The history of compound interest, how it powers modern finance and blockchain, the Islamic view on riba, and three misconceptions that cost people money.",
+      "body": "What if I told you that a single penny if invested wisely, could grow into a tremendous fortune? Imagine this: you find a shiny penny on the sidewalk. Instead of keeping it for yourself, you decide to invest it. Fast forward several decades, and that humble penny, powered by the remarkable effect of compounding, has multiplied into millions. It may sound like a fairy tale, but this is the incredible reality of compound interest—a financial strategy that can turn even the smallest investments into lifechanging wealth. As you explore the world of compounding, you'll learn how patience, strategy, and a bit of magic can transform your financial dreams into a tangible reality. Get ready, because it's time to uncover the secrets of turning pennies into millions!\n\nNow, the first question that comes to mind is, what is compounding? How and when did it come into play? Is it vital in our daily lives, or is it just hyped up by people to get what they want? Buckle up, because we are about to satisfy your curiosity!\nCompound Interest came into being at around 3000 B.C.E. with records found in Mesopotamia.\n\nHowever, it was only used as a practice by the Sumerians for risk-proof lending practices. During the Medieval ages when the Catholic Church prohibited Usury, this complicated the practice of moneylending. But merchants and lenders still found ways to go around this and interest became a common practice. This was the basis for finances in the modern age.\n\n## The Psychology Behind Compound Interest: Is it a thing?\nAlbert Einstein, the world-renowned scientist himself said: \"Compound interest is the eighth wonder of the world. He who understands it earns it...he who doesn't... pays it.\"\nCompound interest is like a masterclass in patience and consistency—an art of delayed gratification that rewards your determination over time. It teaches you to focus on the future while nurturing your financial dreams, turning a waiting game into a path toward a promising payoff. Compounding itself can be known as the next thing to magic in the world of Finance. They say a magician never tells his secrets but what if I tell you that every one of you is a magician themself? The only challenge is to do it and do it right! No matter how less or more you are starting with, you are getting something out of it surely.\n\n## Compounding in blockchain and recent tech:\nCompound interest is also an integral part of blockchain and Digital Currencies. Even though everything is done online, it is one of the main parts of modern tech allowing people all over the world to borrow and lend cryptocurrencies to each other. Everything is done through smart contracts allow people to earn interest on their investments every 15 seconds. This allows the users to accumulate C-tokens and see their exponential growth over time.\n\n## Islam and Compound interest: What is the view of Islam about compound interest?\nMuslims avoid 'riba' (interest) as it is haram (prohibited) under Islamic law. Scholar Mufti Taqi Usmani highlights that 'riba' unjustly transfers wealth without effort, advocating for alternatives like 'Mudarabah' (profit-sharing) and 'Musharakah' (partnership) that fairly distribute risks and rewards. Islamic scholars encourage ethical investments such as 'Sukuk' (asset-backed securities) and 'Ijarah' (leasing), focusing on tangible assets. Other options include real estate, gold, and 'waqf' (charitable endowments). Islamic banking offers halal investment models that align with Shariah law, promoting financial growth while adhering to ethical principles.\n\n## General Misconceptions\n1. 'Interest is Charged Annually, Not Monthly' — Think interest is calculated once a year? You're not alone, but that belief could cost you. The truth is, interest compounds monthly! It's a sneaky detail that often gets lost amidst flashy credit card advertisements showcasing their Annual Percentage Rate (APR).\n2. 'Interest Only Applies If You Don't Pay the Minimum Balance' — Paying the minimum is better than nothing—it helps keep your credit score healthy. But here's the catch: it doesn't stop the clock on compound interest. If you're only paying the minimum, you'll still rack up interest on what you owe. Don't let that debt linger!\n3. 'Compound Interest and Early Investing Always Bring Big Returns' — Not so fast! This common belief overlooks your unique situation, especially if you're juggling debt. When you owe money, compounding interest works against you, benefiting your lender instead of boosting your savings. So, tackle that debt first; then you can truly reap the rewards of investing early!\n\n### Sources\n- https://my.branchapp.com/post/credit-chronicles-interest-misconceptions\n- https://www.psychologytoday.com/intl/blog/the-healthy-journey/202203/compound-interest-your-secret-health-and-happiness\n- https://www.haramorhalal.co.uk/is-compound-interest-haram/"
+    },
+    {
+      "slug": "dollars-and-dreams",
+      "title": "Dollars and Dreams: Uncover the Secrets to Saving, Spending and Succeeding",
+      "series": "Guidance to Financial Literacy",
+      "category": "Personal Finance",
+      "authors": [
+        "Ahmad Mujtaba Saeed",
+        "Aisha Ashraf",
+        "Minahil Fatima",
+        "Abdullah Bin Nazish",
+        "Fiza Batool"
+      ],
+      "credits": "Authors: Ahmad Mujtaba Saeed, Aisha Ashraf, Minahil Fatima, Abdullah Bin Nazish, Fiza Batool · Compiled and reviewed by Adan Shahzad",
+      "date": "2025",
+      "cover": "/images/gallery/outreach-13.jpg",
+      "excerpt": "Setting SMART goals, needs vs. wants, the 50/30/20 budget, income streams and the financial mistakes to avoid.",
+      "body": "Have you ever pondered how young millionaires make it big? Is it fate, plain luck, or some kind of secret hack? It's not as mystical as it seems. These achievers have mastered the art of the three \"S\" of finance—saving, spending, and succeeding. They have unlocked the science of spending and the art of saving in a contemporary society where financial education is frequently neglected. It's not about luck, favoritism or short cuts, but rather about hard effort, dedication, and knowledge. These role models are the embodiment of the phrase 'The harder the climb, the better the view'. This article dives deep into the secret sauce behind their financial triumphs.\n\nWhether you're dreaming of building your empire or simply navigating the tricky dungeons of personal finance, your favorite financers are here to help you level up your game. Let's dive in!\n\n## Setting Financial Goals:\nEvery great story begins with a goal and personal finance is no exception. These young millionaires who inspire us are not born with a silver spoon. They set financial goals and plan out their steps. Whether it is buying a car, investing in a startup, or building a safety net for the future, everything is done with a plan that they themselves construct. If you want to be as successful as them, ask yourself these questions:\n\n- What do I need to achieve in the next year, 5 years, or the next decade?\n- How much money will I need to succeed in that goal?\n- What steps can I take to get closer to the goal?\n\nYour steps should be SMART – Specific, Measurable, Achievable, Relevant, and Time-bound. For example: Instead of 'vaguely deciding' to save more, aim to be more specific such as 'Saving $5000 in the next 12 months for the down payment on a car'.\n\nRemember! Financial goals aren't just about accumulating wealth – They are about creating opportunities. They give you control and freedom over your spending and savings. These are what we call the initial and the most important steps to achieve the life you desire.\n\n## Understanding Needs Vs. Wants:\nWhat are needs and wants? What role do they play in achieving your goals? Understanding the difference is one of the main ingredients of personal finance. In life, we often face choices that impact our budget but not our essential goals. These are called \"wants\"—non-essential items or experiences that provide comfort or pleasure but hold little practical value. Take \"Netflix\" for example, it does not contribute to our goals, but rather is a source of entertainment. Imagine how beneficial it would be to use that subscription on a course that would develop a skill or give you a benefit in the long run. Needs on the other hand are things you cannot survive without in the everyday world. These can include; Food, water, bills, medications, clothes and the list goes on. On the other hand, a few examples of wants can be dining out, going on vacations, and expensive cars.\n\nFun fact: Gym memberships can be a need or a want, depending on your focus.\n\n## Budgeting Basics:\nThe word budgeting is not as scary as it seems. Think of it as your personal game plan. How do you manage to save up for your favorite things on your favorite game? You limit your spending and start saving and get only the necessary things that you need; budgeting is just like that. Keep in mind that \"Your income is your foundation.\" Once you have instilled this in your mind, you can go on to the next step, which is using the popular 50/30/20 rule: 50% of your monthly budget to essentials, 30% to your hobbies, and 20% to your savings or debt repayment. It's a flexible yet easily executable idea if the life you have in your mind is your goal.\n\nHowever, the question that lies is how you can manage your budget. In today's world, everything is just a tap away from you. There are apps available to do that, you can use a spreadsheet or you can use a notebook. Think of budgeting as a way to empower yourself – Every step brings you close to your goal of financial freedom. With a bit of consistency and dedication to your goals you can do wonders with it.\n\n## Exploring Income Sources:\nIncome sources are one of the most growing features in the financial world right now. You will find a way to earn under every stone. One only needs to have a bit of dedication to his goal and his eyes set on the prize, with which you will find resources to earn money in todays. Some popular sources that can be used and are used are told about below:\n- **Part-time work:** One of the traditional ways of earning some quick cash for students. But the problem here is the timing and a lot of physical work involved in the method.\n- **Freelancing:** One of the growing fields of income sources is Freelancing. Who doesn't love working from their own work environment or from the comfort of your bed? You do need physical power to do this job; the only thing you need is a laptop and skills.\n- **Monitoring your taxes:** Tracking taxes might seem dull, but it's a game-changer for young people in financial planning. Understanding after-tax profit helps you make smarter decisions about budgeting, saving, and spending. It's not just about paying taxes—it's about leveraging exemptions, credits, and tax-advantaged accounts like retirement funds to reduce tax exposure and grow wealth. Learning about taxes early ensures responsibility, legal compliance, and avoidance of penalties while building a foundation for future goals like buying a home or investing. Staying informed on tax laws reduces stress and sets you up for long-term financial success, making tax planning a critical life skill.\n\n## Financial mistakes to avoid:\nManaging your finances can be quite easy once you get a grip on it, but just like in a game, you make a few mistakes when completing your quests. The same is in the case of stepping into the world of finances. Here are some traps to escape and plan off before falling into them.\n- **Neglecting your budget:** Many overlook this small but necessary step in the financial world. Without a game plan, it would mean ending up at a point of no return, i.e., debt. Managing your budget has been made quite easy with the introduction of budgeting apps such as Notion, Mint or YNAB.\n\n- **Relying on Credit:** Credit cards are tempting especially when all you can get without thinking about your balance. Instead of heading recklessly into the shopping, make a list of what you need and always spend however much you can pay off to maintain a good credit score and not end up in debt with high interest.\n- **Not Saving for Emergencies:** Emergencies come into life as that one game boss no one prepares for. Without them you either survive on little to no HP or just lose that stage. Making a pre-plan and having a financial cushion for emergencies can end up helping you a lot in every stage of life.\n- **Ignoring the Power of Investments:** Investments are that risky game choice that you make. You either take a fall and learn or go higher. It is deemed to be a thing for older people but the younger you start, however small the amount, you can make this powerful tool for yourself (It is advised to analyze market before recklessly heading into this).\n- **Overlooking Financial Literacy:** When you start a new game, you first learn the basics. The same is about the world of finance. Without knowing the basics and heading on recklessly will only make you a victim in this cruel world. Taking time to learn about personal finance can be a huge turning point in your career as a grown up as well as a student."
+    },
+    {
+      "slug": "shariah-meets-strategy",
+      "title": "Shariah Meets Strategy: Understanding Islamic Finance",
+      "series": "Guidance to Financial Literacy",
+      "category": "Islamic Finance",
+      "authors": [
+        "Ahmad Mujtaba"
+      ],
+      "credits": "Author: Ahmad Mujtaba · Editor: Aisha Ashraf · Reviewer: Adan Shahzad",
+      "date": "2025",
+      "cover": "/images/gallery/outreach-19.jpg",
+      "excerpt": "Core principles, key instruments like Murabaha, Mudarabah and Sukuk, the advantages and challenges of Islamic finance, and where it is heading.",
+      "body": "What if money wasn't just a tool for profit, but a force for fairness? In a world where financial crises and economic inequality are on the rise, could a different system—one rooted in ethics and justice—offer a better way forward? That is where Islamic Finance comes into play. Taking its roots from Shariah Law, Islamic Finance is more than just a set of financial practices; it is a holistic approach to wealth management that balances individual prosperity with societal well-being.\n\nAs global markets are shaken by challenges like economic disparity and unsustainable practices, the demand for a savior is rising day by day, with offers of innovative financial instruments such as sukuk (Islamic bonds) and mudabarah (Profit sharing partnerships) aligning with ethical investment principles. But what really sets it apart is its unwavering commitment to social justice and the emphasis it has on real economic activity.\n\n## Core Islamic Principles:\nOne thing hindering the world's progress is Riba (Interest) in their daily life transactions. At the heart of Islamic Finance lies ethical principles forming its system. Unlike the conventional banking systems relying heavily on riba (Interest), Islamic finance discourages interest because it traps individuals—and even generations—in debt.\nAs stated in the Quranic Verse: \"O, you who believe, do not consume riba, doubled and multiplied, but fear Allah; Quran 3:130\" and similarly in another place it states \"Allah has permitted trade and forbidden riba; Quran 2:275\".\n\nIslamic finance focuses on other conventional methods, such as risk-sharing and mutual benefit, encouraging profit and loss-sharing agreements between both parties. Think of it as friends opening a business together; by using the profit and loss sharing agreement, they can celebrate their achievements together and learn from the setbacks together instead of one earning from it while the other experiences setbacks that hinder the progress of the business. This ensures that every financial transaction is not only profitable but also focuses on social justice and societal well-being.\n\n## Key Islamic Instruments:\nTo promote ethical investment and shared risk, Islamic finance employs a range of instruments designed to promote them, each grounded in the principles of asset-backed transactions and mutual benefit. Take Murabaha as an example, a cost-plus financing method where a bank buys an asset and is sold to the customer at a marked-up price. This is more like buying an item with installments with clear-upfront payment. For example; Imagine you want to buy a car but don't want to take an interest-based loan. Instead, an Islamic bank buys the car for you and sells it to you at a fair profit, with a clear price upfront—no hidden interest, no unfair risks. Another example is Mudarabah, a type of partnership where one party provides the capital and the other provides the skills and expertise needed. In this method the profits are shared based on a pre-agreed ratio – much like two friends investing in a startup where both share the success and the setbacks. There are instruments like Ijara (Leasing) and Sukuk (Islamic bonds), further illustrating how Islamic Finance transforms traditional banking. Sukuk, for example, allows an investor to hold a share of an asset, setting a prominent backup for their investment, unlike conventional banking, which operates on the mere promises of repayment. These instruments ensure that every transaction is directly linked to real economic activity and ethical practices.\n\n## Advantages of Islamic Finance:\nIslamic Finances delves into the world with its offerings of distinct advantages resonating with both ethical considerations and practical financial management. First and foremost, comes its commitment to risk-sharing and asset backed transactions creating a more stable financial environment, as every deal going through is directly tied to real economic activity. The transparency it offers helps prevent the accumulation of hidden costs and speculative risks, making it easier for investors and borrowers to understand and put their trust in the system. Additionally, by avoiding interest based practices, Islamic Finance is an alternative for those who seek financial products aligning with their moral values and ultimately promoting financial inclusion for communities that might feel marginalized otherwise through the conventional banking systems. Overall, these benefits translate into a model not only fostering economic growth but also encouraging social justice and sustainability.\n\n## Challenges In Islamic Finance:\nDespite the promising advantages that Islamic Finance offers, it also faces several challenges while on the path to widespread adoption. One of the primary hurdles is the complexity of its financial instruments and its need for specialized knowledge to fully understand and implement these models in the modern banking systems. This complex nature can deter both investors and regulators, particularly, those who are unfamiliar with the underlying principles of Shariah Law. Moreover, integration of Islamic Finance into the global financial systems bring about regulatory and operational challenges, as conventional systems dominate the international markets. Another issue is the inconsistent interpretation of Shariah principles across different regions, leading to varied practices and lacking standardization. These Challenges underscore the need for continuous education, robust regulatory frameworks, and bring an innovation to bridge the gap between traditional and Islamic Finance practices. These challenges may slow its adoption, but they also present an opportunity: the chance to innovate, educate, and reshape the global financial system.\n\n## Future of Islamic Finance:\nAs the world leans towards ethical and sustainable financial systems, Islamic Finance is stepping into the limelight, proving itself to be more than just an alternative—it is the future. With its unwavering commitment to fairness, risk-sharing, and real economic activity, the system is poised to evolve in ways that cater to both modern needs and traditional values.\n\nOne of the biggest transformations ahead is the rise of Islamic Fintech. With digital banking, AI-driven financial services, and block-chain based smart contracts, Islamic finance is embracing technology like never before. \nImagine a world where Shariah-compliant transactions are not just limited to traditional banks but are accessible with a single tap on your phone, ensuring transparency and efficiency.\n\nBeyond the borders of Muslim-majority countries, Islamic finance is expanding globally. Nations like the UK, Germany, and the USA are increasingly recognizing the potential of Sukuk (Islamic bonds) and ethical investment opportunities, making Islamic finance a key player in the global market. This shift is a testament to the fact that ethical finance is not just for Muslims—it's for everyone who values fairness in wealth distribution.\n\n## Conclusion:\nComing to conclusion, Islamic Finances brings about a change into the financial system with its strong view of ethics and morals. While it has its benefits, its challenges can become a hindrance to stay concretely in the worldly systems. The growing demand for ethical and moral need in the world of modern finance, Islamic finance brings an innovation into it which benefits both the regulators and investors ultimately playing a pivotal role in shaping its future. Reaching an ultimatum, evolution of the system will not only redefine the financial systems around the world but also would inspire a broader shift towards a more inclusive and socially responsible economic model. Due to the ongoing demand of the system, it has become a must know for every financial enthusiast out there. The future of finance doesn't have to be built on debt and speculation. It can be rooted in fairness, ethics, and shared prosperity. Whether you're an investor, a policymaker, or simply someone seeking financial clarity, understanding Islamic finance is no longer optional—it's essential. The question is, are you ready to be part of this change?"
+    }
+  ],
+  "instagramPhotos": [
+    "https://www.instagram.com/p/DHUNWX9TYpM/",
+    "https://www.instagram.com/p/DHUNRcMT1qq/",
+    "https://www.instagram.com/p/DbT-giSg2XF/",
+    "https://www.instagram.com/p/DbT-lCggExz/",
+    "https://www.instagram.com/p/DbT-qq8Ax-x/",
+    "https://www.instagram.com/p/DHv7ttgo7Be/",
+    "https://www.instagram.com/p/DHv8JrWo1Dy/"
+  ],
+  "mentorOrgs": [
+    {
+      "name": "Barclays",
+      "logo": ""
+    },
+    {
+      "name": "Bank of America",
+      "logo": ""
+    },
+    {
+      "name": "Goldman Sachs",
+      "logo": ""
+    },
+    {
+      "name": "J.P. Morgan",
+      "logo": ""
+    },
+    {
+      "name": "KPMG",
+      "logo": ""
+    },
+    {
+      "name": "PwC",
+      "logo": ""
+    },
+    {
+      "name": "Deloitte",
+      "logo": ""
+    },
+    {
+      "name": "Bain & Company",
+      "logo": ""
+    },
+    {
+      "name": "Coca-Cola",
+      "logo": ""
+    },
+    {
+      "name": "L'Oréal",
+      "logo": ""
+    },
+    {
+      "name": "LSE",
+      "logo": ""
+    },
+    {
+      "name": "UPenn",
+      "logo": ""
+    },
+    {
+      "name": "Duke University",
+      "logo": ""
+    },
+    {
+      "name": "UC Berkeley",
+      "logo": ""
+    },
+    {
+      "name": "LUMS",
+      "logo": ""
+    },
+    {
+      "name": "NUST",
+      "logo": ""
+    },
+    {
+      "name": "HKU",
+      "logo": ""
+    },
+    {
+      "name": "CFA / ACCA / CA",
+      "logo": ""
+    }
+  ],
+  "impactPage": {
+    "eyebrow": "Empowerment & Inclusion",
+    "title": "Global Impact & Outreach",
+    "lead": "+5,000 youth reached worldwide through online education and onsite grassroots community projects.",
+    "stats": [
+      {
+        "value": "+5,000",
+        "label": "Students reached"
+      },
+      {
+        "value": "+180",
+        "label": "Onsite community mentees"
+      },
+      {
+        "value": "27",
+        "label": "Countries reached"
+      },
+      {
+        "value": "90+",
+        "label": "Workshops delivered"
+      }
+    ],
+    "outreachTitle": "Summer Program Community Outreach",
+    "outreachText": "Starting in 2026, every single fellow graduating from the FYC Global Summer Program is required to execute a grassroots community outreach initiative in their local neighborhood.",
+    "outreachPoints": [
+      "Field Research: Interviewing local communities, marketplace vendors, and workers to identify financial anxieties and inflation deficits.",
+      "Literacy Workshops: Translating institutional financial knowledge into survival tools for public schools, orphanages and stay-at-home mothers."
+    ],
+    "outreachResult": "Result: Over 180 underserved students educated directly onsite by our fellows.",
+    "accessTitle": "Application Guides & Discord Community",
+    "accessText": "We believe in radical accessibility. That is why all of our premium resources, career roadmaps, and presentation decks are made completely free to the public.",
+    "accessItems": [
+      {
+        "title": "Application Guides & Resource Vault",
+        "text": "Comprehensive roadmaps for university applications, resume positioning, and competitive finance recruitments."
+      },
+      {
+        "title": "Global Discord Server & WhatsApp Network",
+        "text": "Connect with fellow scholars, ask mentors questions in real-time, and form case-study study groups."
+      }
+    ],
+    "vaultUrl": "https://linktr.ee/financialyouthclub",
+    "photosTitle": "Impact in Action",
+    "photosLead": "Moments captured from our grassroots educational workshops, classroom training drives, and mentor sessions.",
+    "photos": [
+      {
+        "title": "Grassroots Financial Literacy Workshop",
+        "text": "Empowering young students with foundational money management skills and interactive exercises.",
+        "image": "/images/gallery/outreach-01.jpg",
+        "url": "https://www.instagram.com/p/DHUNWX9TYpM/"
+      },
+      {
+        "title": "Community Youth Engagement Session",
+        "text": "Interactive discussions on budgeting, savings discipline, and financial goal setting.",
+        "image": "/images/gallery/outreach-04.jpg",
+        "url": "https://www.instagram.com/p/DHUNRcMT1qq/"
+      },
+      {
+        "title": "Onsite Outreach Project Presentation",
+        "text": "Cohort fellows conducting onsite outreach in local classrooms as part of their graduation requirement.",
+        "image": "/images/gallery/outreach-08.jpg",
+        "url": "https://www.instagram.com/p/DbT-giSg2XF/"
+      },
+      {
+        "title": "Classroom Financial Workshop",
+        "text": "Connecting students with real-world financial decision-making and entrepreneurship lessons.",
+        "image": "/images/gallery/outreach-14.jpg",
+        "url": "https://www.instagram.com/p/DbT-lCggExz/"
+      },
+      {
+        "title": "Interactive Group Discussions",
+        "text": "Engaging participants in hands-on scenario-based financial challenges and budgeting games.",
+        "image": "/images/gallery/outreach-05.jpg",
+        "url": "https://www.instagram.com/p/DbT-qq8Ax-x/"
+      },
+      {
+        "title": "Student Certificate & Recognition Drive",
+        "text": "Celebrating student completion and community impact achievements.",
+        "image": "/images/gallery/outreach-21.jpg",
+        "url": "https://www.instagram.com/p/DHv7ttgo7Be/"
+      },
+      {
+        "title": "Distribution of Goods at an Orphanage",
+        "text": "Distributing goods to kids at an orphanage alongside a basics-of-money session.",
+        "image": "/images/gallery/outreach-11.jpg",
+        "url": "https://www.instagram.com/p/DHv8JrWo1Dy/"
+      }
+    ]
+  },
+  "programsPage": {
+    "eyebrow": "Academic & Career Ecosystem",
+    "title": "What We Offer",
+    "lead": "Comprehensive finance education, intensive cohorts, writing competitions, and global partner arenas.",
+    "tracks": [
+      {
+        "id": "summer",
+        "filter": "Flagship Summer Program",
+        "chip": "Flagship Intensive Cohort",
+        "meta": "4 Weeks • Virtual + Onsite • Global",
+        "title": "FYC Global Summer Program",
+        "image": "/images/gallery/outreach-02.jpg",
+        "intro": "Our intensive, high-impact flagship program selecting competitive cohorts of young leaders for an intensive, three-layered experience guided by industry experts and global university mentors.",
+        "stats": [
+          {
+            "value": "~20%",
+            "label": "Acceptance rate"
+          },
+          {
+            "value": "300",
+            "label": "2024 participants"
+          },
+          {
+            "value": "150",
+            "label": "2025 participants"
+          },
+          {
+            "value": "200",
+            "label": "2026 cohort"
+          },
+          {
+            "value": "+180 Students",
+            "label": "Onsite outreach"
+          }
+        ],
+        "blocks": [
+          {
+            "type": "cards",
+            "title": "Three-Layered Intensive Experience",
+            "text": "",
+            "items": [
+              {
+                "tag": "",
+                "title": "1. Elite Sector Deep-Dives",
+                "subtitle": "",
+                "text": "Moving past textbook formulas to explore the real-world mechanics of global finance:",
+                "bullets": [
+                  "Core Corporate Functions: Investment Banking, Private Equity, and Venture Capital.",
+                  "Markets & Strategy: Hedge Funds, Asset Management, and Strategic Consulting.",
+                  "The Frontiers of FinTech: Decentralized Finance (DeFi), Digital Assets, and Web3 architectures."
+                ],
+                "link": "",
+                "badge": ""
+              },
+              {
+                "tag": "",
+                "title": "2. Mentorship That Matters",
+                "subtitle": "",
+                "text": "Bridging the networking gap directly with practitioners from elite institutions:",
+                "bullets": [
+                  "Direct connections with mentors from Goldman Sachs, J.P. Morgan, PwC, Bank of America, Deloitte, LSE, Harvard, UPenn, UC Berkeley, Warwick, and more.",
+                  "Career AMAs, small-group coffee chats, and curated resource banks with blueprints to crack competitive recruitment cycles."
+                ],
+                "link": "",
+                "badge": ""
+              },
+              {
+                "tag": "",
+                "title": "3. Grassroots Social Action (Graduation Requirement - 2026 & Forward)",
+                "subtitle": "",
+                "text": "Knowledge is meant to be shared. Every cohort member must launch a local community project:",
+                "bullets": [
+                  "Field Research: Interviewing people in local neighborhoods to map out real-world financial anxieties, inflation pain points, and banking deficits.",
+                  "Literacy Workshops: Translating corporate finance training into everyday survival tools for underserved public schools, orphanages, local marketplace vendors, and domestic workers."
+                ],
+                "link": "",
+                "badge": ""
+              }
+            ]
+          },
+          {
+            "type": "note",
+            "title": "Our Subsidized, Equity-Driven Model",
+            "text": "The Financial Youth Club operates on an equity-first, subsidized funding model. While our intensive flagship Summer Program utilizes a cohort fee to cover vital operational infrastructure, we ensure that financial limitations never gate-keep potential. We maintain a strict need-blind admissions policy: full fee waivers and 100% scholarships are readily guaranteed for any student facing financial hardship. Furthermore, all premium summer program resources, career roadmaps, and presentation decks are posted completely free online for global communities.",
+            "items": []
+          },
+          {
+            "type": "people",
+            "title": "Hall of Fame (Top Participants)",
+            "text": "",
+            "items": [
+              {
+                "tag": "Cohort 2024",
+                "title": "Dua Shafi",
+                "subtitle": "Pakistan • LUMS, BSc Economics",
+                "link": "https://www.linkedin.com/in/duaa-s-596927243"
+              },
+              {
+                "tag": "Cohort 2025",
+                "title": "Shyngyskhan Adykhan",
+                "subtitle": "Hong Kong • HKU",
+                "link": "https://www.linkedin.com/in/shyngyskhan-adykhan-0479a8251"
+              },
+              {
+                "tag": "Cohort 2025",
+                "title": "Winnie Wu",
+                "subtitle": "United States • Stanford University",
+                "link": "https://www.linkedin.com/in/winnie-wu-636705311"
+              },
+              {
+                "tag": "Cohort 2025",
+                "title": "Adil Imran",
+                "subtitle": "United Kingdom • Durham University",
+                "link": "https://www.linkedin.com/in/adil-i-779306292"
+              },
+              {
+                "tag": "Cohort 2026",
+                "title": "Aaminah Khondker",
+                "subtitle": "United States",
+                "link": "https://www.linkedin.com/in/aaminah-khondker-8a4045368"
+              },
+              {
+                "tag": "Cohort 2026",
+                "title": "Maarib Ur Rehman",
+                "subtitle": "Pakistan • IBA",
+                "link": "https://www.linkedin.com/in/maarib-ur-rehman-b65456246"
+              },
+              {
+                "tag": "Cohort 2026",
+                "title": "Iman Maltiti Hamza",
+                "subtitle": "Ghana",
+                "link": ""
+              }
+            ]
+          }
+        ],
+        "cta": {
+          "label": "Apply for Summer Program",
+          "url": "https://chat.whatsapp.com/HzUA3qjzlweGWUhhOJtraC"
+        },
+        "more": "/programs/summer-program"
+      },
+      {
+        "id": "wintern",
+        "filter": "Wintern Crash Course",
+        "chip": "Short Winter Immersion",
+        "meta": "2 Weeks • Virtual • Global",
+        "title": "FYC Wintern Program 2025-2026",
+        "image": "/images/gallery/outreach-14.jpg",
+        "intro": "A short, high-impact winter crash course designed to give you hands-on exposure to modern finance, startups, AI innovations, and the stock market.",
+        "stats": [
+          {
+            "value": "700",
+            "label": "2025 participants"
+          },
+          {
+            "value": "3",
+            "label": "Core short courses"
+          },
+          {
+            "value": "100% Free",
+            "label": "Tuition fee"
+          }
+        ],
+        "blocks": [
+          {
+            "type": "cards",
+            "title": "What You Will Learn: 3 Core Short Courses",
+            "text": "",
+            "items": [
+              {
+                "tag": "",
+                "title": "AI, Venture Capital & Startups",
+                "subtitle": "Led by Jimmy Zhang — PPE, London School of Economics",
+                "text": "Explore the cutting edge of technology and entrepreneurship, learning how artificial intelligence is reshaping industries and how venture capitalists evaluate early-stage startups and pitch decks.",
+                "bullets": [],
+                "link": "",
+                "badge": ""
+              },
+              {
+                "tag": "",
+                "title": "The Stock Market & Global Investing",
+                "subtitle": "Led by Mahad Mirza — Accounting & Finance, University of Bristol",
+                "text": "Demystify equity markets, learn how stocks are valued and traded, and apply your knowledge in a live, interactive Stock Market Simulation alongside peers.",
+                "bullets": [],
+                "link": "",
+                "badge": ""
+              },
+              {
+                "tag": "",
+                "title": "Corporate Accounting & Financial Statements",
+                "subtitle": "Led by Muhammad Usman — Formerly KPMG, Currently BDO Pakistan",
+                "text": "Move beyond textbook theory to learn how real-world businesses operate by reading, analyzing, and interpreting core corporate financial statements.",
+                "bullets": [],
+                "link": "",
+                "badge": ""
+              }
+            ]
+          },
+          {
+            "type": "lists",
+            "title": "",
+            "text": "",
+            "items": [
+              {
+                "tag": "",
+                "title": "Program Highlights",
+                "subtitle": "",
+                "text": "",
+                "bullets": [
+                  "Final Capstone Project: Demonstrate analytical and entrepreneurial skills",
+                  "Live Stock Market Simulation: Practice managing real-time portfolios",
+                  "Global Coffee Chats & Networking: Connect with peers across 27 countries",
+                  "Expert Mentorship: Sessions with mentors affiliated with KPMG, BDO Pakistan, LSE, Bristol, and PSX"
+                ],
+                "link": "",
+                "badge": ""
+              },
+              {
+                "tag": "",
+                "title": "Graduation Outcomes & Rewards",
+                "subtitle": "",
+                "text": "",
+                "bullets": [
+                  "Fast-Track Eligibility for FYC's Semester-Long Advanced Program (100% Free of Cost)",
+                  "Official Certificate of Completion for your resume, LinkedIn, and university applications",
+                  "Consideration for a Personalized Letter of Recommendation based on project and cohort performance"
+                ],
+                "link": "",
+                "badge": ""
+              }
+            ]
+          },
+          {
+            "type": "people",
+            "title": "Wintern Hall of Fame",
+            "text": "",
+            "items": [
+              {
+                "tag": "Cohort 2025",
+                "title": "Zain Saleem",
+                "subtitle": "Pakistan • IBA",
+                "link": "https://www.linkedin.com/in/zain-saleem-569248287"
+              },
+              {
+                "tag": "Cohort 2025",
+                "title": "Jafor Taier",
+                "subtitle": "Bangladesh • University of Dhaka",
+                "link": "https://www.linkedin.com/in/jafor-taier-2a7855153"
+              }
+            ]
+          }
+        ],
+        "cta": {
+          "label": "Join the FYC community",
+          "url": "https://chat.whatsapp.com/HzUA3qjzlweGWUhhOJtraC"
+        },
+        "more": "/programs/wintern"
+      },
+      {
+        "id": "essay",
+        "filter": "Global Essay Competition",
+        "chip": "International Writing Arena",
+        "meta": "Share Your Story • Inspire Change",
+        "title": "FYC Global Finance Essay Competition 2026",
+        "image": "/images/gallery/outreach-07.jpg",
+        "intro": "Inviting students worldwide to explore finance through personal experience, economic questions, technology, and critical analysis. Completely free entry.",
+        "stats": [
+          {
+            "value": "25 Aug 2026",
+            "label": "Applications open"
+          },
+          {
+            "value": "20 Dec 2026",
+            "label": "Submission deadline"
+          },
+          {
+            "value": "Mar 2027",
+            "label": "Results announced"
+          },
+          {
+            "value": "Free",
+            "label": "Entry fee"
+          }
+        ],
+        "blocks": [
+          {
+            "type": "theme",
+            "title": "Official Primary Theme",
+            "text": "“A Personal Struggle with Finance: Turning Challenges into Growth” — Explore a financial challenge, observation, or turning point and connect it to broader ideas of literacy, inequality, access, resilience, or social impact.",
+            "items": []
+          },
+          {
+            "type": "cards",
+            "title": "Alternative Topics (3 Analytical Tracks)",
+            "text": "",
+            "items": [
+              {
+                "tag": "",
+                "title": "Track A — Finance, Society & Development",
+                "subtitle": "",
+                "text": "",
+                "bullets": [
+                  "Financial Inclusion: Can Technology Close the Wealth Gap?",
+                  "Why Do Some Countries Stay Poor? The Role of Finance in Economic Development",
+                  "Inflation: More Than Rising Prices — Who Really Pays the Price?"
+                ],
+                "link": "",
+                "badge": ""
+              },
+              {
+                "tag": "",
+                "title": "Track B — Finance & Economics",
+                "subtitle": "",
+                "text": "",
+                "bullets": [
+                  "Behavioral Finance: Why Do Investors Make Irrational Decisions?",
+                  "Can Financial Markets Ever Be Truly Efficient?",
+                  "Why Do Interest Rates Matter So Much?"
+                ],
+                "link": "",
+                "badge": ""
+              },
+              {
+                "tag": "",
+                "title": "Track C — Advanced Finance & Technology",
+                "subtitle": "",
+                "text": "",
+                "bullets": [
+                  "Can AI Predict Financial Markets?",
+                  "Algorithmic Trading: Innovation or Unfair Advantage?",
+                  "Can Game Theory Explain Financial Markets?"
+                ],
+                "link": "",
+                "badge": ""
+              }
+            ]
+          },
+          {
+            "type": "divisions",
+            "title": "Competition Divisions & Guidelines",
+            "text": "",
+            "items": [
+              {
+                "tag": "Division 1",
+                "title": "High School Grades 9–10",
+                "subtitle": "Word Count: 800–1,000 words (Max 1,100)",
+                "text": "Personal experience, financial awareness, lessons learned.",
+                "bullets": [],
+                "link": "",
+                "badge": ""
+              },
+              {
+                "tag": "Division 2",
+                "title": "Grades 11–12 + Gap-Year (up to 19)",
+                "subtitle": "Word Count: 1,200–1,500 words (Max 1,600)",
+                "text": "Deeper analysis and connections to financial concepts.",
+                "bullets": [],
+                "link": "",
+                "badge": ""
+              },
+              {
+                "tag": "Division 3",
+                "title": "University Years 1–2",
+                "subtitle": "Word Count: 1,500–1,800 words (Max 1,900)",
+                "text": "Mature analysis, conceptual connections, and broader implications.",
+                "bullets": [],
+                "link": "",
+                "badge": ""
+              }
+            ]
+          },
+          {
+            "type": "winners",
+            "title": "2024 Global Winners",
+            "text": "",
+            "items": [
+              {
+                "tag": "Secondary School Category",
+                "title": "Winner: Alice Yan",
+                "subtitle": "Pymble Ladies' College, Australia",
+                "text": "",
+                "bullets": [],
+                "link": "https://www.instagram.com/p/DAq4R-Ixu7I/",
+                "badge": ""
+              },
+              {
+                "tag": "Higher Secondary School",
+                "title": "Winner: Farhana Khan Sara",
+                "subtitle": "Oxford International School Dhaka",
+                "text": "",
+                "bullets": [],
+                "link": "https://www.instagram.com/p/DAq4JgJxwSG/",
+                "badge": ""
+              },
+              {
+                "tag": "College Category",
+                "title": "Winner: Uswa Fatima",
+                "subtitle": "Pakistan",
+                "text": "",
+                "bullets": [],
+                "link": "https://www.instagram.com/p/DAq3z--Rc9m/",
+                "badge": ""
+              }
+            ]
+          }
+        ],
+        "cta": {
+          "label": "Submit your essay via official form",
+          "url": "https://forms.gle/FRp4FrpZvH6J3qEh9"
+        },
+        "more": "/programs/essay-competition",
+        "moreLabel": "Read full rules & judging criteria"
+      },
+      {
+        "id": "courses",
+        "filter": "Courses & Curricula",
+        "chip": "Open-Source Learning Tracks",
+        "meta": "Self-Paced • 100% Free Access",
+        "title": "Core Courses & Articles",
+        "image": "/images/gallery/outreach-15.jpg",
+        "intro": "Curated study modules, articles, and training pathways breaking down corporate finance, algorithmic strategy, and startup advisory.",
+        "stats": [],
+        "blocks": [
+          {
+            "type": "modules",
+            "title": "",
+            "text": "",
+            "items": [
+              {
+                "tag": "Active Module",
+                "title": "Startup and AI Innovations — Venture Capital",
+                "subtitle": "",
+                "text": "Understanding tech disruptions, early-stage pitch decks, valuation multiples, and VC decision-making frameworks. Full series on YouTube.",
+                "bullets": [],
+                "link": "/lectures",
+                "badge": ""
+              },
+              {
+                "tag": "Active Module",
+                "title": "Investments and Stock Market Fundamentals",
+                "subtitle": "",
+                "text": "Equity trading mechanics, portfolio risk management, DCF modeling, and live simulation execution.",
+                "bullets": [],
+                "link": "/lectures",
+                "badge": ""
+              },
+              {
+                "tag": "Active Module",
+                "title": "Financial Statements: Audit, Advisory and Risk",
+                "subtitle": "",
+                "text": "Dissecting balance sheets, income statements, and cash flows with real corporate fraud case studies.",
+                "bullets": [],
+                "link": "/lectures",
+                "badge": ""
+              },
+              {
+                "tag": "Active Track",
+                "title": "Financial Market Research (FMR)",
+                "subtitle": "",
+                "text": "Analyzing global macroeconomic trends, central bank policies, and institutional equity research reports (articles continuously updated).",
+                "bullets": [],
+                "link": "/articles",
+                "badge": ""
+              },
+              {
+                "tag": "Coming Soon",
+                "title": "Consulting for Home Based Businesses and Early Stage Startups (TBM)",
+                "subtitle": "",
+                "text": "Practical operational advisory for grassroots micro-enterprises and female entrepreneurs. Coming soon.",
+                "bullets": [],
+                "link": "",
+                "badge": ""
+              }
+            ]
+          }
+        ],
+        "cta": {
+          "label": "",
+          "url": ""
+        },
+        "more": ""
+      },
+      {
+        "id": "competitions",
+        "filter": "Partner Competitions",
+        "chip": "Global Partner Arenas",
+        "meta": "Cash Prizes • Certifications • New York Finals",
+        "title": "Competitions & Events with our Partners",
+        "image": "/images/gallery/outreach-18.jpg",
+        "intro": "High-stakes student competitions co-hosted and sponsored with our strategic global partners.",
+        "stats": [],
+        "blocks": [
+          {
+            "type": "events",
+            "title": "",
+            "text": "",
+            "items": [
+              {
+                "tag": "The Churchill Fund",
+                "title": "Churchill Investment Competition",
+                "subtitle": "Sponsored by Columbia Business School & Young Investors Society | FYC Community Partner",
+                "text": "Participants submit a 2-page equity report in the first round, with the top 10 teams moving on to present in New York at Columbia Business School. Finalists are invited to a post-competition dinner with the judges, and everyone who submits receives a certificate of participation.",
+                "bullets": [
+                  "Prize Pool & Honors: $8,500 Prize Pool (1st: $5,000, 2nd: $2,500, 3rd: $1,000, 4th & 5th: Honorable Mention)",
+                  "Timeline: Nov 4 (Round 1 due) • Nov 18 (Top 10 announced) • Dec 17 (Final submissions) • Dec 19 (Top 10 present in New York)"
+                ],
+                "link": "https://lnkd.in/dA6w6fMn",
+                "badge": "$30 per person"
+              },
+              {
+                "tag": "Moneyplotter & Empiric Investing",
+                "title": "Wolves of Wall Street",
+                "subtitle": "Collaborative Event Partners: Youth Economy Lab, Finance4All Meta, Ryan Gomez, Financial Youth Club, The Bridge Network, InternBridge",
+                "text": "A free one-month, individual stock investing competition. Participants receive $100,000 in virtual money to build a portfolio of real US-listed companies, backed by the company's actual financial data. No age or regional restrictions.",
+                "bullets": [
+                  "Prize Pool & Honors: $1,000 Cash Prize Pool + Top 5 Finishers Receive Internship Opportunities, Certificates & Recommendations",
+                  "Timeline: September 28th – October 27th, 2026 (Registration closes Sept 26th)"
+                ],
+                "link": "https://lnkd.in/d9JqmWU8",
+                "badge": "100% Free Entry"
+              },
+              {
+                "tag": "USA Economics Olympiad",
+                "title": "USAEO — United States Economics Olympiad",
+                "subtitle": "501(c)(3) National Partner",
+                "text": "The premier national competition for high school economists in the United States, including Quiz Bowl, Essay, National Finals, and free live workshops taught by university economists.",
+                "bullets": [
+                  "Prize Pool & Honors: National Medals, Ivy League Economist Mentorship & Research Fellowships",
+                  "Timeline: Annual National Competition Cycles"
+                ],
+                "link": "https://usaeo.org/",
+                "badge": "Free & Open Access"
+              }
+            ]
+          }
+        ],
+        "cta": {
+          "label": "",
+          "url": ""
+        },
+        "more": ""
+      }
+    ]
+  },
+  "articlesPage": {
+    "eyebrow": "Knowledge Hub",
+    "title": "FYC Articles & Financial Insights",
+    "lead": "Financial literacy guides and insights written, edited and reviewed by FYC members from our Department of Publications."
+  },
+  "teamPage": {
+    "speakersEyebrow": "FYC Expert Network & Guest Speakers",
+    "speakersTitle": "Learn Directly from World-Class Founders & Global Industry Leaders",
+    "speakersLead": "Exclusive keynote sessions, networking masterclasses, and career guidance from international finance practitioners and technology mentors.",
+    "orgsTitle": "Mentors representing leading global organizations & universities"
+  }
+}
