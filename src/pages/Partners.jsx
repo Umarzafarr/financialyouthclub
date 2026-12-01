@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react'
 import { useContent } from '../content.jsx'
-import { Reveal, PageHero, Ext, Arrow } from '../components/ui.jsx'
+import { Reveal, PageHero, Ext, Arrow, Logo } from '../components/ui.jsx'
 
 const CATS = ['Finance & Wealth Building', 'Research & Academic', 'Media & Community']
 const host = u => (u || '').replace(/^https?:\/\/(www\.)?/, '').replace(/\/$/, '')
@@ -46,7 +46,7 @@ export default function Partners() {
       <section className="tech-wrap">
         <div className="wrap">
           <Reveal className="tech" variant="scale">
-            <div className="mark">V</div>
+            <div className="mark">{t.logo ? <img src={t.logo} alt="" /> : 'V'}</div>
             <div>
               <div className="eyebrow" style={{ marginBottom: 10 }}>{t.label}</div>
               <h3>{t.name}</h3>
@@ -71,7 +71,7 @@ export default function Partners() {
             {list.map((p, i) => (
               <Reveal key={p.name} delay={(i % 3) * 60}>
                 <div className="card hover partner">
-                  {p.tag && <span className={`ptag ${tone(p)}`}>{p.tag}</span>}
+                  <div className="phead"><Logo name={p.name.replace(/ [–(].*$/, '')} logo={p.logo} />{p.tag && <span className={`ptag ${tone(p)}`}>{p.tag}</span>}</div>
                   <h3>{p.name}</h3>
                   <div className="cat">{p.category}</div>
                   <p>{p.description}</p>

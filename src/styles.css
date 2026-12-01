@@ -706,3 +706,24 @@ a.card.art-card { display: flex; }
 .region .chip { white-space: nowrap; }
 @media (max-width: 860px) { a.card.art-feature { grid-template-columns: 1fr; } .art-feature .frame { min-height: 220px; } }
 @media (max-width: 620px) { .person:not(.h) > .more, .person:not(.h) > div > .more { justify-self: start; text-align: left; } }
+
+.features { margin-top: 0; padding-top: 40px; }
+.features + .section { margin-top: 0 !important; }
+.tech-wrap { margin-top: 0; padding-top: 48px; }
+.expn { background: #fff; border: 1px solid var(--line); border-radius: 22px; padding: clamp(22px, 4vw, 40px); box-shadow: var(--shadow); text-align: center; }
+.expn h3 { font-size: clamp(1.5rem, 3vw, 2.2rem); margin: 8px 0; }
+.expn .conts { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 12px; margin-top: 24px; }
+.expn .ilist { justify-content: center; }
+.vbar { display: flex; align-items: center; gap: 18px; flex-wrap: wrap; background: linear-gradient(120deg, var(--navy), var(--navy-3)); border-radius: 16px; padding: 18px 24px; color: #cbd8ea; }
+.vbar .mk { width: 46px; height: 46px; border-radius: 12px; background: rgba(255,255,255,.1); display: grid; place-items: center; font-weight: 900; font-size: 1.3rem; color: var(--sky); flex: none; }
+.vbar > div { flex: 1; min-width: 200px; display: flex; flex-wrap: wrap; align-items: center; gap: 6px 14px; }
+.vbar b { color: #fff; font-size: 1.1rem; }
+.vbar small { color: #b9c9e0; }
+@media (max-width: 900px) { .expn .conts { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (max-width: 620px) { .expn .conts { grid-template-columns: repeat(2, minmax(0, 1fr)); } .vbar .btn { width: 100%; } }
+
+.partner .phead { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+.partner .phead .lg { width: 56px; height: 56px; border-radius: 14px; display: grid; place-items: center; overflow: hidden; color: #fff; font-weight: 900; border: 1px solid var(--line); flex: none; }
+.partner .phead .lg img { width: 100%; height: 100%; object-fit: contain; padding: 6px; background: #fff; }
+.tech .mark img { width: 100%; height: 100%; object-fit: contain; padding: 10px; border-radius: 18px; }
+.vbar .mk img { width: 100%; height: 100%; object-fit: contain; }

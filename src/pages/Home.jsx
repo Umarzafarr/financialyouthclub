@@ -70,15 +70,15 @@ export default function Home() {
               </Reveal>
             ))}
           </div>
-          <div className="regions">
-            {(h.regions || []).map((r, i) => (
-              <Reveal key={i} delay={i * 80} className="region" style={{ backgroundImage: `url(${r.image})` }}>
-                <div className="top"><span className="chip">{r.chip}</span><Link to="/impact" className="lm">Learn More →</Link></div>
-                <h3>{r.title}</h3>
-                <p>{r.text}</p>
-              </Reveal>
-            ))}
-          </div>
+          <Reveal className="expn">
+            <div className="kicker">Expansion</div>
+            <h3>{c.expansion.countries.length} countries across {c.expansion.continents.length} continents</h3>
+            <p className="muted">From Lahore to Lima, FYC's cohorts, chapters and outreach projects now span every inhabited continent.</p>
+            <div className="conts">
+              {c.expansion.continents.map(k => <div className="sbox" key={k.name}><div className="v">{k.count}</div><div className="l">{k.name}</div></div>)}
+            </div>
+            <div className="ilist" style={{ marginTop: 22 }}>{c.expansion.countries.map(x => <span key={x}>{x}</span>)}</div>
+          </Reveal>
         </div>
       </section>
 
@@ -194,41 +194,13 @@ export default function Home() {
         <div className="wrap center mt2"><Link to="/partners" className="textlink">See all {c.partners.length} partners →</Link></div>
       </section>
 
-      {/* In partnership with */}
+      {/* VorexCore bar */}
       <section className="section tight" style={{ paddingTop: 0 }}>
         <div className="wrap">
-          <Reveal className="inpart">
-            <div className="hd">
-              <div className="kicker">In Partnership With</div>
-              <h3>Strategic Partners & Alliances</h3>
-            </div>
-            <div className="pgrid">
-              <div className="vx">
-                <div className="hdr">
-                  <span className="mk">V</span>
-                  <div><span className="tag">Lead Tech Partner</span><h4>{t.name}</h4></div>
-                </div>
-                <span className="lead-by">Led by {umar?.name || 'Umar Zafar'} (Lead Developer)</span>
-                <p>{t.description}</p>
-                <Ext href={t.url} className="btn sky sm">Visit Instagram ↗</Ext>
-              </div>
-              <div className="grid" style={{ gap: 20 }}>
-                {(h.alliances || []).map((a, i) => (
-                  <div className="ally" key={i}>
-                    <span className="tag" style={{ alignSelf: 'flex-start' }}>{a.role}</span>
-                    <h4>{a.name}</h4>
-                    <p>{a.text}</p>
-                    {a.url && <Ext href={a.url} className="textlink">Visit site ↗</Ext>}
-                  </div>
-                ))}
-                <div className="ally" style={{ background: '#fff' }}>
-                  <span className="tag" style={{ alignSelf: 'flex-start' }}>Global Partner Network</span>
-                  <h4>{c.partners.length} Partner Organizations</h4>
-                  <p>Finance & wealth-building initiatives, research & academic partners, and media & community organisations across the world.</p>
-                  <Link to="/partners" className="textlink">View all partners →</Link>
-                </div>
-              </div>
-            </div>
+          <Reveal className="vbar">
+            <span className="mk">{t.logo ? <img src={t.logo} alt="" /> : 'V'}</span>
+            <div><span className="tag">{t.label}</span><b>{t.name}</b><small>Led by {umar?.name || 'Umar Zafar'} (Lead Developer)</small></div>
+            <Ext href={t.url} className="btn sky sm">Visit Instagram ↗</Ext>
           </Reveal>
         </div>
       </section>

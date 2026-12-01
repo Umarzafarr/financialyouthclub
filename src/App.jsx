@@ -16,8 +16,8 @@ import NotFound from './pages/NotFound.jsx'
 const Admin = lazy(() => import('./admin/Admin.jsx'))
 
 const LINKS = [
-  ['/programs', 'Programs'],
   ['/', 'About'],
+  ['/programs', 'Programs'],
   ['/team', 'Team & Network'],
   ['/impact', 'Impact'],
   ['/partners', 'Partners'],

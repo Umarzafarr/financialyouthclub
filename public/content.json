@@ -751,14 +751,16 @@
       "description": "The premier national competition for high school economists. Free, open and mission-driven, USAEO is a registered 501(c)(3) nonprofit that hosts free national competitions (Quiz Bowl, Essay, National Finals), offers free live workshops taught by university economists, provides a complete open curriculum, supports student-led chapters in high schools across the country and runs a student research program.",
       "url": "https://usaeo.org/",
       "category": "Research & Academic",
-      "tag": "Premier National Competition"
+      "tag": "Premier National Competition",
+      "logo": "https://financial-youth-club-five.vercel.app/images/collaborations/usaeo.png"
     },
     {
       "name": "EconFlow",
       "description": "A comprehensive, fully gamified and personalized financial literacy platform that turns complex economics into engaging game-like experiences. EconFlow tailors lessons and features to each partner's curriculum and offers separately versioned deployments built specifically for their students.",
       "url": "https://econflow.org/",
       "category": "Finance & Wealth Building",
-      "tag": "Gamified Financial EdTech"
+      "tag": "Gamified Financial EdTech",
+      "logo": "https://financial-youth-club-five.vercel.app/images/collaborations/econflow.png"
     },
     {
       "name": "Audit Lens",
@@ -772,7 +774,8 @@
       "description": "A selective exposure and mentorship accelerator connecting high-potential university students across Pakistan with one-on-one mentors and real workplaces. Free for every selected fellow.",
       "url": "https://www.thecapstoneprogram.org/",
       "category": "Research & Academic",
-      "tag": "Exposure & Mentorship Accelerator"
+      "tag": "Exposure & Mentorship Accelerator",
+      "logo": "https://financial-youth-club-five.vercel.app/images/collaborations/the-capstone-program.png"
     },
     {
       "name": "The Professor Kev Show",
@@ -793,7 +796,8 @@
       "description": "A student-led 501(c)(3) nonprofit fostering early cross-cultural awareness and active global citizenship among K–8 youth through peer-to-peer programs like its signature Cultural Discovery Camps.",
       "url": "https://www.theworldinus.org/",
       "category": "Media & Community",
-      "tag": "501(c)(3) Cross-Cultural Non-Profit"
+      "tag": "501(c)(3) Cross-Cultural Non-Profit",
+      "logo": "https://financial-youth-club-five.vercel.app/images/collaborations/the-world-in-us.jpg"
     },
     {
       "name": "Nhan Thao Van Hanh (NTVH)",
@@ -835,49 +839,56 @@
       "description": "A youth-driven open-access platform democratizing finance, economics and quantitative literacy through study modules, digital resources and an online community covering corporate finance, microeconomics, accounting and business mathematics.",
       "url": "https://financeconn.com/",
       "category": "Research & Academic",
-      "tag": "Open-Access Financial Education"
+      "tag": "Open-Access Financial Education",
+      "logo": "https://www.google.com/s2/favicons?domain=financeconn.com&sz=128"
     },
     {
       "name": "Empty Streets Organization",
       "description": "A global, youth-led 501(c)(3) nonprofit founded in Houston, Texas, combating human trafficking, supporting survivors and expanding prevention education through 60+ student-run chapters and hands-on survivor aid.",
       "url": "https://theemptystreets.org/",
       "category": "Media & Community",
-      "tag": "501(c)(3) Anti-Trafficking Network"
+      "tag": "501(c)(3) Anti-Trafficking Network",
+      "logo": "https://financial-youth-club-five.vercel.app/images/collaborations/empty-streets.png"
     },
     {
       "name": "Moneyplotter",
       "description": "A student-founded financial literacy platform making personal finance engaging and risk-free through an interactive simulation ecosystem built on real market data — investing, budgeting, borrowing and saving.",
       "url": "https://moneyplotter.com/",
       "category": "Finance & Wealth Building",
-      "tag": "Market Simulation Platform"
+      "tag": "Market Simulation Platform",
+      "logo": "https://www.google.com/s2/favicons?domain=moneyplotter.com&sz=128"
     },
     {
       "name": "Empiric Investing",
       "description": "A youth-driven financial research platform and data tool that turns raw SEC filings into free investment resources for students. Recently acquired by the student-led 501(c)(3) nonprofit The Youth Economy Lab (YEL).",
       "url": "https://empiricinvesting.me/",
       "category": "Finance & Wealth Building",
-      "tag": "SEC Financial Data Tool"
+      "tag": "SEC Financial Data Tool",
+      "logo": "https://www.google.com/s2/favicons?domain=empiricinvesting.me&sz=128"
     },
     {
       "name": "Youth Economy Lab (YEL)",
       "description": "A student-led 501(c)(3) global network providing free, open-access education across economics, finance and policy. Founded in Dubai, YEL serves 8,000+ members in 100+ countries through chapters, global essay challenges and seasonal cohorts, backed by recognition such as the IB Global Youth Action Fund.",
       "url": "https://www.youtheconomylab.com/",
       "category": "Research & Academic",
-      "tag": "Global Economics & Policy Network"
+      "tag": "Global Economics & Policy Network",
+      "logo": "https://www.google.com/s2/favicons?domain=youtheconomylab.com&sz=128"
     },
     {
       "name": "The Churchill Fund",
       "description": "A student-run global investment organization connecting analysts across 12 leading secondary schools in North America and the UK. It runs a multi-strategy portfolio, a 10-week technical training program and the annual Churchill Investment Competition hosted at Columbia Business School.",
       "url": "https://thechurchillfund.org/fund",
       "category": "Finance & Wealth Building",
-      "tag": "Global Investment Network"
+      "tag": "Global Investment Network",
+      "logo": "https://www.google.com/s2/favicons?domain=thechurchillfund.org&sz=128"
     },
     {
       "name": "Finance4All Meta",
       "description": "A global, youth-driven initiative making quantitative finance, machine learning and economics accessible through research fellowships, investing competitions, student-led publishing, quant labs and structured bootcamps.",
       "url": "https://www.finance4all.net/",
       "category": "Research & Academic",
-      "tag": "Quantitative Finance & ML"
+      "tag": "Quantitative Finance & ML",
+      "logo": "https://www.google.com/s2/favicons?domain=finance4all.net&sz=128"
     },
     {
       "name": "Rise & Rights Initiative (RRI)",
@@ -891,7 +902,8 @@
     "name": "VorexCore Solutions",
     "label": "Official Technology Partner",
     "description": "VorexCore Solutions is the software studio behind the Financial Youth Club's digital platform. Led by FYC Lead Developer Umar Zafar, the team designs, builds and maintains this website, the FYC manager portal and the club's wider digital infrastructure — helping a youth-led nonprofit run a professional, scalable online presence.",
-    "url": "https://www.instagram.com/vorexcoresolutions/"
+    "url": "https://www.instagram.com/vorexcoresolutions/",
+    "logo": "https://financial-youth-club-five.vercel.app/images/vorexcore_logo.png"
   },
   "programs": [
     {
@@ -1418,71 +1430,71 @@
   "mentorOrgs": [
     {
       "name": "Barclays",
-      "logo": ""
+      "logo": "https://financial-youth-club-five.vercel.app/images/institutes/barclays.png"
     },
     {
       "name": "Bank of America",
-      "logo": ""
+      "logo": "https://financial-youth-club-five.vercel.app/images/institutes/bank-of-america.png"
     },
     {
       "name": "Goldman Sachs",
-      "logo": ""
+      "logo": "https://financial-youth-club-five.vercel.app/images/institutes/goldman-sachs.png"
     },
     {
       "name": "J.P. Morgan",
-      "logo": ""
+      "logo": "https://financial-youth-club-five.vercel.app/images/institutes/jp-morgan.png"
     },
     {
       "name": "KPMG",
-      "logo": ""
+      "logo": "https://financial-youth-club-five.vercel.app/images/institutes/kpmg.png"
     },
     {
       "name": "PwC",
-      "logo": ""
+      "logo": "https://financial-youth-club-five.vercel.app/images/institutes/pwc.png"
     },
     {
       "name": "Deloitte",
-      "logo": ""
+      "logo": "https://financial-youth-club-five.vercel.app/images/institutes/deloitte.png"
     },
     {
       "name": "Bain & Company",
-      "logo": ""
+      "logo": "https://financial-youth-club-five.vercel.app/images/institutes/bain.png"
     },
     {
       "name": "Coca-Cola",
-      "logo": ""
+      "logo": "https://financial-youth-club-five.vercel.app/images/institutes/coca-cola.png"
     },
     {
       "name": "L'Oréal",
-      "logo": ""
+      "logo": "https://www.google.com/s2/favicons?domain=loreal.com&sz=128"
     },
     {
       "name": "LSE",
-      "logo": ""
+      "logo": "https://www.google.com/s2/favicons?domain=lse.ac.uk&sz=128"
     },
     {
       "name": "UPenn",
-      "logo": ""
+      "logo": "https://financial-youth-club-five.vercel.app/images/institutes/upenn.png"
     },
     {
       "name": "Duke University",
-      "logo": ""
+      "logo": "https://www.google.com/s2/favicons?domain=duke.edu&sz=128"
     },
     {
       "name": "UC Berkeley",
-      "logo": ""
+      "logo": "https://financial-youth-club-five.vercel.app/images/institutes/uc-berkeley.png"
     },
     {
       "name": "LUMS",
-      "logo": ""
+      "logo": "https://www.google.com/s2/favicons?domain=lums.edu.pk&sz=128"
     },
     {
       "name": "NUST",
-      "logo": ""
+      "logo": "https://www.google.com/s2/favicons?domain=nust.edu.pk&sz=128"
     },
     {
       "name": "HKU",
-      "logo": ""
+      "logo": "https://www.google.com/s2/favicons?domain=hku.hk&sz=128"
     },
     {
       "name": "CFA / ACCA / CA",
@@ -1592,10 +1604,6 @@
         "image": "/images/gallery/outreach-02.jpg",
         "intro": "Our intensive, high-impact flagship program selecting competitive cohorts of young leaders for an intensive, three-layered experience guided by industry experts and global university mentors.",
         "stats": [
-          {
-            "value": "~20%",
-            "label": "Acceptance rate"
-          },
           {
             "value": "300",
             "label": "2024 participants"
