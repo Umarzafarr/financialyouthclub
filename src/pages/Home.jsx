@@ -70,15 +70,6 @@ export default function Home() {
               </Reveal>
             ))}
           </div>
-          <Reveal className="expn">
-            <div className="kicker">Expansion</div>
-            <h3>{c.expansion.countries.length} countries across {c.expansion.continents.length} continents</h3>
-            <p className="muted">From Lahore to Lima, FYC's cohorts, chapters and outreach projects now span every inhabited continent.</p>
-            <div className="conts">
-              {c.expansion.continents.map(k => <div className="sbox" key={k.name}><div className="v">{k.count}</div><div className="l">{k.name}</div></div>)}
-            </div>
-            <div className="ilist" style={{ marginTop: 22 }}>{c.expansion.countries.map(x => <span key={x}>{x}</span>)}</div>
-          </Reveal>
         </div>
       </section>
 
@@ -174,6 +165,21 @@ export default function Home() {
               </div>
             </div>
             <p className="mb0" style={{ fontSize: '1.05rem', lineHeight: 1.7 }}>{h.impact}</p>
+          </Reveal>
+        </div>
+      </section>
+
+      {/* Expansion */}
+      <section className="section tight">
+        <div className="wrap">
+          <Reveal className="expn">
+            <div className="kicker">Expansion</div>
+            <h3>{c.expansion.countries.length} countries across {c.expansion.continents.length} continents</h3>
+            <p className="muted">From Lahore to Lima, FYC's cohorts, chapters and outreach projects now span every inhabited continent.</p>
+            <div className="conts">
+              {c.expansion.continents.map(k => <div className="sbox" key={k.name}><div className="v">{k.count}</div><div className="l">{k.name}</div></div>)}
+            </div>
+            <div className="ilist" style={{ marginTop: 22 }}>{c.expansion.countries.map(x => <span key={x}>{x}</span>)}</div>
           </Reveal>
         </div>
       </section>
