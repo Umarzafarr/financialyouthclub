@@ -390,44 +390,35 @@
   ],
   "speakers": [
     {
-      "id": "lixu-chen",
-      "name": "Lixu Chen",
-      "topic": "Topic: Building Opportunities Through Networking & Personal Branding",
+      "id": "alexandra-roostalu",
+      "name": "Alexandra Roostalu",
+      "topic": "M&A Due Diligence, Choosing a Career and Studying & Working in the UK",
       "credentials": [
-        "2× Founder with a fintech exit and Founder of a global NGO",
-        "Built an audience of 16,000+ professionals on LinkedIn",
-        "Advisor to a Series A fintech and international guest speaker"
+        "Senior Associate, M&A Transaction Services at Deloitte",
+        "BSc Economic History, LSE"
       ],
-      "photo": "/images/speakers/lixu-chen.jpg",
-      "instagram": "https://www.instagram.com/p/Da0TgxZAuy9/",
-      "linkedin": "https://www.linkedin.com/in/lixu-chen",
+      "photo": "/images/speakers/alexandra-roostalu.jpg",
+      "instagram": "https://www.instagram.com/p/DKhPhiqNarD/",
+      "linkedin": "https://www.linkedin.com/in/alexandra-roostalu-6a467b1a4",
       "youtube": ""
     },
     {
-      "id": "jeevan-deep",
-      "name": "Jeevan Deep",
-      "topic": "Topic: Building a Global Career in Finance",
+      "id": "caroline-gao",
+      "name": "Caroline Gao",
+      "topic": "Corporate Journey: From Harvard to Consulting",
       "credentials": [
-        "Finance Professional at JPMorgan Chase",
-        "Master's in Management student at the University of Mannheim",
-        "CFA Level II Candidate",
-        "Experience across investment management, ESG research, and financial consulting"
+        "Government and Economics student at Harvard University",
+        "U.S. Presidential Scholar, Coca-Cola Scholar, and U.S. Senate Youth Program Scholar",
+        "Associate Consultant Intern at Bain & Company",
+        "M&A Deal Advisory Intern at KPMG Singapore",
+        "Global Strategy & Corporate Development Intern at The Coca-Cola Company",
+        "Jane Street Insight Fellow",
+        "Girls Who Invest Scholar",
+        "Associate Director at the Harvard Undergraduate Consulting Group"
       ],
-      "photo": "/images/speakers/jeevan-deep.jpg",
-      "instagram": "https://www.instagram.com/p/Da0S-cEARt1/",
-      "linkedin": "https://www.linkedin.com/in/jeevandeep",
-      "youtube": ""
-    },
-    {
-      "id": "ali-ammar",
-      "name": "Ali Ammar, CFA",
-      "topic": "How I Achieved ACCA and CFA by the Age of 20",
-      "credentials": [
-        "ACCA and CFA charterholder by the age of 20"
-      ],
-      "photo": "/images/speakers/ali-ammar.jpg",
-      "instagram": "https://www.instagram.com/p/Daz6fIxgtAn/",
-      "linkedin": "https://www.linkedin.com/in/ali-ammar-cfa-717825264",
+      "photo": "/images/speakers/caroline-gao.jpg",
+      "instagram": "https://www.instagram.com/p/DaQW5VpIqYz/",
+      "linkedin": "https://www.linkedin.com/in/caroline-g",
       "youtube": ""
     },
     {
@@ -476,25 +467,6 @@
       "youtube": ""
     },
     {
-      "id": "caroline-gao",
-      "name": "Caroline Gao",
-      "topic": "Corporate Journey: From Harvard to Consulting",
-      "credentials": [
-        "Government and Economics student at Harvard University",
-        "U.S. Presidential Scholar, Coca-Cola Scholar, and U.S. Senate Youth Program Scholar",
-        "Associate Consultant Intern at Bain & Company",
-        "M&A Deal Advisory Intern at KPMG Singapore",
-        "Global Strategy & Corporate Development Intern at The Coca-Cola Company",
-        "Jane Street Insight Fellow",
-        "Girls Who Invest Scholar",
-        "Associate Director at the Harvard Undergraduate Consulting Group"
-      ],
-      "photo": "/images/speakers/caroline-gao.jpg",
-      "instagram": "https://www.instagram.com/p/DaQW5VpIqYz/",
-      "linkedin": "https://www.linkedin.com/in/caroline-g",
-      "youtube": ""
-    },
-    {
       "id": "ledi-maisuradze",
       "name": "Ledi Maisuradze",
       "topic": "Day in the Life of an Asset Management Tax Associate",
@@ -510,71 +482,46 @@
       "youtube": ""
     },
     {
-      "id": "hooria-riasat",
-      "name": "Hooria Riasat",
-      "topic": "Can Auditors Catch Every Fraud? Audit Reports, Fraud Detection and Auditor Responsibilities",
+      "id": "iskandar-vanblarcum",
+      "name": "Iskandar Vanblarcum",
+      "topic": "Traditional Finance vs. Decentralised Finance",
       "credentials": [
-        "Audit Associate at KPMG",
-        "Chartered Accountant finalist"
+        "Vice President of Business Development",
+        "Global Head of Institutional Sales and Business Development at OKX",
+        "Former MD at Barclays"
       ],
-      "photo": "/images/speakers/hooria-riasat.jpg",
-      "instagram": "https://www.instagram.com/p/DaQW0sjortK/",
-      "linkedin": "https://www.linkedin.com/in/hooria-riasat-70134b29b",
+      "photo": "/images/speakers/iskandar-vanblarcum.jpg",
+      "instagram": "https://www.instagram.com/p/DMVB2rBt2FB/",
+      "linkedin": "https://www.linkedin.com/in/iskandar-vanblarcum",
       "youtube": ""
     },
     {
-      "id": "wardah-muzammil",
-      "name": "Wardah Muzammil",
-      "topic": "LinkedIn for Business: Personal Branding, Freelance Clients & Growing Income",
+      "id": "victoria-gong",
+      "name": "Victoria Gong",
+      "topic": "Careers in Investment Banking, insight programs and internship opportunities",
       "credentials": [
-        "BSc Economics, NUST Business School",
-        "MBA Marketing, Bahria University",
-        "Co-Founder and Head of Operations at One Stop Assist"
+        "Investment Banking Analyst, J.P. Morgan",
+        "Spring Intern, Blackstone",
+        "BSc Accounting and Finance, LSE"
       ],
-      "photo": "/images/speakers/wardah-muzammil.jpg",
-      "instagram": "https://www.instagram.com/p/DaQWureILZx/",
-      "linkedin": "https://www.linkedin.com/in/wardahhere",
+      "photo": "/images/speakers/victoria-gong.jpg",
+      "instagram": "https://www.instagram.com/p/DKhPiRTtH9R/",
+      "linkedin": "https://www.linkedin.com/in/y0726gong",
       "youtube": ""
     },
     {
-      "id": "muhammad-usman",
-      "name": "Muhammad Usman",
-      "topic": "ESG & Sustainability Reporting: Insights into IFRS S1, IFRS S2 and Assurance",
+      "id": "jeevan-deep",
+      "name": "Jeevan Deep",
+      "topic": "Topic: Building a Global Career in Finance",
       "credentials": [
-        "Assistant Manager – Audit, Assurance & Related Services at BDO Pakistan",
-        "Previously Assistant Manager at KPMG",
-        "5+ years of experience in external audit and assurance (Pakistan & KSA)"
+        "Finance Professional at JPMorgan Chase",
+        "Master's in Management student at the University of Mannheim",
+        "CFA Level II Candidate",
+        "Experience across investment management, ESG research, and financial consulting"
       ],
-      "photo": "/images/speakers/muhammad-usman.jpg",
-      "instagram": "https://www.instagram.com/p/DaQWtEpocmM/",
-      "linkedin": "https://www.linkedin.com/in/usmanmuhammad7",
-      "youtube": ""
-    },
-    {
-      "id": "jimmy-zhang",
-      "name": "Jimmy Zhang",
-      "topic": "How AI Startups Get Funded in the Age of Venture Capital (8 week program)",
-      "credentials": [
-        "BSc Philosophy, Politics and Economics @LSE",
-        "Prev: Investment Analyst at Hearst Ventures and Zhen Fund",
-        "Board Director at LSE Entrepreneurs"
-      ],
-      "photo": "/images/speakers/jimmy-zhang.jpg",
-      "instagram": "https://www.instagram.com/p/DUiQG2TDM1p/",
-      "linkedin": "https://www.linkedin.com/in/jimmy-zhang-600835247",
-      "youtube": ""
-    },
-    {
-      "id": "mahad-mirza",
-      "name": "Mahad Mirza",
-      "topic": "Stocks & Investments Comprehensive Analysis (8 week program)",
-      "credentials": [
-        "BSc Accounting and Finance @Bristol",
-        "Business Analyst at Sherman Securities"
-      ],
-      "photo": "/images/speakers/mahad-mirza.jpg",
-      "instagram": "https://www.instagram.com/p/DUiQEUhjEqv/",
-      "linkedin": "https://www.linkedin.com/in/muhammad-mahad-mirza-a29a64124",
+      "photo": "/images/speakers/jeevan-deep.jpg",
+      "instagram": "https://www.instagram.com/p/Da0S-cEARt1/",
+      "linkedin": "https://www.linkedin.com/in/jeevandeep",
       "youtube": ""
     },
     {
@@ -589,6 +536,20 @@
       "photo": "/images/speakers/sana-imran.jpg",
       "instagram": "https://www.instagram.com/p/DNwnEv9ZH0P/",
       "linkedin": "https://www.linkedin.com/in/sanaimran1",
+      "youtube": ""
+    },
+    {
+      "id": "lixu-chen",
+      "name": "Lixu Chen",
+      "topic": "Topic: Building Opportunities Through Networking & Personal Branding",
+      "credentials": [
+        "2× Founder with a fintech exit and Founder of a global NGO",
+        "Built an audience of 16,000+ professionals on LinkedIn",
+        "Advisor to a Series A fintech and international guest speaker"
+      ],
+      "photo": "/images/speakers/lixu-chen.jpg",
+      "instagram": "https://www.instagram.com/p/Da0TgxZAuy9/",
+      "linkedin": "https://www.linkedin.com/in/lixu-chen",
       "youtube": ""
     },
     {
@@ -607,17 +568,17 @@
       "youtube": ""
     },
     {
-      "id": "iskandar-vanblarcum",
-      "name": "Iskandar Vanblarcum",
-      "topic": "Traditional Finance vs. Decentralised Finance",
+      "id": "jimmy-zhang",
+      "name": "Jimmy Zhang",
+      "topic": "How AI Startups Get Funded in the Age of Venture Capital (8 week program)",
       "credentials": [
-        "Vice President of Business Development",
-        "Global Head of Institutional Sales and Business Development at OKX",
-        "Former MD at Barclays"
+        "BSc Philosophy, Politics and Economics @LSE",
+        "Prev: Investment Analyst at Hearst Ventures and Zhen Fund",
+        "Board Director at LSE Entrepreneurs"
       ],
-      "photo": "/images/speakers/iskandar-vanblarcum.jpg",
-      "instagram": "https://www.instagram.com/p/DMVB2rBt2FB/",
-      "linkedin": "https://www.linkedin.com/in/iskandar-vanblarcum",
+      "photo": "/images/speakers/jimmy-zhang.jpg",
+      "instagram": "https://www.instagram.com/p/DUiQG2TDM1p/",
+      "linkedin": "https://www.linkedin.com/in/jimmy-zhang-600835247",
       "youtube": ""
     },
     {
@@ -667,33 +628,6 @@
       "youtube": ""
     },
     {
-      "id": "victoria-gong",
-      "name": "Victoria Gong",
-      "topic": "Careers in Investment Banking, insight programs and internship opportunities",
-      "credentials": [
-        "Investment Banking Analyst, J.P. Morgan",
-        "Spring Intern, Blackstone",
-        "BSc Accounting and Finance, LSE"
-      ],
-      "photo": "/images/speakers/victoria-gong.jpg",
-      "instagram": "https://www.instagram.com/p/DKhPiRTtH9R/",
-      "linkedin": "https://www.linkedin.com/in/y0726gong",
-      "youtube": ""
-    },
-    {
-      "id": "alexandra-roostalu",
-      "name": "Alexandra Roostalu",
-      "topic": "M&A Due Diligence, Choosing a Career and Studying & Working in the UK",
-      "credentials": [
-        "Senior Associate, M&A Transaction Services at Deloitte",
-        "BSc Economic History, LSE"
-      ],
-      "photo": "/images/speakers/alexandra-roostalu.jpg",
-      "instagram": "https://www.instagram.com/p/DKhPhiqNarD/",
-      "linkedin": "https://www.linkedin.com/in/alexandra-roostalu-6a467b1a4",
-      "youtube": ""
-    },
-    {
       "id": "shayan-kodvavi",
       "name": "Shayan Kodvavi, CFA",
       "topic": "Careers in Finance: Banking, Accounting, Investment Management & Corporate Finance",
@@ -707,15 +641,69 @@
       "youtube": ""
     },
     {
-      "id": "rohaba-gulzar",
-      "name": "Rohaba Gulzar",
-      "topic": "Judge — FYC Global Finance Essay Competition",
+      "id": "muhammad-usman",
+      "name": "Muhammad Usman",
+      "topic": "ESG & Sustainability Reporting: Insights into IFRS S1, IFRS S2 and Assurance",
       "credentials": [
-        "LUMS Suleman Dawood School of Business (SDSB)"
+        "Assistant Manager – Audit, Assurance & Related Services at BDO Pakistan",
+        "Previously Assistant Manager at KPMG",
+        "5+ years of experience in external audit and assurance (Pakistan & KSA)"
       ],
-      "photo": "/images/speakers/rohaba-gulzar.jpg",
-      "instagram": "https://www.instagram.com/p/DATLu1cov_a/",
-      "linkedin": "",
+      "photo": "/images/speakers/muhammad-usman.jpg",
+      "instagram": "https://www.instagram.com/p/DaQWtEpocmM/",
+      "linkedin": "https://www.linkedin.com/in/usmanmuhammad7",
+      "youtube": ""
+    },
+    {
+      "id": "ali-ammar",
+      "name": "Ali Ammar, CFA",
+      "topic": "How I Achieved ACCA and CFA by the Age of 20",
+      "credentials": [
+        "ACCA and CFA charterholder by the age of 20"
+      ],
+      "photo": "/images/speakers/ali-ammar.jpg",
+      "instagram": "https://www.instagram.com/p/Daz6fIxgtAn/",
+      "linkedin": "https://www.linkedin.com/in/ali-ammar-cfa-717825264",
+      "youtube": ""
+    },
+    {
+      "id": "mahad-mirza",
+      "name": "Mahad Mirza",
+      "topic": "Stocks & Investments Comprehensive Analysis (8 week program)",
+      "credentials": [
+        "BSc Accounting and Finance @Bristol",
+        "Business Analyst at Sherman Securities"
+      ],
+      "photo": "/images/speakers/mahad-mirza.jpg",
+      "instagram": "https://www.instagram.com/p/DUiQEUhjEqv/",
+      "linkedin": "https://www.linkedin.com/in/muhammad-mahad-mirza-a29a64124",
+      "youtube": ""
+    },
+    {
+      "id": "wardah-muzammil",
+      "name": "Wardah Muzammil",
+      "topic": "LinkedIn for Business: Personal Branding, Freelance Clients & Growing Income",
+      "credentials": [
+        "BSc Economics, NUST Business School",
+        "MBA Marketing, Bahria University",
+        "Co-Founder and Head of Operations at One Stop Assist"
+      ],
+      "photo": "/images/speakers/wardah-muzammil.jpg",
+      "instagram": "https://www.instagram.com/p/DaQWureILZx/",
+      "linkedin": "https://www.linkedin.com/in/wardahhere",
+      "youtube": ""
+    },
+    {
+      "id": "hooria-riasat",
+      "name": "Hooria Riasat",
+      "topic": "Can Auditors Catch Every Fraud? Audit Reports, Fraud Detection and Auditor Responsibilities",
+      "credentials": [
+        "Audit Associate at KPMG",
+        "Chartered Accountant finalist"
+      ],
+      "photo": "/images/speakers/hooria-riasat.jpg",
+      "instagram": "https://www.instagram.com/p/DaQW0sjortK/",
+      "linkedin": "https://www.linkedin.com/in/hooria-riasat-70134b29b",
       "youtube": ""
     },
     {
@@ -727,6 +715,18 @@
       ],
       "photo": "/images/speakers/fatima-maqsood.jpg",
       "instagram": "https://www.instagram.com/p/DATMAKbIy1x/",
+      "linkedin": "",
+      "youtube": ""
+    },
+    {
+      "id": "rohaba-gulzar",
+      "name": "Rohaba Gulzar",
+      "topic": "Judge — FYC Global Finance Essay Competition",
+      "credentials": [
+        "LUMS Suleman Dawood School of Business (SDSB)"
+      ],
+      "photo": "/images/speakers/rohaba-gulzar.jpg",
+      "instagram": "https://www.instagram.com/p/DATLu1cov_a/",
       "linkedin": "",
       "youtube": ""
     },
