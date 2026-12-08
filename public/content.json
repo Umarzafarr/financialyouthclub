@@ -419,18 +419,6 @@
       "youtube": ""
     },
     {
-      "id": "ali-ammar",
-      "name": "Ali Ammar, CFA",
-      "topic": "How I Achieved ACCA and CFA by the Age of 20",
-      "credentials": [
-        "ACCA and CFA charterholder by the age of 20"
-      ],
-      "photo": "/images/speakers/ali-ammar.jpg",
-      "instagram": "https://www.instagram.com/p/Daz6fIxgtAn/",
-      "linkedin": "https://www.linkedin.com/in/ali-ammar-cfa-717825264",
-      "youtube": ""
-    },
-    {
       "id": "megan-kong",
       "name": "Megan Kong",
       "topic": "Topic: The Internship Journey: Applications, Challenges & Lessons Learned",
@@ -510,47 +498,6 @@
       "youtube": ""
     },
     {
-      "id": "hooria-riasat",
-      "name": "Hooria Riasat",
-      "topic": "Can Auditors Catch Every Fraud? Audit Reports, Fraud Detection and Auditor Responsibilities",
-      "credentials": [
-        "Audit Associate at KPMG",
-        "Chartered Accountant finalist"
-      ],
-      "photo": "/images/speakers/hooria-riasat.jpg",
-      "instagram": "https://www.instagram.com/p/DaQW0sjortK/",
-      "linkedin": "https://www.linkedin.com/in/hooria-riasat-70134b29b",
-      "youtube": ""
-    },
-    {
-      "id": "wardah-muzammil",
-      "name": "Wardah Muzammil",
-      "topic": "LinkedIn for Business: Personal Branding, Freelance Clients & Growing Income",
-      "credentials": [
-        "BSc Economics, NUST Business School",
-        "MBA Marketing, Bahria University",
-        "Co-Founder and Head of Operations at One Stop Assist"
-      ],
-      "photo": "/images/speakers/wardah-muzammil.jpg",
-      "instagram": "https://www.instagram.com/p/DaQWureILZx/",
-      "linkedin": "https://www.linkedin.com/in/wardahhere",
-      "youtube": ""
-    },
-    {
-      "id": "muhammad-usman",
-      "name": "Muhammad Usman",
-      "topic": "ESG & Sustainability Reporting: Insights into IFRS S1, IFRS S2 and Assurance",
-      "credentials": [
-        "Assistant Manager – Audit, Assurance & Related Services at BDO Pakistan",
-        "Previously Assistant Manager at KPMG",
-        "5+ years of experience in external audit and assurance (Pakistan & KSA)"
-      ],
-      "photo": "/images/speakers/muhammad-usman.jpg",
-      "instagram": "https://www.instagram.com/p/DaQWtEpocmM/",
-      "linkedin": "https://www.linkedin.com/in/usmanmuhammad7",
-      "youtube": ""
-    },
-    {
       "id": "jimmy-zhang",
       "name": "Jimmy Zhang",
       "topic": "How AI Startups Get Funded in the Age of Venture Capital (8 week program)",
@@ -562,19 +509,6 @@
       "photo": "/images/speakers/jimmy-zhang.jpg",
       "instagram": "https://www.instagram.com/p/DUiQG2TDM1p/",
       "linkedin": "https://www.linkedin.com/in/jimmy-zhang-600835247",
-      "youtube": ""
-    },
-    {
-      "id": "mahad-mirza",
-      "name": "Mahad Mirza",
-      "topic": "Stocks & Investments Comprehensive Analysis (8 week program)",
-      "credentials": [
-        "BSc Accounting and Finance @Bristol",
-        "Business Analyst at Sherman Securities"
-      ],
-      "photo": "/images/speakers/mahad-mirza.jpg",
-      "instagram": "https://www.instagram.com/p/DUiQEUhjEqv/",
-      "linkedin": "https://www.linkedin.com/in/muhammad-mahad-mirza-a29a64124",
       "youtube": ""
     },
     {
@@ -691,6 +625,72 @@
       "photo": "/images/speakers/alexandra-roostalu.jpg",
       "instagram": "https://www.instagram.com/p/DKhPhiqNarD/",
       "linkedin": "https://www.linkedin.com/in/alexandra-roostalu-6a467b1a4",
+      "youtube": ""
+    },
+    {
+      "id": "ali-ammar",
+      "name": "Ali Ammar, CFA",
+      "topic": "How I Achieved ACCA and CFA by the Age of 20",
+      "credentials": [
+        "ACCA and CFA charterholder by the age of 20"
+      ],
+      "photo": "/images/speakers/ali-ammar.jpg",
+      "instagram": "https://www.instagram.com/p/Daz6fIxgtAn/",
+      "linkedin": "https://www.linkedin.com/in/ali-ammar-cfa-717825264",
+      "youtube": ""
+    },
+    {
+      "id": "hooria-riasat",
+      "name": "Hooria Riasat",
+      "topic": "Can Auditors Catch Every Fraud? Audit Reports, Fraud Detection and Auditor Responsibilities",
+      "credentials": [
+        "Audit Associate at KPMG",
+        "Chartered Accountant finalist"
+      ],
+      "photo": "/images/speakers/hooria-riasat.jpg",
+      "instagram": "https://www.instagram.com/p/DaQW0sjortK/",
+      "linkedin": "https://www.linkedin.com/in/hooria-riasat-70134b29b",
+      "youtube": ""
+    },
+    {
+      "id": "wardah-muzammil",
+      "name": "Wardah Muzammil",
+      "topic": "LinkedIn for Business: Personal Branding, Freelance Clients & Growing Income",
+      "credentials": [
+        "BSc Economics, NUST Business School",
+        "MBA Marketing, Bahria University",
+        "Co-Founder and Head of Operations at One Stop Assist"
+      ],
+      "photo": "/images/speakers/wardah-muzammil.jpg",
+      "instagram": "https://www.instagram.com/p/DaQWureILZx/",
+      "linkedin": "https://www.linkedin.com/in/wardahhere",
+      "youtube": ""
+    },
+    {
+      "id": "muhammad-usman",
+      "name": "Muhammad Usman",
+      "topic": "ESG & Sustainability Reporting: Insights into IFRS S1, IFRS S2 and Assurance",
+      "credentials": [
+        "Assistant Manager – Audit, Assurance & Related Services at BDO Pakistan",
+        "Previously Assistant Manager at KPMG",
+        "5+ years of experience in external audit and assurance (Pakistan & KSA)"
+      ],
+      "photo": "/images/speakers/muhammad-usman.jpg",
+      "instagram": "https://www.instagram.com/p/DaQWtEpocmM/",
+      "linkedin": "https://www.linkedin.com/in/usmanmuhammad7",
+      "youtube": ""
+    },
+    {
+      "id": "mahad-mirza",
+      "name": "Mahad Mirza",
+      "topic": "Stocks & Investments Comprehensive Analysis (8 week program)",
+      "credentials": [
+        "BSc Accounting and Finance @Bristol",
+        "Business Analyst at Sherman Securities"
+      ],
+      "photo": "/images/speakers/mahad-mirza.jpg",
+      "instagram": "https://www.instagram.com/p/DUiQEUhjEqv/",
+      "linkedin": "https://www.linkedin.com/in/muhammad-mahad-mirza-a29a64124",
       "youtube": ""
     },
     {
