@@ -748,7 +748,7 @@
   "partners": [
     {
       "name": "USAEO – USA Economics Olympiad",
-      "description": "The premier national competition for high school economists. Free, open and mission-driven, USAEO is a registered 501(c)(3) nonprofit that hosts free national competitions (Quiz Bowl, Essay, National Finals), offers free live workshops taught by university economists, provides a complete open curriculum, supports student-led chapters in high schools across the country and runs a student research program.",
+      "description": "USA Economics Olympiad is the premier national competition for high school economists. Free, open, and mission-driven. A registered 501(c)(3) nonprofit organization. Activities include: hosting free national competitions (Quiz Bowl, Essay, National Finals), offering free live workshops taught by university economists, providing a complete open curriculum, supporting student-led chapters in high schools across the country, and running a student research program.",
       "url": "https://usaeo.org/",
       "category": "Research & Academic",
       "tag": "Premier National Competition",
@@ -756,7 +756,7 @@
     },
     {
       "name": "EconFlow",
-      "description": "A comprehensive, fully gamified and personalized financial literacy platform that turns complex economics into engaging game-like experiences. EconFlow tailors lessons and features to each partner's curriculum and offers separately versioned deployments built specifically for their students.",
+      "description": "A comprehensive financial literacy platform that turns complex economics into engaging game-like experiences for the next generation. EconFlow is a fully gamified, personalized financial literacy experience built to keep students coming back. We tailor lessons and platform features for each partner based on their curriculum and educational goals, and offer separately versioned deployments so every partner gets an EconFlow that is built specifically for their students.",
       "url": "https://econflow.org/",
       "category": "Finance & Wealth Building",
       "tag": "Gamified Financial EdTech",
@@ -764,14 +764,14 @@
     },
     {
       "name": "Audit Lens",
-      "description": "A platform that makes complex financial concepts, corporate governance, AI-driven fraud detection and international auditing standards accessible and practical through real-world analysis.",
+      "description": "The platform is designed to make complex financial concepts, corporate governance, AI-driven fraud detection, and international auditing standards accessible and practical through real-world analysis.",
       "url": "",
       "category": "Research & Academic",
       "tag": "Corporate Governance & Fraud Detection"
     },
     {
       "name": "The Capstone Program",
-      "description": "A selective exposure and mentorship accelerator connecting high-potential university students across Pakistan with one-on-one mentors and real workplaces. Free for every selected fellow.",
+      "description": "A selective exposure and mentorship accelerator connecting high-potential university students across Pakistan with one-one-one mentors and real workplaces. Free for every selected fellow.",
       "url": "https://www.thecapstoneprogram.org/",
       "category": "Research & Academic",
       "tag": "Exposure & Mentorship Accelerator",
@@ -779,21 +779,21 @@
     },
     {
       "name": "The Professor Kev Show",
-      "description": "An interview podcast hosted by business professor Kevin that spotlights student entrepreneurs and young startup founders, bridging the gap between education and real-world business with actionable advice for the next generation of youth leaders.",
+      "description": "The Professor Kev Show is an interview podcast hosted by business professor Kevin that spotlights student entrepreneurs and young startup founders. Its purpose is to bridge the gap between education and real-world business by sharing actionable advice to inspire the next generation of youth leaders.",
       "url": "",
       "category": "Media & Community",
       "tag": "Media Partner & Podcast"
     },
     {
       "name": "Girls For Change",
-      "description": "A student-led, youth-run social impact organization in Pakistan dedicated to dismantling local social stigmas, addressing limited access to healthcare and education, and cultivating local leadership.",
+      "description": "Girls for Change is a student-led, youth-run social impact organization operating in Pakistan. It functions as a non-profit initiative dedicated to dismantling local social stigmas, addressing limited access to healthcare and education, and cultivating local leadership.",
       "url": "",
       "category": "Media & Community",
       "tag": "Youth Social Impact in Pakistan"
     },
     {
       "name": "The World In Us (TWIU)",
-      "description": "A student-led 501(c)(3) nonprofit fostering early cross-cultural awareness and active global citizenship among K–8 youth through peer-to-peer programs like its signature Cultural Discovery Camps.",
+      "description": "The World in Us is a student-led, 501(c)(3) non-profit that fosters early cross-cultural awareness and active global citizenship among K-8 youth. Through peer-to-peer educational programs like its signature Cultural Discovery Camps, the organization introduces diverse international traditions, histories, and languages.",
       "url": "https://www.theworldinus.org/",
       "category": "Media & Community",
       "tag": "501(c)(3) Cross-Cultural Non-Profit",
@@ -801,42 +801,42 @@
     },
     {
       "name": "Nhan Thao Van Hanh (NTVH)",
-      "description": "A youth-led community organization promoting safe migration and combating human trafficking through digital campaigns, resource handbooks, a dedicated mobile app and in-person classes in crucial border regions.",
+      "description": "Nhan Thao Van Hanh (NTVH) is a youth-led community organization dedicated to promoting safe migration and combating human trafficking. The initiative works to raise awareness through dynamic digital campaigns, resource handbooks, a dedicated mobile application, and targeted in-person classes in crucial border regions.",
       "url": "",
       "category": "Media & Community",
       "tag": "Safe Migration & Anti-Trafficking"
     },
     {
       "name": "Mompreneur",
-      "description": "A youth-led social enterprise empowering mother-led micro-businesses and female economic independence through entrepreneurial training, financial literacy workshops and digital marketplace access.",
+      "description": "Mompreneur is a youth-led social enterprise dedicated to empowering mother-led micro-businesses and fostering female economic independence. The initiative provides mothers with essential entrepreneurial training, financial literacy workshops, and digital marketplace access to turn grassroots skills into sustainable incomes. By bridging the gap between caregiving and commerce, Mompreneur cultivates resilient local economies driven by female leadership.",
       "url": "",
       "category": "Finance & Wealth Building",
       "tag": "Female Economic Independence"
     },
     {
       "name": "Libros Con Sentido",
-      "description": "A youth-led nonprofit promoting literacy, quality education and access to opportunities for young people. Accredited by national youth frameworks including SENAJU and the Municipalidad de Lima.",
+      "description": "Libros con Sentido is a youth-led, non-profit social initiative dedicated to promoting literacy, quality education, and access to opportunities for young people. Accredited by national youth frameworks including SENAJU and Municipalidad de Lima, the organization operates on the belief that books serve as powerful vehicles to transform lives and unlock human potential.",
       "url": "",
       "category": "Media & Community",
       "tag": "Youth Literacy & Opportunities"
     },
     {
       "name": "C.A.S.H. Club",
-      "description": "A student-led global nonprofit and investment network educating high school students about financial markets and investing, giving them the tools, mentorship and confidence to own their financial futures.",
+      "description": "C.A.S.H. Club is a student-led, global non-profit organization and investment network dedicated to educating high school students about financial markets and investing. It gives students the tools, mentorship and confidence to take ownership of their financial futures and shape the future of the industry.",
       "url": "https://realcashclub.lovable.app/",
       "category": "Finance & Wealth Building",
       "tag": "High School Investment Network"
     },
     {
       "name": "The Business Meridian",
-      "description": "An international media platform and digital newsroom delivering global business intelligence, financial analysis and technological innovation, tracking market trends, policy shifts and grassroots startup growth.",
+      "description": "The Business Meridian is an international media platform and digital newsroom dedicated to delivering global business intelligence, financial analysis, and technological innovations. Serving as an analytical hub for entrepreneurs and industry leaders, the initiative tracks global market trends, policy shifts, and grassroots startup growth across interconnected markets.",
       "url": "",
       "category": "Media & Community",
       "tag": "Official Media Partner"
     },
     {
       "name": "Financecon",
-      "description": "A youth-driven open-access platform democratizing finance, economics and quantitative literacy through study modules, digital resources and an online community covering corporate finance, microeconomics, accounting and business mathematics.",
+      "description": "Financecon is a youth-driven educational platform dedicated to democratizing knowledge about finance, economics, and quantitative literacy. Operating as an open-access portal, the organization helps students master complex financial concepts. Through specialized study modules, digital resources, and a dynamic online community, Financecon breaks down corporate finance, microeconomics, accounting, and business mathematics into accessible learning paths.",
       "url": "https://financeconn.com/",
       "category": "Research & Academic",
       "tag": "Open-Access Financial Education",
@@ -844,7 +844,7 @@
     },
     {
       "name": "Empty Streets Organization",
-      "description": "A global, youth-led 501(c)(3) nonprofit founded in Houston, Texas, combating human trafficking, supporting survivors and expanding prevention education through 60+ student-run chapters and hands-on survivor aid.",
+      "description": "The Empty Streets Organization is a global, youth-led 501(c)(3) non-profit dedicated to combating human trafficking, supporting survivors, and expanding prevention education. Founded in Houston, Texas by student activist Chloe (Seohyun) Lee, the initiative operates an international network of over 60 student-run chapters across multiple countries and states. By providing hands-on survivor aid including specialized funding for dental care, emergency shelters, and essential care packages.",
       "url": "https://theemptystreets.org/",
       "category": "Media & Community",
       "tag": "501(c)(3) Anti-Trafficking Network",
@@ -852,7 +852,7 @@
     },
     {
       "name": "Moneyplotter",
-      "description": "A student-founded financial literacy platform making personal finance engaging and risk-free through an interactive simulation ecosystem built on real market data — investing, budgeting, borrowing and saving.",
+      "description": "Moneyplotter is a student-founded financial literacy platform making personal finance engaging and risk-free for students worldwide. Through an interactive simulation ecosystem using real market data, the platform allows young people to practice managing an entire financial life including investing, budgeting, borrowing, and saving.",
       "url": "https://moneyplotter.com/",
       "category": "Finance & Wealth Building",
       "tag": "Market Simulation Platform",
@@ -860,7 +860,7 @@
     },
     {
       "name": "Empiric Investing",
-      "description": "A youth-driven financial research platform and data tool that turns raw SEC filings into free investment resources for students. Recently acquired by the student-led 501(c)(3) nonprofit The Youth Economy Lab (YEL).",
+      "description": "Empiric Investing is a youth-driven financial research platform and data tool that transforms raw SEC filings into free investment resources for students. Recently acquired by the student-led 501(c)(3) nonprofit The Youth Economy Lab (YEL).",
       "url": "https://empiricinvesting.me/",
       "category": "Finance & Wealth Building",
       "tag": "SEC Financial Data Tool",
@@ -868,7 +868,7 @@
     },
     {
       "name": "Youth Economy Lab (YEL)",
-      "description": "A student-led 501(c)(3) global network providing free, open-access education across economics, finance and policy. Founded in Dubai, YEL serves 8,000+ members in 100+ countries through chapters, global essay challenges and seasonal cohorts, backed by recognition such as the IB Global Youth Action Fund.",
+      "description": "The Youth Economy Lab (YEL) is a student-led, 501(c)(3) global non-profit network dedicated to providing free, open-access education and opportunities across economics, finance, and policy. Founded in Dubai to tear down expensive academic paywalls, the organization serves over 8,000 members across more than 100 countries through local chapters, global essay challenges, and intensive seasonal academic cohorts. Backed by international recognition like the IB Global Youth Action Fund.",
       "url": "https://www.youtheconomylab.com/",
       "category": "Research & Academic",
       "tag": "Global Economics & Policy Network",
@@ -876,7 +876,7 @@
     },
     {
       "name": "The Churchill Fund",
-      "description": "A student-run global investment organization connecting analysts across 12 leading secondary schools in North America and the UK. It runs a multi-strategy portfolio, a 10-week technical training program and the annual Churchill Investment Competition hosted at Columbia Business School.",
+      "description": "The Churchill Fund is an elite, student-run global investment organization and inter-high school financial network. Connecting student analysts across 12 of the most prestigious secondary schools in North America and the United Kingdom, the fund operates a competitive, multi-strategy portfolio bridging quantitative trading and fundamental, bottom-up value investing. Through an intensive 10-week technical training program covering business valuation modeling and corporate analysis, the initiative grooms young talent for elite finance tracks. It also spearheads the annual Churchill Investment Competition, a premier global stock-pitching arena hosted at Columbia University Business School.",
       "url": "https://thechurchillfund.org/fund",
       "category": "Finance & Wealth Building",
       "tag": "Global Investment Network",
@@ -884,7 +884,7 @@
     },
     {
       "name": "Finance4All Meta",
-      "description": "A global, youth-driven initiative making quantitative finance, machine learning and economics accessible through research fellowships, investing competitions, student-led publishing, quant labs and structured bootcamps.",
+      "description": "Finance4All Meta is a global, youth-driven initiative making quantitative finance, machine learning, and economics accessible to students worldwide. Through research fellowships, global investing competitions, and student-led publishing, the organization bridges the gap between academic theory and financial technology. By providing hands-on access to quantitative labs and structured bootcamps, Finance4All Meta equips the next generation of fintech and economic leaders.",
       "url": "https://www.finance4all.net/",
       "category": "Research & Academic",
       "tag": "Quantitative Finance & ML",
@@ -892,7 +892,7 @@
     },
     {
       "name": "Rise & Rights Initiative (RRI)",
-      "description": "A student-based, youth-led nonprofit in Pakistan promoting legal rights, youth development and women's empowerment, giving young people a structured platform to drive change in their communities.",
+      "description": "Rise & Rights Initiative (RRI) is a student-based, youth-led non-profit organization in Pakistan dedicated to promoting legal rights, youth development, and women's empowerment. The initiative provides a structured platform that encourages young individuals to take ownership of social issues and drive positive change within their local communities.",
       "url": "",
       "category": "Media & Community",
       "tag": "Legal Rights & Youth Empowerment"
@@ -1660,6 +1660,26 @@
                 "bullets": [
                   "Field Research: Interviewing people in local neighborhoods to map out real-world financial anxieties, inflation pain points, and banking deficits.",
                   "Literacy Workshops: Translating corporate finance training into everyday survival tools for underserved public schools, orphanages, local marketplace vendors, and domestic workers."
+                ],
+                "link": "",
+                "badge": ""
+              }
+            ]
+          },
+          {
+            "type": "lists",
+            "title": "Additional Benefits",
+            "text": "",
+            "items": [
+              {
+                "tag": "",
+                "title": "What you also get",
+                "subtitle": "",
+                "text": "",
+                "bullets": [
+                  "Live Stock Market Simulation & Gamified Financial Literacy Modules: test your investment strategies and become financially aware in real time alongside your peers",
+                  "Global Coffee Chats & Networking: connect with ambitious, like-minded students from around the world in small-group virtual coffee chats",
+                  "Expert Mentorship: direct career insights through interactive sessions, real-world case studies, and Q&As with mentors affiliated with Goldman Sachs, JP Morgan, Bank of America, Barclays, Bain and Company, Deloitte, KPMG, PwC, Coca Cola, L'Oréal, BDO Pakistan, Harvard University, University of Pennsylvania, UC Berkeley, University College London, University of Warwick, University of Bristol, Brunel University, Hong Kong University, Lahore University of Management Sciences, London School of Economics, the Pakistan Stock Exchange (PSX), and more"
                 ],
                 "link": "",
                 "badge": ""
