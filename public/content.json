@@ -1084,7 +1084,7 @@
           "post": "https://www.instagram.com/p/DAq3z--Rc9m/"
         }
       ],
-      "note": "2026 winners will be announced in January.",
+      "note": "Results of the 2026 competition will be announced in March 2027.",
       "cta": {
         "label": "Submit your essay via the official form",
         "url": "https://forms.gle/FRp4FrpZvH6J3qEh9"
@@ -1852,7 +1852,7 @@
         "meta": "Share Your Story • Inspire Change",
         "title": "FYC Global Finance Essay Competition 2026",
         "image": "/images/gallery/outreach-07.jpg",
-        "intro": "Inviting students worldwide to explore finance through personal experience, economic questions, technology, and critical analysis. Completely free entry.",
+        "intro": "Inviting students worldwide to explore finance through personal experience, economic questions, technology, and critical analysis. Completely free entry, with Gold, Silver and Bronze medals for the top three in each category and certificates for every valid entrant.",
         "stats": [
           {
             "value": "25 Aug 2026",
@@ -1873,15 +1873,57 @@
         ],
         "blocks": [
           {
+            "type": "note",
+            "title": "About the Competition",
+            "text": "The FYC Global Finance Essay Competition invites students from around the world to explore finance through personal experience, economic questions, financial challenges, technology, and critical analysis. It rewards thoughtful writing, authentic reflection, financial awareness, originality, and strong critical thinking. A powerful submission may come from an everyday financial experience, an observation about society, a difficult economic question, an investigation into financial markets, or an exploration of emerging technologies such as artificial intelligence and fintech. Entry is completely free, with zero hidden fees at any stage.",
+            "items": []
+          },
+          {
             "type": "theme",
             "title": "Official Primary Theme",
             "text": "“A Personal Struggle with Finance: Turning Challenges into Growth” — Explore a financial challenge, observation, or turning point and connect it to broader ideas of literacy, inequality, access, resilience, or social impact.",
             "items": []
           },
           {
+            "type": "lists",
+            "title": "",
+            "text": "",
+            "items": [
+              {
+                "tag": "",
+                "title": "What the theme does NOT require",
+                "subtitle": "",
+                "text": "",
+                "bullets": [
+                  "You do not need to write about extreme hardship",
+                  "You do not need to discuss private or sensitive family financial information",
+                  "You do not need to use complicated financial terminology",
+                  "You do not need to present yourself as an expert in finance"
+                ],
+                "link": "",
+                "badge": ""
+              },
+              {
+                "tag": "",
+                "title": "How to write a strong submission",
+                "subtitle": "",
+                "text": "",
+                "bullets": [
+                  "Start with a meaningful experience or question: choose one that genuinely changed the way you think about money, markets, opportunity, or financial decision-making",
+                  "Build an argument with purpose: establish a clear central idea and make each major paragraph contribute to it",
+                  "Connect the topic to bigger ideas: financial literacy, inequality, incentives, opportunity, markets, technology, institutions, or society",
+                  "Show growth or intellectual development: explain what changed in your thinking",
+                  "End with insight: leave the reader with a clear, memorable lesson, argument, or implication"
+                ],
+                "link": "",
+                "badge": ""
+              }
+            ]
+          },
+          {
             "type": "cards",
             "title": "Alternative Topics (3 Analytical Tracks)",
-            "text": "",
+            "text": "Participants may choose the Primary Theme or one of the alternative topics below, designed for students who wish to explore finance, economics, technology, or financial markets through a more analytical lens.",
             "items": [
               {
                 "tag": "",
@@ -1889,9 +1931,9 @@
                 "subtitle": "",
                 "text": "",
                 "bullets": [
-                  "Financial Inclusion: Can Technology Close the Wealth Gap?",
-                  "Why Do Some Countries Stay Poor? The Role of Finance in Economic Development",
-                  "Inflation: More Than Rising Prices — Who Really Pays the Price?"
+                  "Financial Inclusion — Can Technology Close the Wealth Gap? Explore how mobile banking, fintech, digital payments, or other innovations can expand access to financial services.",
+                  "Why Do Some Countries Stay Poor? The Role of Finance in Economic Development. Examine how financial institutions, investment, access to capital, education, or economic policy influence development.",
+                  "Inflation — More Than Rising Prices — Who Really Pays the Price? Analyze how inflation affects households, businesses, savers, borrowers, and different socioeconomic groups."
                 ],
                 "link": "",
                 "badge": ""
@@ -1902,9 +1944,9 @@
                 "subtitle": "",
                 "text": "",
                 "bullets": [
-                  "Behavioral Finance: Why Do Investors Make Irrational Decisions?",
-                  "Can Financial Markets Ever Be Truly Efficient?",
-                  "Why Do Interest Rates Matter So Much?"
+                  "Behavioral Finance — Why Do Investors Make Irrational Decisions? Explore psychological biases such as loss aversion, overconfidence, herd behavior, and fear of missing out.",
+                  "Can Financial Markets Ever Be Truly Efficient? Evaluate the Efficient Market Hypothesis and consider whether investor behavior, market anomalies, and information can challenge it.",
+                  "Why Do Interest Rates Matter So Much? Analyze how interest rates influence inflation, borrowing, saving, investment, businesses, and economic growth."
                 ],
                 "link": "",
                 "badge": ""
@@ -1915,9 +1957,9 @@
                 "subtitle": "",
                 "text": "",
                 "bullets": [
-                  "Can AI Predict Financial Markets?",
-                  "Algorithmic Trading: Innovation or Unfair Advantage?",
-                  "Can Game Theory Explain Financial Markets?"
+                  "Can AI Predict Financial Markets? Examine whether artificial intelligence and machine learning can meaningfully forecast market movements and where their limitations lie.",
+                  "Algorithmic Trading — Innovation or Unfair Advantage? Explore how automated and high-frequency trading has transformed financial markets and whether it creates advantages that should concern regulators.",
+                  "Can Game Theory Explain Financial Markets? Apply strategic decision-making and game theory to investors, companies, markets, or other financial situations."
                 ],
                 "link": "",
                 "badge": ""
@@ -1925,24 +1967,30 @@
             ]
           },
           {
+            "type": "note",
+            "title": "Important Note",
+            "text": "Alternative topics do not require participants to have high-level knowledge. Judges will evaluate the quality of reasoning, evidence, originality, and analysis appropriate to the participant's division — not the complexity of financial terminology used. Participants may approach an alternative topic from an economic, mathematical, technological, historical, social, or personal perspective where appropriate.",
+            "items": []
+          },
+          {
             "type": "divisions",
-            "title": "Competition Divisions & Guidelines",
-            "text": "",
+            "title": "Competition Divisions & Eligibility",
+            "text": "Participants must submit under the division corresponding to their educational status at the time of submission. Gap-year applicants are eligible for Division 2 provided they are 19 years old or younger. The word count applies to the main essay body; the title, bibliography/references, and optional footnotes are excluded. Essays substantially exceeding the maximum may be penalized.",
             "items": [
               {
                 "tag": "Division 1",
                 "title": "High School Grades 9–10",
-                "subtitle": "Word Count: 800–1,000 words (Max 1,100)",
-                "text": "Personal experience, financial awareness, lessons learned.",
+                "subtitle": "Target: 800–1,000 words (Max: 1,100 words)",
+                "text": "Recommended focus: personal experience, financial awareness, lessons learned, and clear reflection.",
                 "bullets": [],
                 "link": "",
                 "badge": ""
               },
               {
                 "tag": "Division 2",
-                "title": "Grades 11–12 + Gap-Year (up to 19)",
-                "subtitle": "Word Count: 1,200–1,500 words (Max 1,600)",
-                "text": "Deeper analysis and connections to financial concepts.",
+                "title": "High School Grades 11–12 + Gap-Year Students (up to age 19)",
+                "subtitle": "Target: 1,200–1,500 words (Max: 1,600 words)",
+                "text": "Recommended focus: deeper analysis of personal experience and its connection to financial and economic ideas.",
                 "bullets": [],
                 "link": "",
                 "badge": ""
@@ -1950,13 +1998,211 @@
               {
                 "tag": "Division 3",
                 "title": "University Years 1–2",
-                "subtitle": "Word Count: 1,500–1,800 words (Max 1,900)",
-                "text": "Mature analysis, conceptual connections, and broader implications.",
+                "subtitle": "Target: 1,500–1,800 words (Max: 1,900 words)",
+                "text": "Recommended focus: mature analysis, stronger conceptual connections, critical thinking, and broader implications.",
                 "bullets": [],
                 "link": "",
                 "badge": ""
               }
             ]
+          },
+          {
+            "type": "lists",
+            "title": "Judging Criteria",
+            "text": "Each essay is scored out of 100% across seven criteria.",
+            "items": [
+              {
+                "tag": "",
+                "title": "Core criteria",
+                "subtitle": "",
+                "text": "",
+                "bullets": [
+                  "Depth of Insight (20%): demonstrates meaningful understanding of the financial issue and draws thoughtful conclusions",
+                  "Personal Reflection (15%): shows genuine reflection, self-awareness, and learning from the experience where applicable",
+                  "Originality & Perspective (15%): presents a distinctive voice, idea, interpretation, or perspective",
+                  "Connection to Finance (15%): connects the essay to financial literacy, economic ideas, markets, opportunity, access, or decision-making"
+                ],
+                "link": "",
+                "badge": ""
+              },
+              {
+                "tag": "",
+                "title": "Analysis & communication",
+                "subtitle": "",
+                "text": "",
+                "bullets": [
+                  "Critical Thinking (15%): moves beyond description to analyze causes, consequences, assumptions, evidence, and broader implications",
+                  "Storytelling & Communication (10%): engages the reader through a coherent, purposeful, and compelling narrative or argument",
+                  "Structure & Writing Quality (10%): clear organization, appropriate language, grammar, transitions, and effective presentation"
+                ],
+                "link": "",
+                "badge": ""
+              }
+            ]
+          },
+          {
+            "type": "lists",
+            "title": "Official Formatting Requirements",
+            "text": "All entries must strictly adhere to the following formatting rules.",
+            "items": [
+              {
+                "tag": "",
+                "title": "Document format",
+                "subtitle": "",
+                "text": "",
+                "bullets": [
+                  "File Format: PDF only",
+                  "Page Size: A4",
+                  "Margins: 1 inch on all sides",
+                  "Font: Times New Roman",
+                  "Title: 16 pt, bold, centered",
+                  "Section Headings: 12 pt, bold"
+                ],
+                "link": "",
+                "badge": ""
+              },
+              {
+                "tag": "",
+                "title": "Layout & naming",
+                "subtitle": "",
+                "text": "",
+                "bullets": [
+                  "Body Font Size: 12 pt",
+                  "Line Spacing: 1.5",
+                  "Text Alignment: Justified or left-aligned",
+                  "Page Numbers: Required",
+                  "Paragraphs: clear paragraph breaks, no excessive spacing",
+                  "Recommended File Name: FirstName_LastName_Division_EssayTitle.pdf"
+                ],
+                "link": "",
+                "badge": ""
+              }
+            ]
+          },
+          {
+            "type": "lists",
+            "title": "Sources, Originality & Academic Integrity",
+            "text": "",
+            "items": [
+              {
+                "tag": "",
+                "title": "Research, sources & citations",
+                "subtitle": "",
+                "text": "",
+                "bullets": [
+                  "Participants may use credible sources to support factual claims, statistics, or financial concepts",
+                  "Sources must be cited consistently; never copy material from websites, articles, books, or other entrants",
+                  "A short reference list may be included at the end; no specific citation style is required, but consistency and accuracy are expected"
+                ],
+                "link": "",
+                "badge": ""
+              },
+              {
+                "tag": "",
+                "title": "Originality & AI disclosure",
+                "subtitle": "",
+                "text": "",
+                "bullets": [
+                  "Every submission must be the participant's own original work",
+                  "Plagiarism, fabricated sources, purchased essays, and substantial copying are strictly prohibited",
+                  "Participants may be asked to clarify or substantiate their submission if originality concerns arise",
+                  "Mandatory AI Disclosure: if AI tools are used for brainstorming, proofreading, or other assistance, disclose this honestly in the submission form",
+                  "AI-generated content must never replace the participant's own experiences, ideas, analysis, and writing"
+                ],
+                "link": "",
+                "badge": ""
+              }
+            ]
+          },
+          {
+            "type": "cards",
+            "title": "Recognition & Awards",
+            "text": "The top three winners in each category receive official medals, and every valid entrant is recognized.",
+            "items": [
+              {
+                "tag": "",
+                "title": "1st Place — Gold Medal",
+                "subtitle": "",
+                "text": "Awarded to the top-scoring submission in each category for exceptional insight, originality, analytical depth, storytelling, and overall impact.",
+                "bullets": [],
+                "link": "",
+                "badge": ""
+              },
+              {
+                "tag": "",
+                "title": "2nd Place — Silver Medal",
+                "subtitle": "",
+                "text": "Awarded to the second-place submission in each category demonstrating a high level of reflection, financial awareness, and writing quality.",
+                "bullets": [],
+                "link": "",
+                "badge": ""
+              },
+              {
+                "tag": "",
+                "title": "3rd Place — Bronze Medal",
+                "subtitle": "",
+                "text": "Awarded to the third-place submission in each category demonstrating a strong perspective, meaningful effort, and effective communication.",
+                "bullets": [],
+                "link": "",
+                "badge": ""
+              },
+              {
+                "tag": "",
+                "title": "Certificate of Participation",
+                "subtitle": "",
+                "text": "Awarded to all eligible participants who successfully submit a valid entry.",
+                "bullets": [],
+                "link": "",
+                "badge": ""
+              }
+            ]
+          },
+          {
+            "type": "lists",
+            "title": "Submission Process & Checklist",
+            "text": "Submit before the official deadline: 20 December 2026 at 11:59 p.m. EST (21 December at 10:29 a.m. IST).",
+            "items": [
+              {
+                "tag": "",
+                "title": "How to submit",
+                "subtitle": "",
+                "text": "",
+                "bullets": [
+                  "Review the official theme, alternative topics, eligibility requirements, and formatting rules",
+                  "Write and thoroughly proofread your essay",
+                  "Convert the final document to PDF using the required naming convention",
+                  "Complete the official FYC submission form, upload your PDF, and provide your participant details and honest AI-assistance disclosure",
+                  "Submit before the official deadline",
+                  "Keep a copy of your submitted essay and confirmation for your records"
+                ],
+                "link": "",
+                "badge": ""
+              },
+              {
+                "tag": "",
+                "title": "Final submission checklist",
+                "subtitle": "",
+                "text": "",
+                "bullets": [
+                  "I am entering the correct division based on my current educational status",
+                  "My essay addresses the Primary Theme or one of the approved Alternative Topics",
+                  "My essay is within the applicable word-count limit for my division",
+                  "My essay is my own original work, with any AI assistance honestly disclosed",
+                  "My document uses the required formatting (A4, Times New Roman 12 pt, 1.5 spacing, 1-inch margins)",
+                  "My essay has a clear title (16 pt, bold, centered) and page numbers",
+                  "My factual claims and external sources are properly and consistently cited",
+                  "I have proofread the final version and converted it to a readable, complete PDF"
+                ],
+                "link": "",
+                "badge": ""
+              }
+            ]
+          },
+          {
+            "type": "note",
+            "title": "A Final Note to Participants",
+            "text": "There is no single “perfect” financial story or financial question. The competition is not about who has experienced the greatest difficulty or who uses the most advanced terminology. It is about the quality of thought you bring to your experience, question, or argument. Write with honesty. Think critically. Make the reader understand not only what happened or what you believe, but why it matters — and what it teaches us about finance, opportunity, markets, technology, and the world around us.",
+            "items": []
           },
           {
             "type": "winners",
