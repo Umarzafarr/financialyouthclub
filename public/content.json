@@ -747,6 +747,30 @@
   ],
   "partners": [
     {
+      "name": "Empiric Investing",
+      "description": "Empiric Investing is a youth-driven financial research platform and data tool that transforms raw SEC filings into free investment resources for students. Recently acquired by the student-led 501(c)(3) nonprofit The Youth Economy Lab (YEL).",
+      "url": "https://empiricinvesting.me/",
+      "category": "Finance & Wealth Building",
+      "tag": "SEC Financial Data Tool",
+      "logo": "https://www.google.com/s2/favicons?domain=empiricinvesting.me&sz=128"
+    },
+    {
+      "name": "Youth Economy Lab (YEL)",
+      "description": "The Youth Economy Lab (YEL) is a student-led, 501(c)(3) global non-profit network dedicated to providing free, open-access education and opportunities across economics, finance, and policy. Founded in Dubai to tear down expensive academic paywalls, the organization serves over 8,000 members across more than 100 countries through local chapters, global essay challenges, and intensive seasonal academic cohorts. Backed by international recognition like the IB Global Youth Action Fund.",
+      "url": "https://www.youtheconomylab.com/",
+      "category": "Research & Academic",
+      "tag": "Global Economics & Policy Network",
+      "logo": "https://www.google.com/s2/favicons?domain=youtheconomylab.com&sz=128"
+    },
+    {
+      "name": "The Churchill Fund",
+      "description": "The Churchill Fund is an elite, student-run global investment organization and inter-high school financial network. Connecting student analysts across 12 of the most prestigious secondary schools in North America and the United Kingdom, the fund operates a competitive, multi-strategy portfolio bridging quantitative trading and fundamental, bottom-up value investing. Through an intensive 10-week technical training program covering business valuation modeling and corporate analysis, the initiative grooms young talent for elite finance tracks. It also spearheads the annual Churchill Investment Competition, a premier global stock-pitching arena hosted at Columbia University Business School.",
+      "url": "https://thechurchillfund.org/fund",
+      "category": "Finance & Wealth Building",
+      "tag": "Global Investment Network",
+      "logo": "https://www.google.com/s2/favicons?domain=thechurchillfund.org&sz=128"
+    },
+    {
       "name": "USAEO – USA Economics Olympiad",
       "description": "USA Economics Olympiad is the premier national competition for high school economists. Free, open, and mission-driven. A registered 501(c)(3) nonprofit organization. Activities include: hosting free national competitions (Quiz Bowl, Essay, National Finals), offering free live workshops taught by university economists, providing a complete open curriculum, supporting student-led chapters in high schools across the country, and running a student research program.",
       "url": "https://usaeo.org/",
@@ -763,19 +787,59 @@
       "logo": "https://financial-youth-club-five.vercel.app/images/collaborations/econflow.png"
     },
     {
-      "name": "Audit Lens",
-      "description": "The platform is designed to make complex financial concepts, corporate governance, AI-driven fraud detection, and international auditing standards accessible and practical through real-world analysis.",
-      "url": "",
-      "category": "Research & Academic",
-      "tag": "Corporate Governance & Fraud Detection"
-    },
-    {
       "name": "The Capstone Program",
       "description": "A selective exposure and mentorship accelerator connecting high-potential university students across Pakistan with one-one-one mentors and real workplaces. Free for every selected fellow.",
       "url": "https://www.thecapstoneprogram.org/",
       "category": "Research & Academic",
       "tag": "Exposure & Mentorship Accelerator",
       "logo": "https://financial-youth-club-five.vercel.app/images/collaborations/the-capstone-program.png"
+    },
+    {
+      "name": "The World In Us (TWIU)",
+      "description": "The World in Us is a student-led, 501(c)(3) non-profit that fosters early cross-cultural awareness and active global citizenship among K-8 youth. Through peer-to-peer educational programs like its signature Cultural Discovery Camps, the organization introduces diverse international traditions, histories, and languages.",
+      "url": "https://www.theworldinus.org/",
+      "category": "Media & Community",
+      "tag": "501(c)(3) Cross-Cultural Non-Profit",
+      "logo": "https://financial-youth-club-five.vercel.app/images/collaborations/the-world-in-us.jpg"
+    },
+    {
+      "name": "Financecon",
+      "description": "Financecon is a youth-driven educational platform dedicated to democratizing knowledge about finance, economics, and quantitative literacy. Operating as an open-access portal, the organization helps students master complex financial concepts. Through specialized study modules, digital resources, and a dynamic online community, Financecon breaks down corporate finance, microeconomics, accounting, and business mathematics into accessible learning paths.",
+      "url": "https://financeconn.com/",
+      "category": "Research & Academic",
+      "tag": "Open-Access Financial Education",
+      "logo": "https://www.google.com/s2/favicons?domain=financeconn.com&sz=128"
+    },
+    {
+      "name": "Empty Streets Organization",
+      "description": "The Empty Streets Organization is a global, youth-led 501(c)(3) non-profit dedicated to combating human trafficking, supporting survivors, and expanding prevention education. Founded in Houston, Texas by student activist Chloe (Seohyun) Lee, the initiative operates an international network of over 60 student-run chapters across multiple countries and states. By providing hands-on survivor aid including specialized funding for dental care, emergency shelters, and essential care packages.",
+      "url": "https://theemptystreets.org/",
+      "category": "Media & Community",
+      "tag": "501(c)(3) Anti-Trafficking Network",
+      "logo": "https://financial-youth-club-five.vercel.app/images/collaborations/empty-streets.png"
+    },
+    {
+      "name": "Moneyplotter",
+      "description": "Moneyplotter is a student-founded financial literacy platform making personal finance engaging and risk-free for students worldwide. Through an interactive simulation ecosystem using real market data, the platform allows young people to practice managing an entire financial life including investing, budgeting, borrowing, and saving.",
+      "url": "https://moneyplotter.com/",
+      "category": "Finance & Wealth Building",
+      "tag": "Market Simulation Platform",
+      "logo": "https://www.google.com/s2/favicons?domain=moneyplotter.com&sz=128"
+    },
+    {
+      "name": "Finance4All Meta",
+      "description": "Finance4All Meta is a global, youth-driven initiative making quantitative finance, machine learning, and economics accessible to students worldwide. Through research fellowships, global investing competitions, and student-led publishing, the organization bridges the gap between academic theory and financial technology. By providing hands-on access to quantitative labs and structured bootcamps, Finance4All Meta equips the next generation of fintech and economic leaders.",
+      "url": "https://www.finance4all.net/",
+      "category": "Research & Academic",
+      "tag": "Quantitative Finance & ML",
+      "logo": "https://www.google.com/s2/favicons?domain=finance4all.net&sz=128"
+    },
+    {
+      "name": "Audit Lens",
+      "description": "The platform is designed to make complex financial concepts, corporate governance, AI-driven fraud detection, and international auditing standards accessible and practical through real-world analysis.",
+      "url": "",
+      "category": "Research & Academic",
+      "tag": "Corporate Governance & Fraud Detection"
     },
     {
       "name": "The Professor Kev Show",
@@ -790,14 +854,6 @@
       "url": "",
       "category": "Media & Community",
       "tag": "Youth Social Impact in Pakistan"
-    },
-    {
-      "name": "The World In Us (TWIU)",
-      "description": "The World in Us is a student-led, 501(c)(3) non-profit that fosters early cross-cultural awareness and active global citizenship among K-8 youth. Through peer-to-peer educational programs like its signature Cultural Discovery Camps, the organization introduces diverse international traditions, histories, and languages.",
-      "url": "https://www.theworldinus.org/",
-      "category": "Media & Community",
-      "tag": "501(c)(3) Cross-Cultural Non-Profit",
-      "logo": "https://financial-youth-club-five.vercel.app/images/collaborations/the-world-in-us.jpg"
     },
     {
       "name": "Nhan Thao Van Hanh (NTVH)",
@@ -833,62 +889,6 @@
       "url": "",
       "category": "Media & Community",
       "tag": "Official Media Partner"
-    },
-    {
-      "name": "Financecon",
-      "description": "Financecon is a youth-driven educational platform dedicated to democratizing knowledge about finance, economics, and quantitative literacy. Operating as an open-access portal, the organization helps students master complex financial concepts. Through specialized study modules, digital resources, and a dynamic online community, Financecon breaks down corporate finance, microeconomics, accounting, and business mathematics into accessible learning paths.",
-      "url": "https://financeconn.com/",
-      "category": "Research & Academic",
-      "tag": "Open-Access Financial Education",
-      "logo": "https://www.google.com/s2/favicons?domain=financeconn.com&sz=128"
-    },
-    {
-      "name": "Empty Streets Organization",
-      "description": "The Empty Streets Organization is a global, youth-led 501(c)(3) non-profit dedicated to combating human trafficking, supporting survivors, and expanding prevention education. Founded in Houston, Texas by student activist Chloe (Seohyun) Lee, the initiative operates an international network of over 60 student-run chapters across multiple countries and states. By providing hands-on survivor aid including specialized funding for dental care, emergency shelters, and essential care packages.",
-      "url": "https://theemptystreets.org/",
-      "category": "Media & Community",
-      "tag": "501(c)(3) Anti-Trafficking Network",
-      "logo": "https://financial-youth-club-five.vercel.app/images/collaborations/empty-streets.png"
-    },
-    {
-      "name": "Moneyplotter",
-      "description": "Moneyplotter is a student-founded financial literacy platform making personal finance engaging and risk-free for students worldwide. Through an interactive simulation ecosystem using real market data, the platform allows young people to practice managing an entire financial life including investing, budgeting, borrowing, and saving.",
-      "url": "https://moneyplotter.com/",
-      "category": "Finance & Wealth Building",
-      "tag": "Market Simulation Platform",
-      "logo": "https://www.google.com/s2/favicons?domain=moneyplotter.com&sz=128"
-    },
-    {
-      "name": "Empiric Investing",
-      "description": "Empiric Investing is a youth-driven financial research platform and data tool that transforms raw SEC filings into free investment resources for students. Recently acquired by the student-led 501(c)(3) nonprofit The Youth Economy Lab (YEL).",
-      "url": "https://empiricinvesting.me/",
-      "category": "Finance & Wealth Building",
-      "tag": "SEC Financial Data Tool",
-      "logo": "https://www.google.com/s2/favicons?domain=empiricinvesting.me&sz=128"
-    },
-    {
-      "name": "Youth Economy Lab (YEL)",
-      "description": "The Youth Economy Lab (YEL) is a student-led, 501(c)(3) global non-profit network dedicated to providing free, open-access education and opportunities across economics, finance, and policy. Founded in Dubai to tear down expensive academic paywalls, the organization serves over 8,000 members across more than 100 countries through local chapters, global essay challenges, and intensive seasonal academic cohorts. Backed by international recognition like the IB Global Youth Action Fund.",
-      "url": "https://www.youtheconomylab.com/",
-      "category": "Research & Academic",
-      "tag": "Global Economics & Policy Network",
-      "logo": "https://www.google.com/s2/favicons?domain=youtheconomylab.com&sz=128"
-    },
-    {
-      "name": "The Churchill Fund",
-      "description": "The Churchill Fund is an elite, student-run global investment organization and inter-high school financial network. Connecting student analysts across 12 of the most prestigious secondary schools in North America and the United Kingdom, the fund operates a competitive, multi-strategy portfolio bridging quantitative trading and fundamental, bottom-up value investing. Through an intensive 10-week technical training program covering business valuation modeling and corporate analysis, the initiative grooms young talent for elite finance tracks. It also spearheads the annual Churchill Investment Competition, a premier global stock-pitching arena hosted at Columbia University Business School.",
-      "url": "https://thechurchillfund.org/fund",
-      "category": "Finance & Wealth Building",
-      "tag": "Global Investment Network",
-      "logo": "https://www.google.com/s2/favicons?domain=thechurchillfund.org&sz=128"
-    },
-    {
-      "name": "Finance4All Meta",
-      "description": "Finance4All Meta is a global, youth-driven initiative making quantitative finance, machine learning, and economics accessible to students worldwide. Through research fellowships, global investing competitions, and student-led publishing, the organization bridges the gap between academic theory and financial technology. By providing hands-on access to quantitative labs and structured bootcamps, Finance4All Meta equips the next generation of fintech and economic leaders.",
-      "url": "https://www.finance4all.net/",
-      "category": "Research & Academic",
-      "tag": "Quantitative Finance & ML",
-      "logo": "https://www.google.com/s2/favicons?domain=finance4all.net&sz=128"
     },
     {
       "name": "Rise & Rights Initiative (RRI)",
