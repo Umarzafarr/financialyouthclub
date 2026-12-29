@@ -426,7 +426,7 @@
    "name": "Megan Kong",
    "topic": "Topic: The Internship Journey: Applications, Challenges & Lessons Learned",
    "credentials": [
-    "MSc Criminal Justice Policy at LSE",
+    "MSc Criminal Justice Policy at London School of Economics",
     "UCL Honours graduate in Politics and International Relations",
     "K.K. Chu Memorial Prize winner at UCL",
     "Incoming Forensic Consulting Associate at KPMG Hong Kong"
@@ -509,6 +509,20 @@
    "youtube": ""
   },
   {
+   "id": "iskandar-vanblarcum",
+   "name": "Iskandar Vanblarcum",
+   "topic": "Traditional Finance vs. Decentralised Finance",
+   "credentials": [
+    "Vice President of Business Development",
+    "Global Head of Institutional Sales and Business Development at OKX",
+    "Former MD at Barclays"
+   ],
+   "photo": "/images/speakers/iskandar-vanblarcum.jpg",
+   "instagram": "https://www.instagram.com/p/DMVB2rBt2FB/",
+   "linkedin": "https://www.linkedin.com/in/iskandar-vanblarcum",
+   "youtube": ""
+  },
+  {
    "id": "jason-lum",
    "name": "Jason Lum",
    "topic": "Breaking into Investment Banking & Global Finance Careers",
@@ -521,20 +535,6 @@
    "photo": "/images/speakers/jason-lum.jpg",
    "instagram": "https://www.instagram.com/p/DaQW62nKe7P/",
    "linkedin": "https://www.linkedin.com/in/jasonlum7",
-   "youtube": ""
-  },
-  {
-   "id": "iskandar-vanblarcum",
-   "name": "Iskandar Vanblarcum",
-   "topic": "Traditional Finance vs. Decentralised Finance",
-   "credentials": [
-    "Vice President of Business Development",
-    "Global Head of Institutional Sales and Business Development at OKX",
-    "Former MD at Barclays"
-   ],
-   "photo": "/images/speakers/iskandar-vanblarcum.jpg",
-   "instagram": "https://www.instagram.com/p/DMVB2rBt2FB/",
-   "linkedin": "https://www.linkedin.com/in/iskandar-vanblarcum",
    "youtube": ""
   },
   {
@@ -1375,6 +1375,7 @@
    "authors": [
     "Ahmad Mujtaba Saeed",
     "Aisha Ashraf",
+    "Adan Shahzad",
     "Minahil Fatima",
     "Abdullah Bin Nazish",
     "Fiza Batool"
@@ -1393,6 +1394,7 @@
    "authors": [
     "Ahmad Mujtaba Saeed",
     "Aisha Ashraf",
+    "Adan Shahzad",
     "Minahil Fatima",
     "Abdullah Bin Nazish",
     "Fiza Batool"
