@@ -452,6 +452,63 @@
    "youtube": ""
   },
   {
+   "id": "victoria-gong",
+   "name": "Victoria Gong",
+   "topic": "Careers in Investment Banking, insight programs and internship opportunities",
+   "credentials": [
+    "Investment Banking Analyst, J.P. Morgan",
+    "Spring Intern, Blackstone",
+    "BSc Accounting and Finance, LSE"
+   ],
+   "photo": "/images/speakers/victoria-gong.jpg",
+   "instagram": "https://www.instagram.com/p/DKhPiRTtH9R/",
+   "linkedin": "https://www.linkedin.com/in/y0726gong",
+   "youtube": ""
+  },
+  {
+   "id": "sana-imran",
+   "name": "Sana Imran",
+   "topic": "A Day in the Life of a PwC Consultant",
+   "credentials": [
+    "Management Consulting Associate at PwC",
+    "BSc Economics and Data Science from UC Berkeley",
+    "Helped Fortune 500 clients solve complex problems using AI and data-driven strategy"
+   ],
+   "photo": "/images/speakers/sana-imran.jpg",
+   "instagram": "https://www.instagram.com/p/DNwnEv9ZH0P/",
+   "linkedin": "https://www.linkedin.com/in/sanaimran1",
+   "youtube": ""
+  },
+  {
+   "id": "jimmy-zhang",
+   "name": "Jimmy Zhang",
+   "topic": "How AI Startups Get Funded in the Age of Venture Capital (8 week program)",
+   "credentials": [
+    "BSc Philosophy, Politics and Economics @LSE",
+    "Prev: Investment Analyst at Hearst Ventures and Zhen Fund",
+    "Board Director at LSE Entrepreneurs"
+   ],
+   "photo": "/images/speakers/jimmy-zhang.jpg",
+   "instagram": "https://www.instagram.com/p/DUiQG2TDM1p/",
+   "linkedin": "https://www.linkedin.com/in/jimmy-zhang-600835247",
+   "youtube": ""
+  },
+  {
+   "id": "abdur-razzak",
+   "name": "Abdur Razzak",
+   "topic": "Digital Assets and Technologies",
+   "credentials": [
+    "Incoming Machine Learning Engineer at Eli Lilly",
+    "President at Brunel Society of Blockchain",
+    "7× Hackathon Awards",
+    "Blockchain Developer"
+   ],
+   "photo": "/images/speakers/abdur-razzak.jpg",
+   "instagram": "https://www.instagram.com/p/DNwnDBy5H4r/",
+   "linkedin": "https://www.linkedin.com/in/-abdur-razzak",
+   "youtube": ""
+  },
+  {
    "id": "jason-lum",
    "name": "Jason Lum",
    "topic": "Breaking into Investment Banking & Global Finance Careers",
@@ -467,21 +524,6 @@
    "youtube": ""
   },
   {
-   "id": "ledi-maisuradze",
-   "name": "Ledi Maisuradze",
-   "topic": "Day in the Life of an Asset Management Tax Associate",
-   "credentials": [
-    "Asset Management Tax Associate at PwC and CPA Candidate",
-    "Former Tax Intern at KPMG and BDO, specializing in corporate and international tax",
-    "Magna Cum Laude graduate in BBA Accounting from the Zicklin School of Business, with minors in Mathematics and FinTech",
-    "Caucasus University: Economics courses towards Bachelor's degree at Tbilisi, Georgia (summa cum laude)"
-   ],
-   "photo": "/images/speakers/ledi-maisuradze.jpg",
-   "instagram": "https://www.instagram.com/p/DaQW3xLop9J/",
-   "linkedin": "",
-   "youtube": ""
-  },
-  {
    "id": "iskandar-vanblarcum",
    "name": "Iskandar Vanblarcum",
    "topic": "Traditional Finance vs. Decentralised Finance",
@@ -493,20 +535,6 @@
    "photo": "/images/speakers/iskandar-vanblarcum.jpg",
    "instagram": "https://www.instagram.com/p/DMVB2rBt2FB/",
    "linkedin": "https://www.linkedin.com/in/iskandar-vanblarcum",
-   "youtube": ""
-  },
-  {
-   "id": "victoria-gong",
-   "name": "Victoria Gong",
-   "topic": "Careers in Investment Banking, insight programs and internship opportunities",
-   "credentials": [
-    "Investment Banking Analyst, J.P. Morgan",
-    "Spring Intern, Blackstone",
-    "BSc Accounting and Finance, LSE"
-   ],
-   "photo": "/images/speakers/victoria-gong.jpg",
-   "instagram": "https://www.instagram.com/p/DKhPiRTtH9R/",
-   "linkedin": "https://www.linkedin.com/in/y0726gong",
    "youtube": ""
   },
   {
@@ -525,20 +553,6 @@
    "youtube": ""
   },
   {
-   "id": "sana-imran",
-   "name": "Sana Imran",
-   "topic": "A Day in the Life of a PwC Consultant",
-   "credentials": [
-    "Management Consulting Associate at PwC",
-    "BSc Economics and Data Science from UC Berkeley",
-    "Helped Fortune 500 clients solve complex problems using AI and data-driven strategy"
-   ],
-   "photo": "/images/speakers/sana-imran.jpg",
-   "instagram": "https://www.instagram.com/p/DNwnEv9ZH0P/",
-   "linkedin": "https://www.linkedin.com/in/sanaimran1",
-   "youtube": ""
-  },
-  {
    "id": "lixu-chen",
    "name": "Lixu Chen",
    "topic": "Topic: Building Opportunities Through Networking & Personal Branding",
@@ -550,21 +564,6 @@
    "photo": "/images/speakers/lixu-chen.jpg",
    "instagram": "https://www.instagram.com/p/Da0TgxZAuy9/",
    "linkedin": "https://www.linkedin.com/in/lixu-chen",
-   "youtube": ""
-  },
-  {
-   "id": "abdur-razzak",
-   "name": "Abdur Razzak",
-   "topic": "Digital Assets and Technologies",
-   "credentials": [
-    "Incoming Machine Learning Engineer at Eli Lilly",
-    "President at Brunel Society of Blockchain",
-    "7× Hackathon Awards",
-    "Blockchain Developer"
-   ],
-   "photo": "/images/speakers/abdur-razzak.jpg",
-   "instagram": "https://www.instagram.com/p/DNwnDBy5H4r/",
-   "linkedin": "https://www.linkedin.com/in/-abdur-razzak",
    "youtube": ""
   },
   {
@@ -599,17 +598,18 @@
    "youtube": ""
   },
   {
-   "id": "jimmy-zhang",
-   "name": "Jimmy Zhang",
-   "topic": "How AI Startups Get Funded in the Age of Venture Capital (8 week program)",
+   "id": "ledi-maisuradze",
+   "name": "Ledi Maisuradze",
+   "topic": "Day in the Life of an Asset Management Tax Associate",
    "credentials": [
-    "BSc Philosophy, Politics and Economics @LSE",
-    "Prev: Investment Analyst at Hearst Ventures and Zhen Fund",
-    "Board Director at LSE Entrepreneurs"
+    "Asset Management Tax Associate at PwC and CPA Candidate",
+    "Former Tax Intern at KPMG and BDO, specializing in corporate and international tax",
+    "Magna Cum Laude graduate in BBA Accounting from the Zicklin School of Business, with minors in Mathematics and FinTech",
+    "Caucasus University: Economics courses towards Bachelor's degree at Tbilisi, Georgia (summa cum laude)"
    ],
-   "photo": "/images/speakers/jimmy-zhang.jpg",
-   "instagram": "https://www.instagram.com/p/DUiQG2TDM1p/",
-   "linkedin": "https://www.linkedin.com/in/jimmy-zhang-600835247",
+   "photo": "/images/speakers/ledi-maisuradze.jpg",
+   "instagram": "https://www.instagram.com/p/DaQW3xLop9J/",
+   "linkedin": "",
    "youtube": ""
   },
   {
@@ -638,20 +638,6 @@
    "photo": "/images/speakers/shayan-kodvavi.jpg",
    "instagram": "https://www.instagram.com/p/DA_oZLcO9ID/",
    "linkedin": "https://www.linkedin.com/in/shayankodvavi",
-   "youtube": ""
-  },
-  {
-   "id": "muhammad-usman",
-   "name": "Muhammad Usman",
-   "topic": "ESG & Sustainability Reporting: Insights into IFRS S1, IFRS S2 and Assurance",
-   "credentials": [
-    "Assistant Manager – Audit, Assurance & Related Services at BDO Pakistan",
-    "Previously Assistant Manager at KPMG",
-    "5+ years of experience in external audit and assurance (Pakistan & KSA)"
-   ],
-   "photo": "/images/speakers/muhammad-usman.jpg",
-   "instagram": "https://www.instagram.com/p/DaQWtEpocmM/",
-   "linkedin": "https://www.linkedin.com/in/usmanmuhammad7",
    "youtube": ""
   },
   {
@@ -691,6 +677,20 @@
    "photo": "/images/speakers/hooria-riasat.jpg",
    "instagram": "https://www.instagram.com/p/DaQW0sjortK/",
    "linkedin": "https://www.linkedin.com/in/hooria-riasat-70134b29b",
+   "youtube": ""
+  },
+  {
+   "id": "muhammad-usman",
+   "name": "Muhammad Usman",
+   "topic": "ESG & Sustainability Reporting: Insights into IFRS S1, IFRS S2 and Assurance",
+   "credentials": [
+    "Assistant Manager – Audit, Assurance & Related Services at BDO Pakistan",
+    "Previously Assistant Manager at KPMG",
+    "5+ years of experience in external audit and assurance (Pakistan & KSA)"
+   ],
+   "photo": "/images/speakers/muhammad-usman.jpg",
+   "instagram": "https://www.instagram.com/p/DaQWtEpocmM/",
+   "linkedin": "https://www.linkedin.com/in/usmanmuhammad7",
    "youtube": ""
   },
   {
