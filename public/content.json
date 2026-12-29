@@ -1111,17 +1111,17 @@
  "lectures": [
   {
    "id": "webinar-victoria-gong",
-   "course": "JP Morgan ",
+   "course": "JP Morgan - London School of Economics ",
    "title": "Investment Banking Explained",
-   "speaker": "Victoria Gong, London School of Economics",
+   "speaker": "Victoria Gong",
    "youtube": "https://youtu.be/kkG2tvuNDd0?si=7y73342yEeCFYuMk",
    "description": ""
   },
   {
    "id": "webinar-shayan-kodvavi",
-   "course": "Deloitte ",
+   "course": "Deloitte - London School of Economics ",
    "title": "Mergers and Acquisitions Explained ",
-   "speaker": "Alex R. London School of Economics ",
+   "speaker": "Alex R.",
    "youtube": "https://youtu.be/TK8u3gSpqnE?si=QbiNS1hXDy-edTsw",
    "description": ""
   },
