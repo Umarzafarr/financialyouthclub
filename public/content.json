@@ -1110,6 +1110,22 @@
  ],
  "lectures": [
   {
+   "id": "webinar-shayan-kodvavi",
+   "course": "Deloitte ",
+   "title": "Mergers and Acquisitions Explained ",
+   "speaker": "Alex R. London School of Economics ",
+   "youtube": "https://youtu.be/TK8u3gSpqnE?si=QbiNS1hXDy-edTsw",
+   "description": ""
+  },
+  {
+   "id": "webinar-victoria-gong",
+   "course": "JP Morgan ",
+   "title": "Investment Banking Explained",
+   "speaker": "Victoria Gong, London School of Economics",
+   "youtube": "https://youtu.be/kkG2tvuNDd0?si=7y73342yEeCFYuMk",
+   "description": ""
+  },
+  {
    "id": "ai-vc",
    "course": "Startup & AI Innovations – Venture Capital",
    "title": "How AI Startups Get Funded in the Age of Venture Capital",
@@ -1131,22 +1147,6 @@
    "title": "Corporate Accounting & Financial Statements",
    "speaker": "Muhammad Usman",
    "youtube": "",
-   "description": ""
-  },
-  {
-   "id": "webinar-victoria-gong",
-   "course": "JP Morgan ",
-   "title": "Investment Banking Explained",
-   "speaker": "Victoria Gong, London School of Economics",
-   "youtube": "https://youtu.be/kkG2tvuNDd0?si=7y73342yEeCFYuMk",
-   "description": ""
-  },
-  {
-   "id": "webinar-shayan-kodvavi",
-   "course": "Deloitte ",
-   "title": "Mergers and Acquisitions Explained ",
-   "speaker": "Alex R. London School of Economics ",
-   "youtube": "https://youtu.be/TK8u3gSpqnE?si=QbiNS1hXDy-edTsw",
    "description": ""
   }
  ],
